@@ -21,6 +21,15 @@ section or a badge of their own.
 
 ---
 
+## 2026-11-30 (sixty-first round — merge batch)
+
+- **1013 total: 979 + 34**, across **118 repositories**, **115** credited, re-derived at 2026-11-30T04:11Z.
+  **239** proposals are open across **145** repositories as of the same time.
+- Merged since the previous round: 7 — `ohmyzsh/ohmyzsh#14223`, `kellyjonbrazil/jc#890`, `docker/docker-agent#5017`,
+  `redis/go-redis#4343`, `iflytek/skillhub#1141` and `#1121`, and one from the parallel automation in
+  `zhu1090093659/dsh-community-plugins`. `ohmyzsh/ohmyzsh` is a **new credited repository** (190,913★,
+  which joins the above-10,000★ table); the buckets are now **28 / 40 / 49**.
+
 ## 2026-11-27 (sixtieth round — merge batch)
 
 - **1006 total: 972 + 34**, across **117 repositories**, **114** credited, re-derived at 2026-11-27T04:11Z.
