@@ -21,6 +21,14 @@ section or a badge of their own.
 
 ---
 
+## 2026-12-01 (sixty-second round — merge batch)
+
+- **1017 total: 983 + 34**, across **119 repositories**, **116** credited, re-derived at 2026-12-01T04:11Z.
+  **238** proposals are open across **145** repositories as of the same time.
+- Merged since the previous round: 4 — `docker/docker-agent#4931` and three in `pydantic/genai-prices`
+  (`#808`, `#895`, `#962`). `pydantic/genai-prices` is a **new credited repository** (425★, below the
+  1,000★ fold), so the buckets are **28 / 40 / 50**.
+
 ## 2026-11-30 (sixty-first round — merge batch)
 
 - **1013 total: 979 + 34**, across **118 repositories**, **115** credited, re-derived at 2026-11-30T04:11Z.
