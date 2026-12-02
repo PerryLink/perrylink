@@ -21,6 +21,13 @@ section or a badge of their own.
 
 ---
 
+## 2026-12-02 (sixty-third round — merge batch)
+
+- **1019 total: 985 + 34**, across **119 repositories**, **116** credited, re-derived at 2026-12-02T04:11Z.
+  **235** proposals are open across **143** repositories as of the same time.
+- Merged since the previous round: 2 — `punkpeye/fastmcp#577` (released in fastmcp 4.30.3)
+  and `redis/go-redis#4426`. No repository entered or left the table.
+
 ## 2026-12-01 (sixty-second round — merge batch)
 
 - **1017 total: 983 + 34**, across **119 repositories**, **116** credited, re-derived at 2026-12-01T04:11Z.
