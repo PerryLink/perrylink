@@ -254,7 +254,7 @@ Phocinae（斑海豹）是独立的一条决策线：百 M 级非生成式模型
 | [dsh-plugin-doctor](https://github.com/PerryLink/dsh-plugin-doctor) | [dsh-clinic](https://github.com/PerryLink/dsh-clinic) |
 | [dsh-plugin-kit](https://github.com/PerryLink/dsh-plugin-kit) | [dsh-scaffold](https://github.com/PerryLink/dsh-scaffold) |
 | [dsh-plugin-certification](https://github.com/PerryLink/dsh-plugin-certification) | [dsh-certification](https://github.com/PerryLink/dsh-certification) |
-| [dsh-standard](https://github.com/PerryLink/dsh-standard) | [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
+| [dsh-standards](https://github.com/PerryLink/dsh-standards) | [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
 | [dsh-github](https://github.com/PerryLink/dsh-github) | [dsh-github-bot](https://github.com/PerryLink/dsh-github-bot) |
 | [dsh-skill-pack-security](https://github.com/PerryLink/dsh-skill-pack-security) | [dsh-security-pack](https://github.com/PerryLink/dsh-security-pack) |
 | [dsh-ticktick](https://github.com/PerryLink/dsh-ticktick) | [dsh-dida](https://github.com/PerryLink/dsh-dida) |

@@ -202,7 +202,7 @@ repository is indexed in **[FAMILY.md](./FAMILY.md)**.
 | ✅ Compliance checkers — 53-checker suite plus newer checker/audit tools | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger)<br>[excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [checker index](https://perrylink.github.io/zh/checkers/) · [all 62](./FAMILY.md#5-compliance-checkers) |
 | 🏢 Domain operations — finance, legal, trade, HR, construction, ESG, quality, documents | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice)<br>[legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [market](https://perrylink.github.io/dsh-plugins/market.html) · [all 29](./FAMILY.md#6-domain-operations) |
 | 🦭 Phocinae — typed decisions: server, guard, MCP, CLI, rulepack, DSH plugins | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence)<br>[batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [context-verdict](https://github.com/Phocinae/dsh-context-verdict) · [all 12](./FAMILY.md#7-phocinae) |
-| 📦 Catalogs & install — dsh-kit, catalog, portal, family site | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-catalog)<br>[site](https://perrylink.github.io/dsh-plugins/) · [all 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
+| 📦 Catalogs & install — dsh-kit, catalog, portal, family site | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog)<br>[site](https://perrylink.github.io/dsh-plugins/) · [all 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
 Each row lists representative entry points, not the whole group; the `all N` link opens the full section
 in [FAMILY.md](./FAMILY.md). Only `dsh-phocinae` is counted in the 126/137 roster; the other 11 Phocinae
@@ -211,7 +211,7 @@ repositories are a separate org line outside those counts.
 The runtime/domain roster is **137 rows: 126 active, 8 frozen, 3 retired**. `dsh-kit` installs the
 96-spec mainline (43 defaults + 53 opt-in checkers), not the whole family. Install scopes:
 [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md); machine catalogue:
-[dsh-catalog](https://github.com/PerryLink/dsh-catalog); per-repo detail: [FAMILY.md](./FAMILY.md). The new `dsh-translate` translator, the 24-package research suite (five packages added 2026-11-10), and `dsh-sherlock` are catalog-only and outside those 137 rows.
+[dsh-family-catalog](https://github.com/PerryLink/dsh-family-catalog); per-repo detail: [FAMILY.md](./FAMILY.md). The new `dsh-translate` translator, the 24-package research suite (five packages added 2026-11-10), and `dsh-sherlock` are catalog-only and outside those 137 rows.
 
 ## 🪦 Retired & frozen
 
