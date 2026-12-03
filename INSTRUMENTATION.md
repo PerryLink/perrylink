@@ -25,19 +25,23 @@ absent. The two sanctioned exceptions are marked.
 | npm 30-day downloads | README § Where the plugins live | monthly |
 | **npm downloads badge** *(exception)* | README badge row | same |
 | npm names / versions / non-deprecated latest | README § Where the plugins live | monthly |
-| npm provenance — **state the metric**: **140** names carry SLSA provenance on at least one version; **69** carry it on the current `latest`; **50** carry it nowhere (measured 2026-11-12, over the 190 names registry search enumerates) | README § Where the plugins live | monthly |
-| dshfind aggregate tier — **how to read it**: dshfind publishes a badge per plugin at `/api/badge/<owner>/<repo>?metric=downloads` (the `<img>` every plugin page embeds). Nine of the family's repositories answer with a download tier, 26 fall back to ★. The 35 indexed repositories are counted from its sitemap shards (`/sitemap/plugins-N.xml`), not from the search page, which is client-side | README § Where the plugins live (tier counts) | when dshfind re-renders |
+| npm provenance — **state the metric**: **195** names carry SLSA provenance on at least one version; **178** carry it on the current `latest`; **47** carry it nowhere (measured 2026-12-03, over the 242 names registry search enumerates) | README § Where the plugins live | monthly |
+| dshfind aggregate tier — **how to read it**: dshfind publishes a badge per plugin at `/api/badge/<owner>/<repo>?metric=downloads` (the `<img>` every plugin page embeds). Nine of the family's repositories answer with a download tier, 27 fall back to ★. The 36 indexed repositories are counted from its sitemap shards (`/sitemap/plugins-N.xml`), not from the search page, which is client-side | README § Where the plugins live (tier counts) | when dshfind re-renders |
 | dsh host corridor / node engine / license | README badge row (each links to the file it is read from) | when the declared range or the engines change |
 | external contributor repos / merges / above-1,000★ | README § Upstream (the aggregate line and the two tables) | on re-derivation |
-| Cordis contribution (9 merged PRs) | README intro, the Cordis sentence | on re-derivation |
-| The named star table — **25 rows above 10,000★** in the direct table, **37 between 1,000★ and 10,000★** in the fold | README § Upstream | on re-derivation |
+| Cordis contribution (17 merged PRs) | README intro, the Cordis sentence | on re-derivation |
+| The named star table — **29 rows above 10,000★** in the direct table, **40 between 1,000★ and 10,000★** in the fold (credited-only subset: 28 / 39) | README § Upstream | on re-derivation |
 | Long-form file | **none** — `PROJECTS.md` was removed on 2026-10-31; `README.md` is the only page | — |
+| Family groups — 10 | FAMILY.md sections 1–10 (the numbered `##` headings) | a family section is added or removed |
+| Task-first market — 11 families, 5 scenario packs, 2 suites | `market/index.json` metadata categories/packs plus the two suite repositories (`dsh-finops-suite`, `dsh-contract-suite`) | a market family, pack or suite changes |
+| Business tools — 27 tools plus 2 suites (29 FAMILY §6 rows) | FAMILY.md §6 table rows; six feed the finance/contract suites | when a domain tool joins, leaves or is reclassified |
+| Compliance collection — 62 (53-checker suite + 9 newer tools) | `dsh-plugins/family.json` collection `compliance` = 62; `dsh-kit/plugins.txt` carries the 53 opt-in checker specs | when the suite or newer tools change |
 | laya merged / opened / open / closed | not on the profile page; the 52/56/0/4 figures live in `CHANGELOG.md` | on re-derivation |
 | `deepseek-ai` totals | not on the profile page; the 22/1/13 figures live in `CHANGELOG.md` | on re-derivation |
 | The 10,000★ direct / 1,000★ fold threshold and the attribution rule | README § Upstream, the lead paragraph | rule change only |
 | Round narratives | [`CHANGELOG.md`](CHANGELOG.md) | every round |
 | rule-pack size and rules with no verbatim clause text | [`catalog.json`](https://perrylink.github.io/catalog.json), rendered per domain at [the checker index](https://perrylink.github.io/zh/checkers/) | when a rule pack is rebuilt |
-| DSH Desktop Market catalog — **152 packages, generated 2026-11-11**; includes the 24-package research suite and `dsh-sherlock` (catalog-only / outside the install roster) | README § Where the plugins live, DSH Desktop Market bullet | when the catalogue is regenerated |
+| DSH Desktop Market catalog — **171 packages, generated 2026-12-01**; includes the 24-package research suite and `dsh-sherlock` (catalog-only / outside the install roster) | README § Where the plugins live, DSH Desktop Market bullet | when the catalogue is regenerated |
 | Research suite — 23 plugins + 1 REP core + 1 benchmark data repository; 24 npm packages (3 scoped), catalog-only | FAMILY §10 and its benchmark paragraph; `dsh-research-bench/data/*/SUMMARY.json`; each plugin README | a research package or benchmark changes |
 | Family coverage — 175 active + 11 archived own DSH repositories (2026-11-11; 170 before the five research repositories) | FAMILY.md header coverage line and its linked repository list; README § Start here repeats the headline | a repository joins, leaves, freezes or is archived |
 | Phocinae benchmark figures | **not on the profile page**; they live in the Phocinae repositories and their READMEs | a Phocinae release re-benchmarks |
@@ -52,6 +56,20 @@ repository.
 **Never** restate an authoritative figure in the intro, in a round, or in the Chinese block. The
 Chinese block is a mirror of the story, not a second home for numbers — if it needs a figure, it
 links to the English site.
+
+### Re-measurement log — 2026-12-03
+
+Every volatile figure was re-derived on 2026-12-03. Cutoff for the API reads: **2026-12-03T04:10Z**.
+
+* **Upstream / stars** — GraphQL `search(query:"is:pr is:merged author:PerryLink", type:ISSUE)` enumerated in monthly slices (GitHub search caps at 1000 per query); filtered to owners outside `PerryLink`, `Phocinae`, `dsh-standards`, `dsh-plugin-guide`; every surviving repository probed with `defaultBranchRef.target.history(author:{id:"U_kgDODz0m7A"})` and `stargazerCount`. **1019 merges / 119 external repositories**; **985 credited / 116 repositories**, **34 uncredited / 3 repositories**; **235 open PRs / 143 repositories**. Star buckets: **29 / 40 / 50** (all external, incl. uncredited MMKV and open-genjutsu); credited-only subset 28 / 39 / 49. Cordis contributed **17** merged PRs.
+* **npm** — `GET https://registry.npmjs.org/-/v1/search?text=maintainer:perrylink&size=250` returned `total=242`, `objects.length=242`; every full packument checked for `perrylink` in `maintainers`; versions summed; provenance from `versions[*].dist.attestations`; downloads summed from `https://api.npmjs.org/downloads/range/2026-11-03:2026-12-02/<name>` for all 242 names (all complete). **242 names / 3,355 versions / 195 any / 178 latest / 47 none; 554,506 downloads over the 30 complete days** (not a lower bound).
+* **Catalogue** — `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json` returned `items.length=171`, `generatedAt=2026-12-01T11:33:38.818Z`.
+* **Site pages** — `https://perrylink.github.io/sitemap.xml` has 115 `<loc>` entries including the root (114 besides it); `dsh-plugins` has 186 `docs/**/*.html`, 185 besides `docs/index.html`.
+* **Family** — `dsh-plugins/family.json` still counts `{total:137, active:126, frozen:8, retired:3}`; `dsh-kit/plugins.txt` 96 specs (43 default + 53 opt-in); `FAMILY.md` coverage **175 active + 11 archived** (188 unique PerryLink links minus 11 archived and 2 old names).
+* **dshfind / MCP** — dshfind sitemap shards list **36** PerryLink repositories; **9** return a download tier totaling **45,500+** (floor); MCP registry has 19 version entries across **4** servers.
+* **Badges** — 22 badges in rows 7/5/5/5; widths **712 / 738 / 658 / 771** (sum 2,879). Hand-written counters moved: credited 110→116, npm names 190→242, downloads 382.4k→554.5k, provenance 140/190→195/242.
+
+The 2026-11-12 log below is kept as history; its figures are superseded by this section.
 
 ### Re-measurement log — 2026-11-12
 
@@ -240,14 +258,14 @@ annotation from GitHub's rendering.
 family it maintains, never one repository.** Measured from each badge's own SVG `width`/`height` at
 the 20px render height, then partitioned into balanced rows under the cap below.
 
-**Current, re-solved 2026-11-12 for 22 badges in four rows** — every width read from the badge's own
+**Current, re-solved 2026-12-03 for 22 badges in four rows** — every width read from the badge's own
 SVG on that date. All 22 answered; the Zenodo DOI badge is no longer on the page.
 
 | Row | px | Badges |
 |---|---|---|
-| 1 — reach and counters | 706 | stars (90), followers (112), repos (72), upstream merges 1019 (138), credited repos 116 (120), plugins 126 (80), compliance 62 (94) |
-| 2 — npm and stack | 738 | npm 190 names (123), npm downloads 30d 382.4k (170), npm provenance 140/190 (160), license (120), node (165) |
-| 3 — quality and registry | 668 | dsh host corridor (146), OpenSSF Scorecard (136), Glama (110), certified (132), MCP Registry 4 servers (144) |
+| 1 — reach and counters | 712 | stars (90), followers (112), repos (72), upstream merges 1019 (144), credited repos 116 (120), plugins 126 (80), compliance 62 (94) |
+| 2 — npm and stack | 738 | npm 242 names (123), npm downloads 30d 554.5k (170), npm provenance 195/242 (160), license (120), node (165) |
+| 3 — quality and registry | 658 | dsh host corridor (146), OpenSSF Scorecard (126), Glama (110), certified (132), MCP Registry 4 servers (144) |
 | 4 — index, mirror, feeds | 771 | plugin index 185 pages (144), Gitee (101), GitCode (98), dshfind 45.5k+ across 9 (256), Desktop Market source (172) |
 
 The hand-written badges on that date — `upstream merges`, `credited repos`, `plugins`, `compliance`, `npm
@@ -318,9 +336,9 @@ is merely "balanced" is not enough: balance is exactly what produced the 836px r
 | credited repos | 116 | "Upstream" |
 | plugins | 126 | the intro sentence |
 | compliance | 62 | the 53-checker suite plus the nine 2026-10-23 tools (the fifteen 2026-10-31 demos are not counted here) |
-| npm names | 190 | "Where the plugins live" |
-| npm downloads 30d | 382.4k | "Where the plugins live" (382,430 over 2026-10-13..2026-11-11; 3 names have no series) |
-| npm provenance | 140/190 | "Where the plugins live" (140 any / 69 latest / 50 none) |
+| npm names | 242 | "Where the plugins live" |
+| npm downloads 30d | 554.5k | "Where the plugins live" (554,506 over 2026-11-03..2026-12-02; all 242 names have a complete series) |
+| npm provenance | 195/242 | "Where the plugins live" (195 any / 178 latest / 47 none) |
 | MCP Registry | 4 servers | "Where the plugins live" |
 | plugin index | 185 pages | "Where the plugins live" (186 `docs/**/*.html` in `dsh-plugins` minus the root `docs/index.html`; sitemap 114 besides root) |
 | DSH Desktop Market source | (no number) | the catalog URL — reached over jsDelivr, see the reachability note in §4 |
@@ -328,7 +346,7 @@ is merely "balanced" is not enough: balance is exactly what produced the 836px r
 | dsh host corridor | ≥0.1.2-rc.1 <0.3.0 | the union of the seven `engines.dsh` clauses in `dsh-mcp-panel/package.json` (read 2026-11-12) |
 | node | ^22.19 \|\| >=24.9 | the linked `dsh-mcp-panel` manifest's `engines.node` (`^22.19.0 \|\| >=24.9.0`, read 2026-11-12) |
 | license | Apache-2.0 | the `LICENSE` file |
-| dshfind aggregate | 45,500+ over the 9 repositories that carry a badge, of 35 listed | "Where the plugins live"; tier counts stated there |
+| dshfind aggregate | 45,500+ over the 9 repositories that carry a badge, of 36 listed | "Where the plugins live"; tier counts stated there |
 
 Live badges (stars, followers, repos, OpenSSF Scorecard, Glama, certified) need no
 maintenance; the counters, aggregates and third-party listing badges above are hand-written.

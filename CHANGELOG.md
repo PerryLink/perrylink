@@ -21,6 +21,14 @@ section or a badge of their own.
 
 ---
 
+## 2026-12-03 (sixty-fourth round — star / npm / catalogue re-measure)
+
+- **1019 total: 985 + 34**, across **119 repositories**, **116** credited; **235** proposals are open across **143** repositories. These are unchanged since 2026-12-02 (the last external merge was 2026-12-01T18:23:46Z); the counters were re-derived at 2026-12-03T04:10Z.
+- **Star table rebased on a full 2026-12-03 read.** The all-external buckets are **29 above 10,000★ / 40 between 1,000★ and 10,000★ / 50 below** (119 repositories); the credited-only subset is 28 / 39 / 49. `ohmyzsh/ohmyzsh` (191,093★, first merge 2026-11-28) and `heroiclabs/nakama` (13,809★, 2026-11-25) enter the direct table; `cordiverse/cordis` moves from the fold to the direct table (10,130★); `intel/neural-compressor` (2,736★), `omdsh-dev/dsh-genui` (1,099★) and `Electricitysheep/dsh-handbook` (1,048★) enter the fold. The `dsh-web` owner link is fixed from `zhu1090097959` (404) to `zhu1090093659` (10,715★). The credited-repos badge is corrected from 110 to **116**.
+- **Correction to the previous round's buckets:** 28 / 40 / 50 summed to 118, not 119. The 29/40/50 set is the all-external table (including uncredited `Tencent/MMKV` and `Anil-matcha/open-genjutsu`); the credited-only set is 28/39/49. The current page states the all-external set and labels it.
+- **npm:** **242 names / 3,355 versions**; **195** names carry SLSA provenance on at least one version, **178** on `latest`, **47** nowhere; **554,506 downloads** over the 30 complete days 2026-11-03..2026-12-02, with all 242 names having a complete series (not a lower bound).
+- **Catalogue / site / family:** DSH Desktop Market catalogue **171 packages** (generated 2026-12-01T11:33:38Z); sitemap 115 `<loc>` including the root (114 besides); 185 plugin-index pages; dshfind lists **36** repositories, **9** with download tiers totalling **45,500+** (floor); MCP Registry **4** servers; family **137 rows: 126 active / 8 frozen / 3 retired**; Cordis **17** merged PRs.
+
 ## 2026-12-02 (sixty-third round — merge batch)
 
 - **1019 total: 985 + 34**, across **119 repositories**, **116** credited, re-derived at 2026-12-02T04:11Z.
