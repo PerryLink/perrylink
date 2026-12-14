@@ -1,10 +1,12 @@
 # PerryLink DSH 插件家族 — 全索引
 
-> 2026-11-08 逐仓对照 README 重写描述；行数与状态沿用 2026-11-04 的 `dsh-plugins/family.json` 快照
+> 2026-11-08 逐仓对照 README 重写描述；行数与状态于 2026-12-14 按 `dsh-plugins/family.json` 复核
 > （137 行：126 active / 8 frozen / 3 retired），其余行来自 `dsh-kit` 与 PerryLink/Phocinae 仓库。
 > **2026-11-08 改名：** `dsh-translate` 自 0.3.0 起是整页翻译插件；原「厂商参数映射 + 确定性 JSON 修复」改名
 > `dsh-param-repair`（1.0.1），`/translate` 命令、`fix_json` 工具与全部配置键不变。
-> 覆盖：175 个活跃 + 11 个归档的自有 DSH 仓库，全部在下方有链接（137 行安装名册 + 24 个 catalog-only 科研插件，见 §10；另有 catalog-only 的整页翻译插件）。
+> 覆盖（2026-12-14 按 GitHub `isArchived` 复核）：173 个活跃 + 13 个归档的自有 DSH 仓库，全部在下方有链接
+> （187 个 `PerryLink` 链接去重后为 186 个仓库，其中 `dsh-catalog` 是 `dsh-family-catalog` 的旧入口；137 行家族名册 +
+> 24 个 catalog-only 科研插件，见 §10；另有 catalog-only 的整页翻译插件）。
 > 分组按用途重叠——一个支持仓同时是 bundle 时会出现两次；这是索引，不是互斥分区。
 
 家族分三层：**规范与指南**（怎么建）、**开发者工具链**（怎么发）、**运行时/领域插件**（用户装什么）；Phocinae 是独立的决策模型线。
@@ -64,7 +66,7 @@
 | [dsh-fast](https://github.com/PerryLink/dsh-fast) | 只读观测会话事件流，报出加载耗时、上下文注入体量与缓存命中率并给阈值驱动的优化建议；异步 O(1) 折叠，绝不在追加路径上执行 | observability |
 | [dsh-fund-research](https://github.com/PerryLink/dsh-fund-research) | 按基金代码生成版本化 Markdown 研究报告，把每个关键数字映射到带哈希的快照路径与核查结论；数据源缺失时显式声明缺口，绝不编造数字 | research |
 | [dsh-industry-research](https://github.com/PerryLink/dsh-industry-research) | 把产业链结构图、公开源时间线与公司速览卡汇成可核查报告，每个数字都带来源哈希回溯；v1 只读文本格式、不解析 PDF，不接交易也不预测价格 | research |
-| [dsh-laya](https://github.com/laya-family/dsh-laya) | 把 Laya 的 noul、choice、score 三类类型化决策以一等 Cordis 服务和模型可见工具的形式接入 DeepSeek Harness | integrations |
+| [dsh-laya](https://github.com/PerryLink/dsh-laya) | 把 Laya 的 noul、choice、score 三类类型化决策以一等 Cordis 服务和模型可见工具的形式接入 DeepSeek Harness | integrations |
 | [dsh-library](https://github.com/PerryLink/dsh-library) | 把本地文档导入成知识库并做带引用标记的混合检索，让 agent 可自证引用；默认零模型下载零网络调用，打分是确定性哈希与词法数学 | content |
 | [dsh-local-ai](https://github.com/PerryLink/dsh-local-ai) | 把 Ollama 注册成一等本地模型提供方，按任务类型或关键词分流、首个 token 前失败自动回退云端；走 HTTP API、零依赖、不捆绑模型文件 | integrations |
 | [dsh-lsp-actions](https://github.com/PerryLink/dsh-lsp-actions) | 把真实语言服务器的诊断、格式化、补全、代码动作、符号与重命名做成八个 lsp_ 工具，并给出编辑器 action 协议面；每个动作都是开文件、发一个请求、关文件 | developer-tools |
@@ -89,7 +91,7 @@
 | [dsh-security-pack](https://github.com/PerryLink/dsh-security-pack) | 把八套安全审计方法论做成 SKILL.md 技能，附零依赖的 plugin_vet 装前扫描器查许可证、SBOM 与 commit 锁定；不取代人工审计 | security |
 | [dsh-dida](https://github.com/PerryLink/dsh-dida) | 把滴答清单的清单、任务与截止日期接到会话头部面板，另给 11 个 agent 工具；全部走官方滴答 MCP 端点，令牌每次请求重读 | integrations |
 
-**`family.json` 之外的运行时条目：** [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox)（微信桥接入站附件）、[dsh-laya](https://github.com/PerryLink/dsh-laya)（Laya 决策引擎；family 行指向 [laya-family/dsh-laya](https://github.com/laya-family/dsh-laya)）与 [dsh-translate](https://github.com/PerryLink/dsh-translate)（0.3.2 起的整页翻译，catalog-only；与 §10 科研套件同类，不计入 137 行）。
+**`family.json` 之外的运行时条目：** [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox)（微信桥接入站附件）与 [dsh-translate](https://github.com/PerryLink/dsh-translate)（0.3.2 起的整页翻译，catalog-only；与 §10 科研套件同类，不计入 137 行）。
 
 **时序证据工作台（catalog-only，不计入 137 行）：** [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) —— 把公开来源整理成可复核的本地时序案卷：五轴时间（event/publication/first-seen/observed/modified）、TEG、T-S-C-E、日期冲突、缺口与覆盖、watch/diff/verify/review、查询台账和自包含 HTML 报告；可选用 DSH 搜索、RSS、GDELT 与 Wayback CDX，但**不建站、不查人、不裁决真假**。0.5.0（2026-11-09）把来源适配器、50 URL 采集、脱敏 profile、跨案卷索引和 53 项测试收进同一包；旧的 `sherlock_check` / `sherlock_sites` 仅作为 legacy 兼容保留。
 

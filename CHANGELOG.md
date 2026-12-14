@@ -21,6 +21,42 @@ section or a badge of their own.
 
 ---
 
+## 2026-12-14 (sixty-fifth round — star / npm / catalogue re-measure)
+
+- **1030 total: 996 + 34**, across **121 repositories**, **118** credited; **238** proposals are open
+  across **139** repositories, re-derived at 2026-12-14T12:12Z.
+- **Star table rebased on a full 2026-12-14 read.** The all-external buckets are **30 above 10,000★ /
+  40 between 1,000★ and 10,000★ / 51 below** (121 repositories); the credited-only subset is 29 / 39 / 50.
+  `awslabs/mcp` (10,026★) enters the direct table; `omdsh-dev/dsh-browser` (1,229★) enters the fold.
+  Two repositories were renamed, not newly counted: `AnotiaWang/deep-research-web-ui` →
+  `AnotiaWang/deepfolio` and `Anil-matcha/awesome-agent-apis` → `Anil-matcha/Seedance-2.6-API`
+  (the old name was recreated on 2026-12-11 and holds none of our merged work). `cordiverse/unyaml`
+  (3★) is counted below the fold. Cordis has **18** merged PRs.
+- **npm:** **242 names / 3,409 versions**; **195** names carry provenance on at least one version,
+  **189** on `latest`, **47** nowhere; **496,144 downloads** over the 30 complete days
+  2026-11-14..2026-12-13 (all 242 names complete).
+- **Domain tools:** the 27 domain-tool packages are at npm latest **0.2.2–0.3.2**, none alpha (two at
+  0.3.2: `dsh-einvoice`, `dsh-policy-ledger`); the page's old 0.1–0.2 range was stale.
+- **Catalogue / site / family:** DSH Desktop Market **173 packages** (generated
+  2026-12-13T08:31:08Z); sitemap 115 `<loc>` including the root (114 besides); 185 plugin-index pages;
+  dshfind lists 36 repositories and 9 download tiers totalling 45,500+ (floor); MCP Registry **4**
+  servers; family **137 rows: 126 active / 8 frozen / 3 retired**; `dsh-kit/plugins.txt`
+  **95 specs (41 default + 54 opt-in)**; FAMILY coverage **173 active + 13 archived**. The orphaned
+  `laya-family/dsh-laya` link was repointed to the live `PerryLink/dsh-laya` (`family.json` still
+  records the old owner); the repository was already counted, so coverage did not move.
+- **Roster read:** all 137 `family.json` rows have a `package.json`; 134 declare `dsh.bundle.patch`
+  (132 plugins + 2 suites), the three infrastructure rows do not. The 3 retired rows are archived with
+  retired banners but are not npm-deprecated; the 8 frozen rows have frozen banners and are not
+  archived or npm-deprecated. `dsh-catalog` is npm-deprecated but stays active infrastructure.
+- **Mirrors:** the 2026-12-13 Gitee sync run succeeded (174 mirrors handled); GitCode's scheduled
+  sync has had no successful run since 2026-11-10 (latest 2026-12-13 failed), so the README no longer
+  claims both mirrors carry every active family repository and labels GitCode as possibly stale.
+- **Profile field:** `/user` bio still reads `80k+ weekly npm downloads`; `PATCH /user` is stopped for
+  approval and was not sent.
+- **Badges:** 22 badges in rows 7/5/5/5; widths **712 / 768 / 642 / 771** (sum 2,893). Upstream merges
+  1019→1030, credited 116→118, npm downloads 554.5k→496.1k; node and dsh host corridor were re-read
+  from `dsh-mcp-panel/package.json` (`^24.22.3 || >=26.13.1`, `>=0.2.2-0 <0.3.0`).
+
 ## 2026-12-03 (sixty-fourth round — star / npm / catalogue re-measure)
 
 - **1019 total: 985 + 34**, across **119 repositories**, **116** credited; **235** proposals are open across **143** repositories. These are unchanged since 2026-12-02 (the last external merge was 2026-12-01T18:23:46Z); the counters were re-derived at 2026-12-03T04:10Z.
