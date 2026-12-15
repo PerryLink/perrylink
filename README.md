@@ -61,10 +61,10 @@ messaging bridges, developer experience, since 2026-10-08 a 53-checker complianc
 compliance tools, and 27 business tools that became a task-first plugin market on 2026-11-03: six feed the
 finance/contract suites, the rest are specialist tools (invoicing, banking, contracts, quality, customs,
 logistics, HR, retail, construction, PDF tables, model parameters), one is an install companion and one is an
-eval utility. **The translation name was split on 2026-11-08:** `dsh-param-repair` (1.0.2) is the vendor-parameter
-mapping + deterministic JSON repair plugin formerly called `dsh-translate`, and `dsh-translate` (0.3.5) is now a
+eval utility. **The translation name was split on 2026-11-08:** `dsh-param-repair` (1.0.12) is the vendor-parameter
+mapping + deterministic JSON repair plugin formerly called `dsh-translate`, and `dsh-translate` (0.3.17) is now a
 full-page translator that runs on the session's own model route and keeps code, paths, commands and product
-names verbatim. **Temporal evidence (2026-11-09):** `dsh-sherlock` 0.5.0 is a catalog-only local workbench
+names verbatim. **Temporal evidence (updated 2026-12-15):** `dsh-sherlock` 0.5.9 is a catalog-only local workbench
 for public-source timelines and date conflicts — five clocks, TEG, T-S-C-E, query ledger, diff/verify/review,
 and a self-contained HTML report. It does not build a site, search for people, or issue a true/false verdict. **The 27 domain tools are at 0.2.2–0.3.2 with no alpha tag**; most are explicitly marked not-GA in their
 READMEs, and each first run we exercised is captured in a pack, with five scenario packs chaining them end
@@ -85,8 +85,8 @@ behaviour.
 
 | What | Where |
 |---|---|
-| **Full family index** — 173 active + 13 archived own DSH repositories, 10 groups | [FAMILY.md](./FAMILY.md) · [site page](https://perrylink.github.io/dsh-plugins/family.html) |
-| **Temporal evidence** — public sources, five clocks, TEG, conflicts, reviewable local reports | [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [0.5.0 release](https://github.com/PerryLink/dsh-sherlock/releases/tag/v0.5.0) · [time model](https://github.com/PerryLink/dsh-sherlock/blob/main/docs/TIME-EVIDENCE-MODEL.md) |
+| **Family index** — 173 active + 13 archived at the 2026-12-14 snapshot (not exhaustive; see FAMILY.md) | [FAMILY.md](./FAMILY.md) · [site page](https://perrylink.github.io/dsh-plugins/family.html) |
+| **Temporal evidence** — public sources, five clocks, TEG, conflicts, reviewable local reports | [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [0.5.9 release](https://github.com/PerryLink/dsh-sherlock/releases/tag/v0.5.9) · [time model](https://github.com/PerryLink/dsh-sherlock/blob/main/docs/TIME-EVIDENCE-MODEL.md) |
 | **Standards & guides** — ENTRY/FLOW/BOOST, the checker, the rule text | [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
 | **Developer tools** — start / ready / tools / dev, one front door | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-plugin-start](https://github.com/PerryLink/dsh-plugin-start) · [dsh-plugin-ready](https://github.com/PerryLink/dsh-plugin-ready) · [dsh-plugin-tools](https://github.com/PerryLink/dsh-plugin-tools) |
 | **Task-first market** — 11 task families, five scenario packs, two suites | [market](https://perrylink.github.io/dsh-plugins/market.html) · [market/index.json](https://perrylink.github.io/dsh-plugins/market/index.json) · [packs](https://perrylink.github.io/dsh-plugins/packs/finance.html) |

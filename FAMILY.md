@@ -4,9 +4,11 @@
 > （137 行：126 active / 8 frozen / 3 retired），其余行来自 `dsh-kit` 与 PerryLink/Phocinae 仓库。
 > **2026-11-08 改名：** `dsh-translate` 自 0.3.0 起是整页翻译插件；原「厂商参数映射 + 确定性 JSON 修复」改名
 > `dsh-param-repair`（1.0.1），`/translate` 命令、`fix_json` 工具与全部配置键不变。
-> 覆盖（2026-12-14 按 GitHub `isArchived` 复核）：173 个活跃 + 13 个归档的自有 DSH 仓库，全部在下方有链接
+> 覆盖（2026-12-14 快照）：本表列出 173 个活跃 + 13 个归档的自有 DSH 仓库，均在下方有链接
 > （187 个 `PerryLink` 链接去重后为 186 个仓库，其中 `dsh-catalog` 是 `dsh-family-catalog` 的旧入口；137 行家族名册 +
-> 24 个 catalog-only 科研插件，见 §10；另有 catalog-only 的整页翻译插件）。
+> 24 个 catalog-only 科研插件，见 §10；另有 catalog-only 的整页翻译插件）。**本表不是全部 `dsh-*` 仓库的穷举**：
+> GitHub 上的 `dsh-*` 仓库持续增加，未入表的活跃仓库不在本索引覆盖范围内；请以 GitHub 上的仓库列表 / `dsh-plugins`
+> 的当前清单为准。
 > 分组按用途重叠——一个支持仓同时是 bundle 时会出现两次；这是索引，不是互斥分区。
 
 家族分三层：**规范与指南**（怎么建）、**开发者工具链**（怎么发）、**运行时/领域插件**（用户装什么）；Phocinae 是独立的决策模型线。

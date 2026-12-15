@@ -186,32 +186,32 @@ jobs:
           }
 
           # ---- mirror manifest ----------------------------------------------
-          # All PerryLink-owned repos (list refreshed 2026-11-09), so a newly created
-          # repo is picked up without editing this file; a repo absent from
-          # GitCode is skipped by the guard above. dsh-wechat stays in the list
-          # (it is simply not on GitCode yet); .github is skipped by name.
+          # Curated mirror manifest (last refreshed 2026-12-15). New repositories are
+          # not picked up automatically: add them here (or refresh the list). A
+          # repo absent from GitCode is skipped by the guard above; .github is
+          # skipped by name. Stale names removed 2026-12-15.
           #
-          # chunk 1/6  (31 repos)
+          # chunk 1/6  (27 repos)
           repos=(
-            3FS agent-browser agent-client-protocol Agents-Anywhere aibrix AI-Carbon-Footprint-Calculator
+            3FS agent-browser  Agents-Anywhere  AI-Carbon-Footprint-Calculator
             AI-Generated-Image-EXIF-Detector API-Data-Leak-Scanner awesome-deepseek-agent
               awesome-deepseek-harness-libukai
             awesome-deepseek-harness-plugins awesome-deepseek-harness-plugins-sihanteng
             awesome-deepseek-harness-plugins-zhiyuanfan  awesome-dsh-plugin-1
              awesome-dsh-plugin-alexyanggg 
              awesome-dsh-plugins-kejixiaoliang awesome-mcp-servers
-            awesome-omni-dsh-plugins  Bias-Radar  BrowserSkill chat
-            checkpoint-engine China-Geo-Compliance Citation-Validator-Lite codex-security
+            awesome-omni-dsh-plugins  Bias-Radar  BrowserSkill 
+            checkpoint-engine China-Geo-Compliance Citation-Validator-Lite 
             Context-Relevance-Scorer Contract-Entity-Extractor cordis  Data-Export-Approver
             DeepEP DeepGEMM
           )
           sync_chunk
 
-          # chunk 2/6  (39 repos)
+          # chunk 2/6  (36 repos)
           repos=(
-            DeepJIT deepsec  deepseek-harness-desktop DeepSeek-MoE DeepSeek-Prover-V1.5
-            DeepSeek-Reasonix deepseek-recipe DeepSelect deer-flow docs dsh-auto-review dsh-autotier
-            dsh-attention-index dsh-background-agents DSH-better-sidebar dsh-browser dsh-budget dsh-catalog dsh-cert-mcp dsh-community-bench
+            DeepJIT deepsec   DeepSeek-MoE DeepSeek-Prover-V1.5
+             deepseek-recipe DeepSelect deer-flow docs dsh-auto-review dsh-autotier
+            dsh-attention-index dsh-background-agents  dsh-browser dsh-budget dsh-catalog dsh-cert-mcp dsh-community-bench
             dsh-checkpoint-rewind dsh-claude-move dsh-click dsh-composer-completion dsh-composer-history
             dsh-data-quality  dsh-defend  dsh-doublecheck dsh-draw dsh-fast
             dsh-fund-research dsh-github dsh-industry-research dsh-kit dsh-laya dsh-library dsh-local-ai
@@ -219,21 +219,21 @@ jobs:
           )
           sync_chunk
 
-          # chunk 3/6  (38 repos)
+          # chunk 3/6  (36 repos)
           repos=(
             dsh-mcp-panel dsh-memento dsh-observe dsh-output-styles dsh-permission-rules
             dsh-personal-directive dsh-plugin-certification  dsh-plugin-doctor
             dsh-plugin-guide dsh-plugin-kit dsh-plugin-portal dsh-plugin-upgrade dsh-plugin-upgrade-015
             dsh-plugin-upgrade-016  dsh-reach dsh-research-report dsh-score dsh-session-pin
             dsh-session-sync dsh-skill-pack-security dsh-talk dsh-team-rooms dsh-test-drive dsh-ticktick
-            dsh-translate dshw dsh-web dsh-wechat element embedding-atlas EverOS fastmcp Few-Shot-Selector
+            dsh-translate dshw   element embedding-atlas EverOS fastmcp Few-Shot-Selector
             FlashMLA goraven go-sdk GPL-Radar GPT-Rosetta-Stone
           )
           sync_chunk
 
-          # chunk 4/6  (37 repos)
+          # chunk 4/6  (36 repos)
           repos=(
-             http huggingface.js Jailbreak-Detector jevcore JSON-Schema-Enforcer-Proxy kkbot koishi
+              huggingface.js Jailbreak-Detector jevcore JSON-Schema-Enforcer-Proxy kkbot koishi
             koishi-plugin-adapter-onebot kyzhxl-dsh-plugin-registry laya layacore layacore-install
             layacore-mcp laya-mcp laya-mcp-npm LLM-Cost-Estimator-CN LLM-detective llm-jev-laya-bench
             LLM-Stress-Test-CLI lm-evaluation-harness loop-aider loop-antigravity loop-claudecode loop-codex
@@ -243,15 +243,15 @@ jobs:
           )
           sync_chunk
 
-          # chunk 5/6  (38 repos)
+          # chunk 5/6  (32 repos)
           repos=(
-            Mode-Latency-Benchmark NeMo-Agent-Toolkit Oh-My-DSH open-code-review openpencil ouroboros
+            Mode-Latency-Benchmark  Oh-My-DSH  openpencil 
             papermachine perrylink Pii-Stripper-Middleware Prompt-Attack-Dataset Prompt-Injection-Payloads
-            Prompt-Regression-Diff Prompt-Token-Optimizer python-sdk RAG-Chunk-Visualizer RAG-Purge-Verify
-            RAG-Reference-Checker Retrieval-Diversity-Check ruflo satori 
+            Prompt-Regression-Diff Prompt-Token-Optimizer  RAG-Chunk-Visualizer RAG-Purge-Verify
+            RAG-Reference-Checker Retrieval-Diversity-Check  satori 
             Secret-Key-Leaker-Detect Sensitive-Word-Filter-CN Sino-Scrub SkillOpt slime Sus-PY
              tau Text-Humanizer TileKernels Toxicity-Score-CLI transformers-patch
-            truss txtai vscode-dsh-sidebar vscode-ui-skill webui zeropoint-awesome-dsh-plugins .github
+            truss  vscode-dsh-sidebar vscode-ui-skill webui zeropoint-awesome-dsh-plugins .github
           )
           sync_chunk
 
