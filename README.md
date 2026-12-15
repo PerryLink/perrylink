@@ -233,9 +233,8 @@ This is a measured adoption call, not a quality verdict.
 
 - **GitHub** (this profile), **[Gitee](https://gitee.com/perrylink)**, **[GitCode](https://gitcode.com/PerryLink)** and **npm** — source, CI and releases
   live here. Gitee mirrors the active family (default branch and tags; last successful sync 2026-12-13), so a reader in
-  mainland China can browse or clone without a proxy; the GitCode copy's scheduled sync has failed since
-  2026-11-10 (latest scheduled run 2026-12-14). After the credential update on 2026-12-15 a manual rerun
-  was still in progress at report time; treat the mirror as possibly stale until it is confirmed current. The `perrylink` npm
+  mainland China can browse or clone without a proxy; a manual GitCode run on 2026-12-15 (after the credential update) updated 217 repositories and found
+  79 already current; five mirrors with GitCode-only commits were left untouched (see INSTRUMENTATION.md). The `perrylink` npm
  account holds **242 names and 3,409 versions** (registry search `maintainer:perrylink`, 2026-12-14); **195** of them carry a SLSA
  provenance attestation on at least one version, **189** on the current `latest`, and **47** carry none.
 - **npm downloads** — **496,144 over the 30 days to 2026-12-13** (all 242 names have a complete 30-day series, so this is not a lower bound).
