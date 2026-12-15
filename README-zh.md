@@ -186,7 +186,7 @@
 
 ## 🌍 插件发布在哪里
 
-- **GitHub**（本主页）、**[Gitee](https://gitee.com/perrylink)**、**[GitCode](https://gitcode.com/PerryLink)** 与 **npm** —— 源码、CI 与发布都在这里。Gitee 镜像全部在维护的仓库（默认分支与 tag；最近一次成功同步 2026-12-13），中国大陆读者不用代理就能浏览或 clone；GitCode 镜像在 2026-12-15 更新凭据后手动重跑：217 个仓库已更新、79 个已是最新；另有 5 个含 GitCode 独有提交的镜像未被覆盖（清单见 INSTRUMENTATION.md），它们可能仍滞后。`perrylink` npm 账号持有 **242 个包名和 3,409 个版本**（registry 查询 `maintainer:perrylink`，2026-12-14）；其中 **195** 个至少有一个版本带 SLSA 来源证明，**189** 个当前 `latest` 带，**47** 个完全没有。
+- **GitHub**（本主页）、**[Gitee](https://gitee.com/perrylink)**、**[GitCode](https://gitcode.com/PerryLink)** 与 **npm** —— 源码、CI 与发布都在这里。Gitee 镜像全部在维护的仓库（默认分支与 tag；最近一次成功同步 2026-12-14），中国大陆读者不用代理就能浏览或 clone；GitCode 镜像在 2026-12-15 更新凭据后手动重跑：217 个仓库已更新、79 个已是最新；另有 5 个含 GitCode 独有提交的镜像未被覆盖（清单见 INSTRUMENTATION.md），它们可能仍滞后。`perrylink` npm 账号持有 **242 个包名和 3,409 个版本**（registry 查询 `maintainer:perrylink`，2026-12-14）；其中 **195** 个至少有一个版本带 SLSA 来源证明，**189** 个当前 `latest` 带，**47** 个完全没有。
 - **npm 下载量** —— **截至 2026-12-13 的 30 天内 496,144 次**（242 个包名都有完整的 30 天序列，所以这不是下限）。[dshfind](https://dshfind.com/plugins?q=PerryLink) 把生态仓库列进 sitemap，并为其中 **9 个**发布下载徽章 —— 三个 10k+、两个 5k+、两个 2k+、一个 1k+、一个 500+ —— 合计 **45,500+**。徽章是取整档位，所以这是地板不是总和。
 - **DSH Desktop Market** —— 在 Market → Sources 里添加 `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json`，就能在应用内浏览整个生态（**173 个包，目录生成于 2026-12-13**）。同一次构建还暴露一个 stdio MCP server（`plugin_search` / `plugin_get`），数据来自中文 discovery 索引。目录包含 2026-11-08 发布的 **24 个包科研套件**、2026-11-10 新增的五个包（catalog-only，不进安装名册），以及改用途的 `dsh-translate` 全页翻译器。
 - **MCP Registry** —— 四个 server，全部通过 GitHub OIDC 从各自的发布工作流发布：`dsh-cert-mcp`（🧊 已冻结，仅参考）、`dsh-customs-mcp`、`jevcore-mcp` 与 `laya-mcp`。

@@ -46,7 +46,7 @@ absent. The two sanctioned exceptions are marked.
 | DSH Desktop Market catalog — **173 packages, generated 2026-12-13**; includes the 24-package research suite and `dsh-sherlock` (catalog-only / outside the install roster) | README § Where the plugins live, DSH Desktop Market bullet | when the catalogue is regenerated |
 | Research suite — 23 plugins + 1 REP core + 1 benchmark data repository; 24 npm packages (3 scoped), catalog-only | FAMILY §10 and its benchmark paragraph; `dsh-research-bench/data/*/SUMMARY.json`; each plugin README | a research package or benchmark changes |
 | Family coverage — 173 active + 13 archived own DSH repositories (2026-12-14; 187 unique PerryLink links, one old pointer, 13 archived) | FAMILY.md header coverage line and its linked repository list; README § Start here repeats the headline | a repository joins, leaves, freezes or is archived |
-| Mirror freshness — Gitee last successful sync 2026-12-13; GitCode manual run on 2026-12-15 synced 217, found 79 current, skipped `.github`, and refused 5 diverged mirrors (last clean sync 2026-11-10) | run history of `.github/workflows/gitee-sync.yml` and `gitcode-sync.yml`; README § Where the plugins live | when either scheduled run succeeds or fails |
+| Mirror freshness — Gitee last successful sync 2026-12-14; GitCode manual run on 2026-12-15 synced 217, found 79 current, skipped `.github`, and refused 5 diverged mirrors (last clean sync 2026-11-10) | run history of `.github/workflows/gitee-sync.yml` and `gitcode-sync.yml`; README § Where the plugins live | when either scheduled run succeeds or fails |
 | Phocinae benchmark figures | **not on the profile page**; they live in the Phocinae repositories and their READMEs | a Phocinae release re-benchmarks |
 | Phocinae org / project map | README § Start here and the family table; the org profile at [github.com/Phocinae](https://github.com/Phocinae) is the long map | when the org changes |
 
@@ -102,7 +102,7 @@ at **2026-12-14T12:13Z**.
   kept as active infrastructure / old-name redirect.
 * **dshfind / MCP** — dshfind sitemap shards list 36 PerryLink repositories; 9 return a download tier
   totalling 45,500+ (floor); MCP registry has 19 version entries across 4 servers.
-* **Mirrors** — the 2026-12-13 Gitee sync run succeeded and handled all 174 mirrors. The GitCode
+* **Mirrors** — the 2026-12-14 Gitee sync run succeeded and handled all 174 mirrors. The GitCode
   sync was repaired on 2026-12-15: after the repository secret update, manual run 49518743608
   finished with `synced=217`, `already-current=79`, `skipped=1` (`.github`) and `failed=5`. The five
   failures are mirrors with GitCode-only commits — `embedding-atlas` (1), `mcp` (1), `SkillOpt` (1),

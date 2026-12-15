@@ -232,7 +232,7 @@ This is a measured adoption call, not a quality verdict.
 ## 🌍 Where the plugins live
 
 - **GitHub** (this profile), **[Gitee](https://gitee.com/perrylink)**, **[GitCode](https://gitcode.com/PerryLink)** and **npm** — source, CI and releases
-  live here. Gitee mirrors the active family (default branch and tags; last successful sync 2026-12-13), so a reader in
+  live here. Gitee mirrors the active family (default branch and tags; last successful sync 2026-12-14), so a reader in
   mainland China can browse or clone without a proxy; a manual GitCode run on 2026-12-15 (after the credential update) updated 217 repositories and found
   79 already current; five mirrors with GitCode-only commits were left untouched (see INSTRUMENTATION.md). The `perrylink` npm
  account holds **242 names and 3,409 versions** (registry search `maintainer:perrylink`, 2026-12-14); **195** of them carry a SLSA
