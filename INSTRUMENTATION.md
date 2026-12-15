@@ -46,7 +46,7 @@ absent. The two sanctioned exceptions are marked.
 | DSH Desktop Market catalog — **173 packages, generated 2026-12-13**; includes the 24-package research suite and `dsh-sherlock` (catalog-only / outside the install roster) | README § Where the plugins live, DSH Desktop Market bullet | when the catalogue is regenerated |
 | Research suite — 23 plugins + 1 REP core + 1 benchmark data repository; 24 npm packages (3 scoped), catalog-only | FAMILY §10 and its benchmark paragraph; `dsh-research-bench/data/*/SUMMARY.json`; each plugin README | a research package or benchmark changes |
 | Family coverage — 173 active + 13 archived own DSH repositories (2026-12-14; 187 unique PerryLink links, one old pointer, 13 archived) | FAMILY.md header coverage line and its linked repository list; README § Start here repeats the headline | a repository joins, leaves, freezes or is archived |
-| Mirror freshness — Gitee last successful sync 2026-12-13; GitCode last successful sync 2026-11-10, latest run 2026-12-13 failed | run history of `.github/workflows/gitee-sync.yml` and `gitcode-sync.yml`; README § Where the plugins live | when either scheduled run succeeds or fails |
+| Mirror freshness — Gitee last successful sync 2026-12-13; GitCode last successful sync 2026-11-10, latest scheduled run 2026-12-14 failed; a manual rerun after the 2026-12-15 credential update was still in progress | run history of `.github/workflows/gitee-sync.yml` and `gitcode-sync.yml`; README § Where the plugins live | when either scheduled run succeeds or fails |
 | Phocinae benchmark figures | **not on the profile page**; they live in the Phocinae repositories and their READMEs | a Phocinae release re-benchmarks |
 | Phocinae org / project map | README § Start here and the family table; the org profile at [github.com/Phocinae](https://github.com/Phocinae) is the long map | when the org changes |
 
@@ -103,8 +103,10 @@ at **2026-12-14T12:13Z**.
 * **dshfind / MCP** — dshfind sitemap shards list 36 PerryLink repositories; 9 return a download tier
   totalling 45,500+ (floor); MCP registry has 19 version entries across 4 servers.
 * **Mirrors** — the 2026-12-13 Gitee sync run succeeded and handled all 174 mirrors; the GitCode
-  workflow has had no successful run since 2026-11-10 (latest 2026-12-13 failed; its log says
-  `GITCODE_TOKEN` is not set on the repository). The page now labels GitCode as possibly stale and no
+  workflow has had no successful run since 2026-11-10 (the latest scheduled run, 2026-12-14, failed;
+  its logs show `HTTP Basic: Access denied` and GitCode rejecting password-style authentication).
+  The repository secret was updated on 2026-12-15 and a manual rerun (run 49518743608) was still in
+  progress when this report was generated. The page now labels GitCode as possibly stale and no
   longer claims both mirrors are current.
 * **Badges** — 22 badges in rows 7/5/5/5; widths **712 / 768 / 642 / 771** (sum 2,893). Hand-written
   counters moved: upstream merges 1019→1030, credited 116→118, npm downloads 554.5k→496.1k; node and
