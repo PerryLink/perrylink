@@ -10,13 +10,13 @@
 
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1030-6e7781"></a>
-<a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1077-6e7781"></a>
+<a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-195%2F242-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-209%2F262-6e7781"></a>
 </p>
 
-Je suis PerryLink, développeur open source indépendant basé à Pékin, sans lien avec DeepSeek. Mon travail s'organise autour de trois axes : corriger des projets amont externes, maintenir un écosystème de plugins pour [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) et animer [Phocinae](https://github.com/Phocinae), mon laboratoire local de décisions typées (typed-decision) ; j'ai aussi contribué 18 pull requests fusionnées au noyau de plugins [Cordis](https://github.com/cordiverse/cordis).
+Je suis PerryLink, développeur open source indépendant basé à Pékin, sans lien avec DeepSeek. Mon travail s'organise autour de trois axes : corriger des projets amont externes, maintenir un écosystème de plugins pour [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) et animer [Phocinae](https://github.com/Phocinae), mon laboratoire local de décisions typées (typed-decision) ; j'ai aussi contribué 19 pull requests fusionnées au noyau de plugins [Cordis](https://github.com/cordiverse/cordis).
 
 ## ▶ Commencer ici
 
@@ -129,7 +129,7 @@ Les 66 dépôts externes ci-dessous affichent mon compte dans leur liste GitHub 
 ## 🌍 Distribution et miroirs
 
 - **GitHub / Gitee / GitCode** — les sources, la CI et les versions vivent sur GitHub ; [Gitee](https://gitee.com/perrylink) assure un miroir de la famille active (branches par défaut et tags, dernière synchronisation réussie le 2026-12-14) pour que les lecteurs de Chine continentale puissent naviguer ou cloner sans proxy, et [GitCode](https://gitcode.com/PerryLink) est un second miroir.
-- **[npm](https://www.npmjs.com/search?q=perrylink) et provenance SLSA** — le compte `perrylink` détient **242 noms et 3,409 versions**, dont **195** disposent d'une attestation de provenance SLSA sur au moins une version ; les téléchargements s'élèvent à **496,144 sur les 30 jours jusqu'au 2026-12-13**.
-- **DSH Desktop Market** — ajoutez `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json` dans Market → Sources pour parcourir la famille dans l'application (**173 paquets, catalogue généré le 2026-12-13**).
+- **[npm](https://www.npmjs.com/search?q=perrylink) et provenance SLSA** — le compte `perrylink` détient **262 noms et 3,780 versions**, dont **209** disposent d'une attestation de provenance SLSA sur au moins une version ; npm a enregistré **526,229 téléchargements sur les 30 jours du 2026-11-18 au 2026-12-17**.
+- **DSH Desktop Market** — ajoutez `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json` dans Market → Sources pour parcourir la famille dans l'application (**174 paquets : 173 de la famille + 1 tiers, catalogue généré le 2026-12-18**).
 - **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink) et GitHub Actions** — quatre serveurs MCP sont publiés depuis leurs workflows de release via GitHub OIDC : `dsh-cert-mcp` (gelé, référence uniquement), `dsh-customs-mcp`, `jevcore-mcp` et `laya-mcp` ; [dsh-github](https://github.com/PerryLink/dsh-github) et [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) fournissent aussi des composite actions (`uses: PerryLink/dsh-test-drive@vX`).
 - **Annuaires tiers** — plus d'une douzaine de listes et d'index DSH ingèrent le [topic `dsh-plugin`](https://github.com/topics/dsh-plugin) ; [dshfind](https://dshfind.com/plugins?q=PerryLink) référence les plugins de la famille avec des badges de téléchargement, et le fer de lance `dsh-auto-review` porte un [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review).

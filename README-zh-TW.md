@@ -10,13 +10,13 @@
 
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1030-6e7781"></a>
-<a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1077-6e7781"></a>
+<a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-195%2F242-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-209%2F262-6e7781"></a>
 </p>
 
-我是 PerryLink，一位常駐北京的獨立開源開發者，與 DeepSeek 官方沒有隸屬關係。我的工作圍繞三條主線：修復外部上游專案、維護 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 外掛生態，以及經營我的本地型別化決策實驗室 [Phocinae](https://github.com/Phocinae)；同時也向上游外掛核心 [Cordis](https://github.com/cordiverse/cordis) 貢獻了 18 個已合併 PR。
+我是 PerryLink，一位常駐北京的獨立開源開發者，與 DeepSeek 官方沒有隸屬關係。我的工作圍繞三條主線：修復外部上游專案、維護 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 外掛生態，以及經營我的本地型別化決策實驗室 [Phocinae](https://github.com/Phocinae)；同時也向上游外掛核心 [Cordis](https://github.com/cordiverse/cordis) 貢獻了 19 個已合併 PR。
 
 ## ▶ 從這裡開始
 
@@ -129,7 +129,7 @@
 ## 🌍 發佈管道與鏡像
 
 - **GitHub / Gitee / GitCode** — 原始碼、CI 與發佈都在 GitHub；[Gitee](https://gitee.com/perrylink) 鏡像活躍家族（預設分支與 tag，最近成功同步 2026-12-14），讓中國大陸讀者免代理瀏覽或 clone；[GitCode](https://gitcode.com/PerryLink) 是另一個鏡像。
-- **[npm](https://www.npmjs.com/search?q=perrylink) 與 SLSA provenance** — `perrylink` 帳號持有 **242 個套件名稱和 3,409 個版本**，其中 **195** 個至少有一個版本帶 SLSA provenance 證明；截至 2026-12-13 的 30 天內下載 **496,144 次**。
-- **DSH Desktop Market** — 在 Market → Sources 加入 `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json`，即可在應用程式內瀏覽家族（**173 個套件，目錄產生於 2026-12-13**）。
+- **[npm](https://www.npmjs.com/search?q=perrylink) 與 SLSA provenance** — `perrylink` 帳號持有 **262 個套件名稱和 3,780 個版本**，其中 **209** 個至少有一個版本帶 SLSA provenance 證明；npm 最近 30 天（2026-11-18 至 2026-12-17）下載 **526,229 次**。
+- **DSH Desktop Market** — 在 Market → Sources 加入 `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json`，即可在應用程式內瀏覽家族（**174 個套件：173 個家族套件 + 1 個第三方套件，目錄產生於 2026-12-18**）。
 - **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink) 與 GitHub Actions** — 四個 MCP server 皆透過 GitHub OIDC 從其發佈工作流程發佈：`dsh-cert-mcp`（已凍結，僅供參考）、`dsh-customs-mcp`、`jevcore-mcp` 與 `laya-mcp`；[dsh-github](https://github.com/PerryLink/dsh-github) 與 [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) 也提供 composite action（`uses: PerryLink/dsh-test-drive@vX`）。
 - **第三方目錄** — 十多個 DSH 清單與索引會抓取 [`dsh-plugin` topic](https://github.com/topics/dsh-plugin)；[dshfind](https://dshfind.com/plugins?q=PerryLink) 收錄家族外掛並展示下載徽章，旗艦 `dsh-auto-review` 帶有 [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review)。

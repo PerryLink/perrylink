@@ -10,13 +10,13 @@
 
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1030-6e7781"></a>
-<a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1077-6e7781"></a>
+<a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-195%2F242-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-209%2F262-6e7781"></a>
 </p>
 
-저는 베이징에서 활동하는 독립 오픈소스 개발자 PerryLink이며, DeepSeek 공식과는 아무런 소속 관계가 없습니다. 외부 업스트림 프로젝트 수정, [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 플러그인 생태계 유지, 로컬 타입 기반 의사결정 연구소 [Phocinae](https://github.com/Phocinae) 운영이라는 세 가지 축으로 일하고 있으며, 플러그인 커널 [Cordis](https://github.com/cordiverse/cordis)에도 18개의 병합된 PR을 기여했습니다.
+저는 베이징에서 활동하는 독립 오픈소스 개발자 PerryLink이며, DeepSeek 공식과는 아무런 소속 관계가 없습니다. 외부 업스트림 프로젝트 수정, [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 플러그인 생태계 유지, 로컬 타입 기반 의사결정 연구소 [Phocinae](https://github.com/Phocinae) 운영이라는 세 가지 축으로 일하고 있으며, 플러그인 커널 [Cordis](https://github.com/cordiverse/cordis)에도 19개의 병합된 PR을 기여했습니다.
 
 ## ▶ 시작하기
 
@@ -129,7 +129,7 @@
 ## 🌍 배포 채널과 미러
 
 - **GitHub / Gitee / GitCode** — 소스, CI, 릴리스는 GitHub에 있습니다. [Gitee](https://gitee.com/perrylink)는 활성 패밀리를 미러링하며(기본 브랜치와 태그, 마지막 성공 동기화 2026-12-14) 중국 본토 독자가 프록시 없이 둘러보거나 clone할 수 있게 합니다. [GitCode](https://gitcode.com/PerryLink)는 또 다른 미러입니다.
-- **[npm](https://www.npmjs.com/search?q=perrylink)과 SLSA provenance** — `perrylink` 계정은 **242개 패키지 이름과 3,409개 버전**을 보유하며, 그중 **195**개가 하나 이상의 버전에 SLSA provenance 증명을 갖고 있습니다. 2026-12-13까지 30일간 다운로드는 **496,144회**입니다.
-- **DSH Desktop Market** — Market → Sources에 `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json`을 추가하면 앱 안에서 패밀리를 둘러볼 수 있습니다(**173개 패키지, 카탈로그 생성 2026-12-13**).
+- **[npm](https://www.npmjs.com/search?q=perrylink)과 SLSA provenance** — `perrylink` 계정은 **262개 패키지 이름과 3,780개 버전**을 보유하며, 그중 **209**개가 하나 이상의 버전에 SLSA provenance 증명을 갖고 있습니다. npm 최근 30일(2026-11-18~2026-12-17) 다운로드는 **526,229회**입니다.
+- **DSH Desktop Market** — Market → Sources에 `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json`을 추가하면 앱 안에서 패밀리를 둘러볼 수 있습니다(**174개 패키지: 패밀리 173개 + 서드파티 1개, 카탈로그 생성 2026-12-18**).
 - **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink)와 GitHub Actions** — 네 개의 MCP 서버는 모두 GitHub OIDC를 이용한 릴리스 워크플로에서 게시됩니다: `dsh-cert-mcp`(동결, 참고용), `dsh-customs-mcp`, `jevcore-mcp`, `laya-mcp`. [dsh-github](https://github.com/PerryLink/dsh-github)과 [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive)는 composite action도 제공합니다(`uses: PerryLink/dsh-test-drive@vX`).
 - **서드파티 디렉터리** — 십여 개가 넘는 DSH 목록과 색인이 [`dsh-plugin` topic](https://github.com/topics/dsh-plugin)을 수집합니다. [dshfind](https://dshfind.com/plugins?q=PerryLink)는 패밀리 플러그인을 수록하고 다운로드 배지를 표시하며, 대표 프로젝트 `dsh-auto-review`는 [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review)를 갖추고 있습니다.

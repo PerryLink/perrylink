@@ -10,13 +10,13 @@
 
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1030-6e7781"></a>
-<a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1077-6e7781"></a>
+<a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-195%2F242-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-209%2F262-6e7781"></a>
 </p>
 
-मैं PerryLink हूँ, बीजिंग में रहने वाला एक स्वतंत्र ओपन-सोर्स डेवलपर, जिसका DeepSeek के आधिकारिक संगठन से कोई संबंध नहीं है। मेरा काम तीन मुख्य धाराओं में चलता है — बाहरी upstream परियोजनाओं में सुधार, [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) के लिए प्लगइन इकोसिस्टम, और मेरी स्थानीय typed-decision प्रयोगशाला [Phocinae](https://github.com/Phocinae); साथ ही प्लगइन कर्नेल [Cordis](https://github.com/cordiverse/cordis) में मेरे 18 मर्ज किए गए PR हैं।
+मैं PerryLink हूँ, बीजिंग में रहने वाला एक स्वतंत्र ओपन-सोर्स डेवलपर, जिसका DeepSeek के आधिकारिक संगठन से कोई संबंध नहीं है। मेरा काम तीन मुख्य धाराओं में चलता है — बाहरी upstream परियोजनाओं में सुधार, [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) के लिए प्लगइन इकोसिस्टम, और मेरी स्थानीय typed-decision प्रयोगशाला [Phocinae](https://github.com/Phocinae); साथ ही प्लगइन कर्नेल [Cordis](https://github.com/cordiverse/cordis) में मेरे 19 मर्ज किए गए PR हैं।
 
 ## ▶ यहाँ से शुरू करें
 
@@ -129,7 +129,7 @@
 ## 🌍 वितरण चैनल और मिरर
 
 - **GitHub / Gitee / GitCode** — सोर्स, CI और रिलीज़ GitHub पर हैं; [Gitee](https://gitee.com/perrylink) सक्रिय परिवार की मिरर बनाता है (डिफ़ॉल्ट ब्रांच और टैग, आख़िरी सफल सिंक 2026-12-14), ताकि मुख्यभूमि चीन के पाठक बिना प्रॉक्सी के ब्राउज़ या clone कर सकें; [GitCode](https://gitcode.com/PerryLink) दूसरा मिरर है।
-- **[npm](https://www.npmjs.com/search?q=perrylink) और SLSA provenance** — `perrylink` खाते के पास **242 नाम और 3,409 वर्ज़न** हैं, जिनमें से **195** में कम से कम एक वर्ज़न पर SLSA provenance प्रमाण है; 2026-12-13 तक के 30 दिनों में डाउनलोड **496,144** रहे।
-- **DSH Desktop Market** — Market → Sources में `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json` जोड़ें और ऐप के भीतर परिवार ब्राउज़ करें (**173 पैकेज, कैटलॉग 2026-12-13 को बना**)。
+- **[npm](https://www.npmjs.com/search?q=perrylink) और SLSA provenance** — `perrylink` खाते के पास **262 नाम और 3,780 वर्ज़न** हैं, जिनमें से **209** में कम से कम एक वर्ज़न पर SLSA provenance प्रमाण है; npm पर हाल के 30 दिनों (2026-11-18 से 2026-12-17) में **526,229** डाउनलोड रहे।
+- **DSH Desktop Market** — Market → Sources में `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json` जोड़ें और ऐप के भीतर परिवार ब्राउज़ करें (**174 पैकेज: 173 परिवार पैकेज + 1 तृतीय-पक्ष पैकेज, कैटलॉग 2026-12-18 को बना**)।
 - **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink) और GitHub Actions** — चार MCP सर्वर GitHub OIDC के ज़रिए अपने रिलीज़ वर्कफ़्लो से प्रकाशित होते हैं: `dsh-cert-mcp` (फ़्रोज़न, केवल संदर्भ), `dsh-customs-mcp`, `jevcore-mcp` और `laya-mcp`; [dsh-github](https://github.com/PerryLink/dsh-github) और [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) composite actions भी देते हैं (`uses: PerryLink/dsh-test-drive@vX`).
 - **तृतीय-पक्ष निर्देशिकाएँ** — दर्जन भर से अधिक DSH सूचियाँ और इंडेक्स [`dsh-plugin` topic](https://github.com/topics/dsh-plugin) को इनजेस्ट करते हैं; [dshfind](https://dshfind.com/plugins?q=PerryLink) परिवार के प्लगइन को सूचीबद्ध करता है और डाउनलोड बैज दिखाता है, और फ़्लैगशिप `dsh-auto-review` के पास [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review) है।
