@@ -36,62 +36,51 @@
 | 🧭 标准与检查 — ENTRY/FLOW 一致性、规则文本、认证、clinic、score、preflight | 7 | [standards](https://github.com/PerryLink/dsh-standards) · [spec](https://github.com/PerryLink/dsh-plugin-spec) · [clinic](https://github.com/PerryLink/dsh-clinic) · [certification](https://github.com/PerryLink/dsh-certification) · [全部 7 个](./FAMILY.md#1-three-level-standards-and-checks) |
 | 📘 指南 — ENTRY/FLOW/BOOST 指南与实用入门 | 2 | [guide](https://github.com/PerryLink/dsh-plugin-guide) · [primer](https://github.com/PerryLink/dsh-primer) · [全部 2 个](./FAMILY.md#2-three-level-guides) |
 | 🛠️ 开发者工具链 — start / ready / tools / dev / scaffold / codemod / test-drive | 8 | [dev](https://github.com/PerryLink/dsh-plugin-dev) · [start](https://github.com/PerryLink/dsh-plugin-start) · [scaffold](https://github.com/PerryLink/dsh-scaffold) · [test-drive](https://github.com/PerryLink/dsh-test-drive) · [全部 8 个](./FAMILY.md#3-developer-toolchain) |
-| 🧩 运行时插件 — 安全、工作流、UX、研究、可观测性、消息、开发者体验 | 32 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report) · [memento](https://github.com/PerryLink/dsh-memento) · [全部 32 个](./FAMILY.md#4-runtime-plugins) |
+| 🧩 运行时插件 — 安全、工作流、UX、研究、可观测性、消息、开发者体验 | 33 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report) · [memento](https://github.com/PerryLink/dsh-memento) · [全部 33 个](./FAMILY.md#4-runtime-plugins) |
 | 🔎 专项工作台 — 全页翻译、参数修复与公开信源时间线/冲突工作台 | 3 | [dsh-translate](https://github.com/PerryLink/dsh-translate) · [dsh-param-repair](https://github.com/PerryLink/dsh-param-repair) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
 | ✅ 合规核查器 — 53 项核查套件及较新的核查/审计工具 | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) · [excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [全部 62 个](./FAMILY.md#5-compliance-checkers) |
 | 🏢 领域运营 — 财务、法务、贸易、人力资源、建筑、ESG、质量、文档 | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice) · [legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [全部 29 个](./FAMILY.md#6-domain-operations) |
 | 🦭 Phocinae — 类型化决策：服务器、guard、MCP、CLI、rulepack、DSH 插件 | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [全部 12 个](./FAMILY.md#7-phocinae) |
 | 📦 目录与安装 — dsh-kit、catalog、portal、家族站点 | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [全部 5 个](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> 注：运行时与领域主清单共 **137 项**（126 活跃 / 8 冻结 / 3 退役），Phocinae 其余 11 仓为独立 org 线；完整列表、安装范围及冻结/退役说明见 [FAMILY.md](./FAMILY.md) 与 [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md)。
+> 注：按 [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) 核实，家族名册共 **137 项**（126 活跃 / 8 冻结 / 3 退役），由主线 43、合规核查 62、领域运营 29、基础设施 3 组成；上表按 FAMILY.md 用途分组，仓库可跨组重复，分组数不可直接相加。Phocinae 12 仓不在名册内；分组明细见 [FAMILY.md](./FAMILY.md)，安装范围见 [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md)。
 
 ## 🔧 上游贡献
 
-累计向 121 个外部仓库合并 1,030 个 PR（仅列已合并记录，★ 为 2026-12-14 快照）：主表精选 15 个代表仓库，其余 15 个 >10,000★ 与 40 个 1,000★–10,000★ 仓库见下方折叠区，另有 51 个 <1,000★ 仓库计入总数。
+以下 66 个外部仓库均可在 GitHub Contributors 列表中看到我（不以 PR 是否合并为准）；★ 为 2026-12-14 快照：主表为 27 个 >10,000★ 仓库，折叠区为 39 个 10,000★ 以下仓库。
 
 | 仓库 | ★ | 项目归属方 |
 |---|---:|---|
-| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,194 | ohmyzsh 社区 · Zsh 配置框架 |
-| [dify](https://github.com/langgenius/dify) | 163,044 | LangGenius 官方 · 开源 LLM 应用平台 |
 | [axios](https://github.com/axios/axios) | 109,388 | Axios 组织 · 浏览器与 Node.js 的 Promise HTTP 客户端 |
-| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,167 | Punkpeye（Frank Fiegel）个人维护 · MCP 服务器社区合集 |
 | [deer-flow](https://github.com/bytedance/deer-flow) | 86,434 | 字节跳动官方 |
+| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet（rUv / Reuven Cohen）个人维护 |
 | [caddy](https://github.com/caddyserver/caddy) | 80,183 | caddyserver 组织 · 独立开源 Web 服务器 |
 | [milvus](https://github.com/milvus-io/milvus) | 46,873 | LF AI & Data 基金会 · milvus-io 向量数据库 |
-| [black](https://github.com/psf/black) | 42,294 | Python 软件基金会官方 · Black 代码格式化器 |
-| [fiber](https://github.com/gofiber/fiber) | 40,489 | gofiber 项目官方 · Go Web 框架 |
-| [go-redis](https://github.com/redis/go-redis) | 22,299 | Redis 官方 · Redis 的 Go 客户端 |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | 微软官方 |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | 腾讯官方 · 微信使用的键值存储 |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | DeepSeek 官方 |
-| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | cordiverse 组织 · DSH 插件内核 |
-| [mcp](https://github.com/awslabs/mcp) | 10,026 | 亚马逊云科技（AWS）官方 |
-
-<details>
-<summary><b>展开其余 15 个 10,000★ 以上外部仓库</b></summary>
-
-| 仓库 | ★ | 项目归属方 |
-|---|---:|---|
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet（rUv / Reuven Cohen）个人维护 |
 | [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,602 | reactive-resume 组织 · 独立开源项目 |
+| [black](https://github.com/psf/black) | 42,294 | Python 软件基金会官方 · Black 代码格式化器 |
 | [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,111 | ajeetdsouza（Ajeet D'Souza）个人维护 · 更智能的 cd 命令 |
+| [fiber](https://github.com/gofiber/fiber) | 40,489 | gofiber 项目官方 · Go Web 框架 |
 | [laya](https://github.com/NandhaKishorM/laya) | 36,348 | NandhaKishorM 个人维护 |
 | [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,177 | walkinglabs 社区组织 · Harness 工程教程站 |
 | [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26,649 | awesome-dsh-plugin 组织 · 社区目录 |
 | [cli](https://github.com/urfave/cli) | 24,335 | urfave 组织 · 社区维护的 Go CLI 框架 |
+| [go-redis](https://github.com/redis/go-redis) | 22,299 | Redis 官方 · Redis 的 Go 客户端 |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | 微软官方 |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | 腾讯官方 · 微信使用的键值存储 |
 | [ioredis](https://github.com/redis/ioredis) | 15,375 | Redis 官方 · Node.js Redis 客户端 |
 | [dsh-market](https://github.com/dsh-market/dsh-market) | 14,698 | dsh-market 组织 · 社区插件市场 |
 | [pgx](https://github.com/jackc/pgx) | 14,636 | jackc（Jack Christensen）个人维护 · Go 的 PostgreSQL 驱动与工具集 |
 | [nakama](https://github.com/heroiclabs/nakama) | 13,877 | Heroic Labs 官方 · 开源游戏后端 |
 | [txtai](https://github.com/neuml/txtai) | 13,841 | NeuML 的独立开源项目 |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | DeepSeek 官方 |
 | [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | webpack 组织 · 打包分析插件与 CLI |
 | [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,079 | 腾讯官方 |
 | [dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,804 | zhu1090093659 个人维护 |
-
-</details>
+| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | cordiverse 组织 · DSH 插件内核 |
+| [mcp](https://github.com/awslabs/mcp) | 10,026 | 亚马逊云科技（AWS）官方 |
 
 <details>
-<summary><b>展开 40 个 1,000★–10,000★ 外部仓库</b></summary>
+<summary><b>展开 39 个 10,000★ 以下外部仓库</b></summary>
 
 | 仓库 | ★ | 项目归属方 |
 |---|---:|---|
@@ -131,7 +120,6 @@
 | [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 1,443 | 0xsline 个人维护 · 社区目录 |
 | [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 1,317 | ysr666 个人维护 |
 | [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 1,229 | omdsh-dev 社区组织 · DSH 浏览器侧边栏扩展 |
-| [open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) | 1,212 | Anil Chandra Naidu Matcha 个人维护 · 本地优先的 AI 视频重制工具 |
 | [dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 1,148 | omdsh-dev 社区组织 · DSH 生成式 UI 插件 |
 | [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,077 | Anil Chandra Naidu Matcha 个人维护 · Seedance 2.6 API 指南 |
 | [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 1,057 | Electricitysheep 个人维护 · DSH 手册 |

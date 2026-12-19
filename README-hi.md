@@ -36,62 +36,51 @@
 | 🧭 मानक और जाँच — ENTRY/FLOW अनुरूपता, नियम पाठ, प्रमाणन, clinic, score, preflight | 7 | [standards](https://github.com/PerryLink/dsh-standards) · [spec](https://github.com/PerryLink/dsh-plugin-spec) · [clinic](https://github.com/PerryLink/dsh-clinic) · [certification](https://github.com/PerryLink/dsh-certification) · [सभी 7](./FAMILY.md#1-three-level-standards-and-checks) |
 | 📘 गाइड — ENTRY/FLOW/BOOST गाइड और व्यावहारिक प्राइमर | 2 | [guide](https://github.com/PerryLink/dsh-plugin-guide) · [primer](https://github.com/PerryLink/dsh-primer) · [सभी 2](./FAMILY.md#2-three-level-guides) |
 | 🛠️ डेवलपर टूलचेन — start / ready / tools / dev / scaffold / codemod / test-drive | 8 | [dev](https://github.com/PerryLink/dsh-plugin-dev) · [start](https://github.com/PerryLink/dsh-plugin-start) · [scaffold](https://github.com/PerryLink/dsh-scaffold) · [test-drive](https://github.com/PerryLink/dsh-test-drive) · [सभी 8](./FAMILY.md#3-developer-toolchain) |
-| 🧩 रनटाइम प्लगइन — सुरक्षा, वर्कफ़्लो, UX, शोध, ऑब्ज़र्वेबिलिटी, मैसेजिंग, डेवलपर अनुभव | 32 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report) · [memento](https://github.com/PerryLink/dsh-memento) · [सभी 32](./FAMILY.md#4-runtime-plugins) |
+| 🧩 रनटाइम प्लगइन — सुरक्षा, वर्कफ़्लो, UX, शोध, ऑब्ज़र्वेबिलिटी, मैसेजिंग, डेवलपर अनुभव | 33 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report) · [memento](https://github.com/PerryLink/dsh-memento) · [सभी 33](./FAMILY.md#4-runtime-plugins) |
 | 🔎 विशेष वर्कबेंच — पूर्ण-पृष्ठ अनुवाद, पैरामीटर रिपेयर और सार्वजनिक-स्रोत टाइमलाइन/विरोध वर्कबेंच | 3 | [dsh-translate](https://github.com/PerryLink/dsh-translate) · [dsh-param-repair](https://github.com/PerryLink/dsh-param-repair) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
 | ✅ Compliance जाँचक — 53-जाँचक सूट और नए जाँच/ऑडिट टूल | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) · [excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [सभी 62](./FAMILY.md#5-compliance-checkers) |
 | 🏢 डोमेन संचालन — वित्त, कानून, व्यापार, HR, निर्माण, ESG, गुणवत्ता, दस्तावेज़ | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice) · [legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [सभी 29](./FAMILY.md#6-domain-operations) |
 | 🦭 Phocinae — typed निर्णय: सर्वर, guard, MCP, CLI, rulepack, DSH प्लगइन | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [सभी 12](./FAMILY.md#7-phocinae) |
 | 📦 कैटलॉग और इंस्टॉल — dsh-kit, catalog, portal, परिवार साइट | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [सभी 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> नोट: रनटाइम/डोमेन मुख्य सूची में **137 प्रविष्टियाँ** (126 सक्रिय / 8 फ़्रोज़न / 3 रिटायर्ड) हैं, और Phocinae की बाक़ी 11 रिपॉज़िटरी एक अलग org शाखा हैं; पूरी सूची, इंस्टॉल दायरा और फ़्रोज़न/रिटायर्ड विवरण [FAMILY.md](./FAMILY.md) और [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) में देखें।
+> नोट: [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) से सत्यापित परिवार सूची में **137 प्रविष्टियाँ** (126 सक्रिय / 8 फ़्रोज़न / 3 रिटायर्ड) हैं: मेनलाइन 43, Compliance जाँचक 62, डोमेन संचालन 29 और इंफ़्रास्ट्रक्चर 3। ऊपर की तालिका FAMILY.md के अनुसार उपयोग के आधार पर समूहित है; एक ही रिपॉज़िटरी कई समूहों में आ सकती है, इसलिए समूहों की संख्या सीधे नहीं जोड़ी जा सकती। Phocinae की 12 रिपॉज़िटरी इस सूची से बाहर हैं; समूह विवरण [FAMILY.md](./FAMILY.md) और इंस्टॉल दायरा [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) में देखें।
 
 ## 🔧 Upstream योगदान
 
-121 बाहरी रिपॉज़िटरी में कुल 1,030 PR मर्ज हुए (केवल मर्ज किए रिकॉर्ड; ★ 2026-12-14 स्नैपशॉट): मुख्य तालिका 15 प्रतिनिधि रिपॉज़िटरी दिखाती है, बाक़ी 10,000★ से ऊपर की 15 और 1,000★–10,000★ की 40 रिपॉज़िटरी नीचे मोड़ में हैं, और 1,000★ से नीचे की 51 रिपॉज़िटरी कुल में गिनी जाती हैं।
+नीचे दी गई सभी 66 बाहरी रिपॉज़िटरी की GitHub Contributors सूची में मैं दिखता हूँ (PR मर्ज हुआ या नहीं, यह मानदंड नहीं है; ★ 2026-12-14 स्नैपशॉट): मुख्य तालिका में 10,000★ से ऊपर की 27 और मोड़ में 10,000★ या उससे नीचे की 39 रिपॉज़िटरी हैं।
 
 | रिपॉज़िटरी | ★ | स्वामी व परिचय |
 |---|---:|---|
-| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,194 | ohmyzsh समुदाय · Zsh कॉन्फ़िगरेशन फ़्रेमवर्क |
-| [dify](https://github.com/langgenius/dify) | 163,044 | LangGenius आधिकारिक · ओपन-सोर्स LLM एप्लिकेशन प्लेटफ़ॉर्म |
 | [axios](https://github.com/axios/axios) | 109,388 | Axios संगठन · ब्राउज़र और Node.js के लिए प्रॉमिस-आधारित HTTP क्लाइंट |
-| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,167 | Punkpeye (Frank Fiegel), व्यक्तिगत मेंटेनर · समुदाय MCP सर्वर संग्रह |
 | [deer-flow](https://github.com/bytedance/deer-flow) | 86,434 | ByteDance आधिकारिक |
+| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet (rUv / Reuven Cohen), व्यक्तिगत मेंटेनर |
 | [caddy](https://github.com/caddyserver/caddy) | 80,183 | caddyserver संगठन · स्वतंत्र ओपन-सोर्स वेब सर्वर |
 | [milvus](https://github.com/milvus-io/milvus) | 46,873 | LF AI & Data Foundation · milvus-io वेक्टर डेटाबेस |
-| [black](https://github.com/psf/black) | 42,294 | Python Software Foundation आधिकारिक · Black कोड फ़ॉर्मेटर |
-| [fiber](https://github.com/gofiber/fiber) | 40,489 | gofiber प्रोजेक्ट आधिकारिक · Go वेब फ़्रेमवर्क |
-| [go-redis](https://github.com/redis/go-redis) | 22,299 | Redis आधिकारिक · Redis के लिए Go क्लाइंट |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | Microsoft आधिकारिक |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | Tencent आधिकारिक · WeChat के पीछे की की-वैल्यू स्टोर |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | DeepSeek आधिकारिक |
-| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | cordiverse संगठन · DSH के लिए प्लगइन कर्नेल |
-| [mcp](https://github.com/awslabs/mcp) | 10,026 | Amazon Web Services (AWS) आधिकारिक |
-
-<details>
-<summary><b>10,000★ से ऊपर की अन्य 15 बाहरी रिपॉज़िटरी दिखाएँ</b></summary>
-
-| रिपॉज़िटरी | ★ | स्वामी व परिचय |
-|---|---:|---|
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet (rUv / Reuven Cohen), व्यक्तिगत मेंटेनर |
 | [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,602 | reactive-resume संगठन · स्वतंत्र ओपन-सोर्स प्रोजेक्ट |
+| [black](https://github.com/psf/black) | 42,294 | Python Software Foundation आधिकारिक · Black कोड फ़ॉर्मेटर |
 | [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,111 | ajeetdsouza (Ajeet D'Souza), व्यक्तिगत मेंटेनर · अधिक स्मार्ट cd कमांड |
+| [fiber](https://github.com/gofiber/fiber) | 40,489 | gofiber प्रोजेक्ट आधिकारिक · Go वेब फ़्रेमवर्क |
 | [laya](https://github.com/NandhaKishorM/laya) | 36,348 | NandhaKishorM, व्यक्तिगत मेंटेनर |
 | [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,177 | walkinglabs समुदाय संगठन · Harness इंजीनियरिंग ट्यूटोरियल साइट |
 | [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26,649 | awesome-dsh-plugin संगठन · समुदाय कैटलॉग |
 | [cli](https://github.com/urfave/cli) | 24,335 | urfave संगठन · समुदाय द्वारा मेंटेन किया गया Go CLI फ़्रेमवर्क |
+| [go-redis](https://github.com/redis/go-redis) | 22,299 | Redis आधिकारिक · Redis के लिए Go क्लाइंट |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | Microsoft आधिकारिक |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | Tencent आधिकारिक · WeChat के पीछे की की-वैल्यू स्टोर |
 | [ioredis](https://github.com/redis/ioredis) | 15,375 | Redis आधिकारिक · Node.js Redis क्लाइंट |
 | [dsh-market](https://github.com/dsh-market/dsh-market) | 14,698 | dsh-market संगठन · समुदाय प्लगइन मार्केट |
 | [pgx](https://github.com/jackc/pgx) | 14,636 | jackc (Jack Christensen), व्यक्तिगत मेंटेनर · Go के लिए PostgreSQL ड्राइवर और टूलकिट |
 | [nakama](https://github.com/heroiclabs/nakama) | 13,877 | Heroic Labs आधिकारिक · ओपन-सोर्स गेम बैकएंड |
 | [txtai](https://github.com/neuml/txtai) | 13,841 | NeuML का स्वतंत्र ओपन-सोर्स प्रोजेक्ट |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | DeepSeek आधिकारिक |
 | [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | webpack संगठन · बंडल विश्लेषण प्लगइन और CLI |
 | [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,079 | Tencent आधिकारिक |
 | [dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,804 | zhu1090093659, व्यक्तिगत मेंटेनर |
-
-</details>
+| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | cordiverse संगठन · DSH के लिए प्लगइन कर्नेल |
+| [mcp](https://github.com/awslabs/mcp) | 10,026 | Amazon Web Services (AWS) आधिकारिक |
 
 <details>
-<summary><b>1,000★–10,000★ की 40 बाहरी रिपॉज़िटरी दिखाएँ</b></summary>
+<summary><b>10,000★ या उससे नीचे की 39 बाहरी रिपॉज़िटरी दिखाएँ</b></summary>
 
 | रिपॉज़िटरी | ★ | स्वामी व परिचय |
 |---|---:|---|
@@ -131,7 +120,6 @@
 | [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 1,443 | 0xsline, व्यक्तिगत मेंटेनर · समुदाय कैटलॉग |
 | [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 1,317 | ysr666, व्यक्तिगत मेंटेनर |
 | [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 1,229 | omdsh-dev समुदाय संगठन · DSH ब्राउज़र साइडबार एक्सटेंशन |
-| [open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) | 1,212 | Anil Chandra Naidu Matcha, व्यक्तिगत मेंटेनर · लोकल-फ़र्स्ट AI वीडियो रीकास्टिंग |
 | [dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 1,148 | omdsh-dev समुदाय संगठन · DSH जनरेटिव-UI प्लगइन |
 | [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,077 | Anil Chandra Naidu Matcha, व्यक्तिगत मेंटेनर · Seedance 2.6 API गाइड |
 | [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 1,057 | Electricitysheep, व्यक्तिगत मेंटेनर · DSH हैंडबुक |

@@ -36,62 +36,51 @@ La familia son **tres capas más una línea separada de modelos de decisión**, 
 | 🧭 Estándares y comprobaciones — conformidad ENTRY/FLOW, texto de reglas, certificación, clinic, score, preflight | 7 | [standards](https://github.com/PerryLink/dsh-standards) · [spec](https://github.com/PerryLink/dsh-plugin-spec) · [clinic](https://github.com/PerryLink/dsh-clinic) · [certification](https://github.com/PerryLink/dsh-certification) · [los 7](./FAMILY.md#1-three-level-standards-and-checks) |
 | 📘 Guías — guía ENTRY/FLOW/BOOST y manual práctico | 2 | [guide](https://github.com/PerryLink/dsh-plugin-guide) · [primer](https://github.com/PerryLink/dsh-primer) · [los 2](./FAMILY.md#2-three-level-guides) |
 | 🛠️ Cadena de herramientas para desarrolladores — start / ready / tools / dev / scaffold / codemod / test-drive | 8 | [dev](https://github.com/PerryLink/dsh-plugin-dev) · [start](https://github.com/PerryLink/dsh-plugin-start) · [scaffold](https://github.com/PerryLink/dsh-scaffold) · [test-drive](https://github.com/PerryLink/dsh-test-drive) · [los 8](./FAMILY.md#3-developer-toolchain) |
-| 🧩 Plugins de ejecución — seguridad, flujos de trabajo, UX, investigación, observabilidad, mensajería, experiencia de desarrollo | 32 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report) · [memento](https://github.com/PerryLink/dsh-memento) · [los 32](./FAMILY.md#4-runtime-plugins) |
+| 🧩 Plugins de ejecución — seguridad, flujos de trabajo, UX, investigación, observabilidad, mensajería, experiencia de desarrollo | 33 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report) · [memento](https://github.com/PerryLink/dsh-memento) · [los 33](./FAMILY.md#4-runtime-plugins) |
 | 🔎 Bancos de trabajo especializados — traducción de página completa, reparación de parámetros y banco de líneas de tiempo/conflictos con fuentes públicas | 3 | [dsh-translate](https://github.com/PerryLink/dsh-translate) · [dsh-param-repair](https://github.com/PerryLink/dsh-param-repair) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
 | ✅ Verificadores de cumplimiento — suite de 53 verificadores más herramientas nuevas de verificación/auditoría | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) · [excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [los 62](./FAMILY.md#5-compliance-checkers) |
 | 🏢 Operaciones de dominio — finanzas, legal, comercio, RR. HH., construcción, ESG, calidad, documentos | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice) · [legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [los 29](./FAMILY.md#6-domain-operations) |
 | 🦭 Phocinae — decisiones tipadas: servidor, guard, MCP, CLI, rulepack, plugins de DSH | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [los 12](./FAMILY.md#7-phocinae) |
 | 📦 Catálogos e instalación — dsh-kit, catalog, portal, sitio de la familia | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [los 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> Nota: la lista principal de runtime y dominio contiene **137 entradas** (126 activas / 8 congeladas / 3 retiradas), y los otros 11 repositorios de Phocinae forman una línea de org aparte; consulta [FAMILY.md](./FAMILY.md) y [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) para la lista completa, el alcance de instalación y los detalles de congelados/retirados.
+> Nota: según [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json), la lista de la familia tiene **137 entradas** (126 activas / 8 congeladas / 3 retiradas): 43 de línea principal, 62 verificadores de cumplimiento, 29 de operaciones de dominio y 3 de infraestructura. La tabla superior agrupa por uso según FAMILY.md; un repositorio puede aparecer en varios grupos, así que las cifras por grupo no son sumables. Los 12 repositorios de Phocinae quedan fuera de la lista; consulta [FAMILY.md](./FAMILY.md) para el detalle por grupos y [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) para el alcance de instalación.
 
 ## 🔧 Contribuciones upstream
 
-1,030 PR fusionados en 121 repositorios externos (solo trabajo fusionado; ★ con corte al 2026-12-14): la tabla principal destaca 15 repositorios representativos, los otros 15 de más de 10,000★ y los 40 de 1,000★–10,000★ están en los pliegues inferiores, y otros 51 de menos de 1,000★ se cuentan en el total.
+Los 66 repositorios externos siguientes muestran mi usuario en su lista de GitHub Contributors (no se basa en si un PR fue fusionado; ★ con corte al 2026-12-14): la tabla principal reúne 27 repositorios de más de 10,000★ y el pliegue agrupa 39 de 10,000★ o menos.
 
 | Repositorio | ★ | Titular y enfoque |
 |---|---:|---|
-| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,194 | la comunidad ohmyzsh · framework de configuración para Zsh |
-| [dify](https://github.com/langgenius/dify) | 163,044 | LangGenius oficial · plataforma de aplicaciones LLM de código abierto |
 | [axios](https://github.com/axios/axios) | 109,388 | la organización Axios · cliente HTTP basado en promesas para navegadores y Node.js |
-| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,167 | Punkpeye (Frank Fiegel), mantenedor individual · colección comunitaria de servidores MCP |
 | [deer-flow](https://github.com/bytedance/deer-flow) | 86,434 | ByteDance oficial |
+| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet (rUv / Reuven Cohen), mantenedor individual |
 | [caddy](https://github.com/caddyserver/caddy) | 80,183 | la organización caddyserver · servidor web independiente de código abierto |
 | [milvus](https://github.com/milvus-io/milvus) | 46,873 | LF AI & Data Foundation · base de datos vectorial de milvus-io |
-| [black](https://github.com/psf/black) | 42,294 | Python Software Foundation oficial · formateador de código Black |
-| [fiber](https://github.com/gofiber/fiber) | 40,489 | oficial del proyecto gofiber · framework web de Go |
-| [go-redis](https://github.com/redis/go-redis) | 22,299 | Redis oficial · cliente de Go para Redis |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | Microsoft oficial |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | Tencent oficial · almacén de clave-valor detrás de WeChat |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | DeepSeek oficial |
-| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | la organización cordiverse · kernel de plugins para DSH |
-| [mcp](https://github.com/awslabs/mcp) | 10,026 | Amazon Web Services (AWS) oficial |
-
-<details>
-<summary><b>Mostrar los otros 15 repositorios externos de más de 10,000★</b></summary>
-
-| Repositorio | ★ | Titular y enfoque |
-|---|---:|---|
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet (rUv / Reuven Cohen), mantenedor individual |
 | [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,602 | la organización reactive-resume · proyecto independiente de código abierto |
+| [black](https://github.com/psf/black) | 42,294 | Python Software Foundation oficial · formateador de código Black |
 | [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,111 | ajeetdsouza (Ajeet D'Souza), mantenedor individual · comando cd más inteligente |
+| [fiber](https://github.com/gofiber/fiber) | 40,489 | oficial del proyecto gofiber · framework web de Go |
 | [laya](https://github.com/NandhaKishorM/laya) | 36,348 | NandhaKishorM, mantenedor individual |
 | [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,177 | organización comunitaria walkinglabs · sitio de tutoriales de ingeniería de harness |
 | [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26,649 | la organización awesome-dsh-plugin · catálogo comunitario |
 | [cli](https://github.com/urfave/cli) | 24,335 | la organización urfave · framework de CLI de Go mantenido por la comunidad |
+| [go-redis](https://github.com/redis/go-redis) | 22,299 | Redis oficial · cliente de Go para Redis |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | Microsoft oficial |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | Tencent oficial · almacén de clave-valor detrás de WeChat |
 | [ioredis](https://github.com/redis/ioredis) | 15,375 | Redis oficial · cliente de Redis para Node.js |
 | [dsh-market](https://github.com/dsh-market/dsh-market) | 14,698 | la organización dsh-market · mercado comunitario de plugins |
 | [pgx](https://github.com/jackc/pgx) | 14,636 | jackc (Jack Christensen), mantenedor individual · driver y kit de herramientas de PostgreSQL para Go |
 | [nakama](https://github.com/heroiclabs/nakama) | 13,877 | Heroic Labs oficial · backend de juegos de código abierto |
 | [txtai](https://github.com/neuml/txtai) | 13,841 | proyecto independiente de código abierto de NeuML |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | DeepSeek oficial |
 | [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | la organización webpack · plugin y CLI de análisis de bundles de webpack |
 | [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,079 | Tencent oficial |
 | [dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,804 | zhu1090093659, mantenedor individual |
-
-</details>
+| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | la organización cordiverse · kernel de plugins para DSH |
+| [mcp](https://github.com/awslabs/mcp) | 10,026 | Amazon Web Services (AWS) oficial |
 
 <details>
-<summary><b>Mostrar 40 repositorios externos de 1,000★–10,000★</b></summary>
+<summary><b>Mostrar 39 repositorios externos de 10,000★ o menos</b></summary>
 
 | Repositorio | ★ | Titular y enfoque |
 |---|---:|---|
@@ -131,7 +120,6 @@ La familia son **tres capas más una línea separada de modelos de decisión**, 
 | [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 1,443 | 0xsline, mantenedor individual · catálogo comunitario |
 | [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 1,317 | ysr666, mantenedor individual |
 | [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 1,229 | la organización comunitaria omdsh-dev · extensión de barra lateral de navegador para DSH |
-| [open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) | 1,212 | Anil Chandra Naidu Matcha, mantenedor individual · recreación de video con IA local-first |
 | [dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 1,148 | la organización comunitaria omdsh-dev · plugin de UI generativa para DSH |
 | [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,077 | Anil Chandra Naidu Matcha, mantenedor individual · guía de la API de Seedance 2.6 |
 | [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 1,057 | Electricitysheep, mantenedor individual · manual de DSH |

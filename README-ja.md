@@ -36,62 +36,51 @@
 | 🧭 標準とチェック — ENTRY/FLOW 適合性、ルール文書、認定、clinic、score、preflight | 7 | [standards](https://github.com/PerryLink/dsh-standards) · [spec](https://github.com/PerryLink/dsh-plugin-spec) · [clinic](https://github.com/PerryLink/dsh-clinic) · [certification](https://github.com/PerryLink/dsh-certification) · [全 7 件](./FAMILY.md#1-three-level-standards-and-checks) |
 | 📘 ガイド — ENTRY/FLOW/BOOST ガイドと実践入門 | 2 | [guide](https://github.com/PerryLink/dsh-plugin-guide) · [primer](https://github.com/PerryLink/dsh-primer) · [全 2 件](./FAMILY.md#2-three-level-guides) |
 | 🛠️ 開発者ツールチェーン — start / ready / tools / dev / scaffold / codemod / test-drive | 8 | [dev](https://github.com/PerryLink/dsh-plugin-dev) · [start](https://github.com/PerryLink/dsh-plugin-start) · [scaffold](https://github.com/PerryLink/dsh-scaffold) · [test-drive](https://github.com/PerryLink/dsh-test-drive) · [全 8 件](./FAMILY.md#3-developer-toolchain) |
-| 🧩 ランタイムプラグイン — セキュリティ、ワークフロー、UX、リサーチ、可観測性、メッセージング、開発者体験 | 32 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report) · [memento](https://github.com/PerryLink/dsh-memento) · [全 32 件](./FAMILY.md#4-runtime-plugins) |
+| 🧩 ランタイムプラグイン — セキュリティ、ワークフロー、UX、リサーチ、可観測性、メッセージング、開発者体験 | 33 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report) · [memento](https://github.com/PerryLink/dsh-memento) · [全 33 件](./FAMILY.md#4-runtime-plugins) |
 | 🔎 専門ワークベンチ — ページ全体の翻訳、パラメータ修復、公開情報源のタイムライン／矛盾ワークベンチ | 3 | [dsh-translate](https://github.com/PerryLink/dsh-translate) · [dsh-param-repair](https://github.com/PerryLink/dsh-param-repair) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
 | ✅ コンプライアンスチェッカー — 53 項目のチェッカースイートと新しいチェッカー／監査ツール | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) · [excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [全 62 件](./FAMILY.md#5-compliance-checkers) |
 | 🏢 ドメイン業務 — 財務、法務、貿易、人事、建設、ESG、品質、文書 | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice) · [legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [全 29 件](./FAMILY.md#6-domain-operations) |
 | 🦭 Phocinae — 型付き意思決定：サーバー、guard、MCP、CLI、rulepack、DSH プラグイン | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [全 12 件](./FAMILY.md#7-phocinae) |
 | 📦 カタログとインストール — dsh-kit、catalog、portal、ファミリーサイト | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [全 5 件](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> 注：ランタイム／ドメインの主名簿は **137 件**（アクティブ 126 / 凍結 8 / 退役 3）で、Phocinae の残る 11 リポジトリは独立した org 系列です。完全な一覧、インストール範囲、凍結・退役の説明は [FAMILY.md](./FAMILY.md) と [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) を参照してください。
+> 注：[family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) で確認した家族名簿は **137 件**（アクティブ 126 / 凍結 8 / 退役 3）で、内訳はメインライン 43、コンプライアンスチェッカー 62、ドメイン業務 29、インフラ 3 です。上の表は FAMILY.md の用途別グループで、リポジトリは複数のグループにまたがるため、グループ件数は合計できません。Phocinae の 12 リポジトリは名簿外です。グループ詳細は [FAMILY.md](./FAMILY.md)、インストール範囲は [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) を参照してください。
 
 ## 🔧 上流への貢献
 
-121 の外部リポジトリで合計 1,030 件の PR をマージしました（マージ済みの記録のみ、★ は 2026-12-14 時点のスナップショット）：メイン表では代表的な 15 件を厳選し、残る 10,000★ 超の 15 件と 1,000★〜10,000★ の 40 件は下の折りたたみに、1,000★ 未満の 51 件は合計に含まれます。
+以下の 66 件の外部リポジトリは、いずれも GitHub の Contributors 一覧に私が表示されるものです（PR がマージされたかどうかでは判定しません。★ は 2026-12-14 時点のスナップショット）：メイン表は 10,000★ 超の 27 件、折りたたみは 10,000★ 以下の 39 件です。
 
 | リポジトリ | ★ | 帰属先・概要 |
 |---|---:|---|
-| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,194 | ohmyzsh コミュニティ · Zsh 設定フレームワーク |
-| [dify](https://github.com/langgenius/dify) | 163,044 | LangGenius 公式 · オープンソースの LLM アプリケーションプラットフォーム |
 | [axios](https://github.com/axios/axios) | 109,388 | Axios 組織 · ブラウザーと Node.js 向けの Promise ベース HTTP クライアント |
-| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,167 | Punkpeye（Frank Fiegel）個人メンテナー · コミュニティ MCP サーバーコレクション |
 | [deer-flow](https://github.com/bytedance/deer-flow) | 86,434 | ByteDance 公式 |
+| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet（rUv / Reuven Cohen）個人メンテナー |
 | [caddy](https://github.com/caddyserver/caddy) | 80,183 | caddyserver 組織 · 独立系オープンソース Web サーバー |
 | [milvus](https://github.com/milvus-io/milvus) | 46,873 | LF AI & Data Foundation · milvus-io のベクトルデータベース |
-| [black](https://github.com/psf/black) | 42,294 | Python Software Foundation 公式 · Black コードフォーマッター |
-| [fiber](https://github.com/gofiber/fiber) | 40,489 | gofiber プロジェクト公式 · Go Web フレームワーク |
-| [go-redis](https://github.com/redis/go-redis) | 22,299 | Redis 公式 · Redis の Go クライアント |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | Microsoft 公式 |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | Tencent 公式 · WeChat を支えるキーバリューストア |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | DeepSeek 公式 |
-| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | cordiverse 組織 · DSH のプラグインカーネル |
-| [mcp](https://github.com/awslabs/mcp) | 10,026 | Amazon Web Services（AWS）公式 |
-
-<details>
-<summary><b>残る 10,000★ 超の外部リポジトリ 15 件を表示</b></summary>
-
-| リポジトリ | ★ | 帰属先・概要 |
-|---|---:|---|
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet（rUv / Reuven Cohen）個人メンテナー |
 | [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,602 | reactive-resume 組織 · 独立系オープンソースプロジェクト |
+| [black](https://github.com/psf/black) | 42,294 | Python Software Foundation 公式 · Black コードフォーマッター |
 | [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,111 | ajeetdsouza（Ajeet D'Souza）個人メンテナー · よりスマートな cd コマンド |
+| [fiber](https://github.com/gofiber/fiber) | 40,489 | gofiber プロジェクト公式 · Go Web フレームワーク |
 | [laya](https://github.com/NandhaKishorM/laya) | 36,348 | NandhaKishorM 個人メンテナー |
 | [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,177 | walkinglabs コミュニティ組織 · ハーネスエンジニアリングのチュートリアルサイト |
 | [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26,649 | awesome-dsh-plugin 組織 · コミュニティカタログ |
 | [cli](https://github.com/urfave/cli) | 24,335 | urfave 組織 · コミュニティが維持する Go CLI フレームワーク |
+| [go-redis](https://github.com/redis/go-redis) | 22,299 | Redis 公式 · Redis の Go クライアント |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | Microsoft 公式 |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | Tencent 公式 · WeChat を支えるキーバリューストア |
 | [ioredis](https://github.com/redis/ioredis) | 15,375 | Redis 公式 · Node.js 向け Redis クライアント |
 | [dsh-market](https://github.com/dsh-market/dsh-market) | 14,698 | dsh-market 組織 · コミュニティのプラグインマーケット |
 | [pgx](https://github.com/jackc/pgx) | 14,636 | jackc（Jack Christensen）個人メンテナー · Go 向け PostgreSQL ドライバーとツールキット |
 | [nakama](https://github.com/heroiclabs/nakama) | 13,877 | Heroic Labs 公式 · オープンソースのゲームバックエンド |
 | [txtai](https://github.com/neuml/txtai) | 13,841 | NeuML の独立系オープンソースプロジェクト |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | DeepSeek 公式 |
 | [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | webpack 組織 · バンドル分析プラグインと CLI |
 | [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,079 | Tencent 公式 |
 | [dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,804 | zhu1090093659 個人メンテナー |
-
-</details>
+| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | cordiverse 組織 · DSH のプラグインカーネル |
+| [mcp](https://github.com/awslabs/mcp) | 10,026 | Amazon Web Services（AWS）公式 |
 
 <details>
-<summary><b>1,000★〜10,000★ の外部リポジトリ 40 件を表示</b></summary>
+<summary><b>10,000★ 以下の外部リポジトリ 39 件を表示</b></summary>
 
 | リポジトリ | ★ | 帰属先・概要 |
 |---|---:|---|
@@ -131,7 +120,6 @@
 | [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 1,443 | 0xsline 個人メンテナー · コミュニティカタログ |
 | [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 1,317 | ysr666 個人メンテナー |
 | [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 1,229 | omdsh-dev コミュニティ組織 · DSH ブラウザーサイドバー拡張 |
-| [open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) | 1,212 | Anil Chandra Naidu Matcha 個人メンテナー · ローカルファーストの AI 動画リキャストツール |
 | [dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 1,148 | omdsh-dev コミュニティ組織 · DSH 生成 UI プラグイン |
 | [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,077 | Anil Chandra Naidu Matcha 個人メンテナー · Seedance 2.6 API ガイド |
 | [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 1,057 | Electricitysheep 個人メンテナー · DSH ハンドブック |

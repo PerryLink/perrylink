@@ -36,62 +36,51 @@
 | 🧭 Стандарты и проверки — соответствие ENTRY/FLOW, текст правил, сертификация, clinic, score, preflight | 7 | [standards](https://github.com/PerryLink/dsh-standards) · [spec](https://github.com/PerryLink/dsh-plugin-spec) · [clinic](https://github.com/PerryLink/dsh-clinic) · [certification](https://github.com/PerryLink/dsh-certification) · [все 7](./FAMILY.md#1-three-level-standards-and-checks) |
 | 📘 Руководства — руководство ENTRY/FLOW/BOOST и практический букварь | 2 | [guide](https://github.com/PerryLink/dsh-plugin-guide) · [primer](https://github.com/PerryLink/dsh-primer) · [все 2](./FAMILY.md#2-three-level-guides) |
 | 🛠️ Инструментарий разработчика — start / ready / tools / dev / scaffold / codemod / test-drive | 8 | [dev](https://github.com/PerryLink/dsh-plugin-dev) · [start](https://github.com/PerryLink/dsh-plugin-start) · [scaffold](https://github.com/PerryLink/dsh-scaffold) · [test-drive](https://github.com/PerryLink/dsh-test-drive) · [все 8](./FAMILY.md#3-developer-toolchain) |
-| 🧩 Runtime-плагины — безопасность, рабочие процессы, UX, исследования, наблюдаемость, обмен сообщениями, опыт разработчика | 32 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report) · [memento](https://github.com/PerryLink/dsh-memento) · [все 32](./FAMILY.md#4-runtime-plugins) |
+| 🧩 Runtime-плагины — безопасность, рабочие процессы, UX, исследования, наблюдаемость, обмен сообщениями, опыт разработчика | 33 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report) · [memento](https://github.com/PerryLink/dsh-memento) · [все 33](./FAMILY.md#4-runtime-plugins) |
 | 🔎 Специализированные рабочие среды — перевод целых страниц, восстановление параметров и стенд для хронологий/конфликтов из публичных источников | 3 | [dsh-translate](https://github.com/PerryLink/dsh-translate) · [dsh-param-repair](https://github.com/PerryLink/dsh-param-repair) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
 | ✅ Инструменты комплаенса — набор из 53 проверок плюс новые инструменты проверки и аудита | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) · [excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [все 62](./FAMILY.md#5-compliance-checkers) |
 | 🏢 Отраслевые операции — финансы, право, торговля, HR, строительство, ESG, качество, документы | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice) · [legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [все 29](./FAMILY.md#6-domain-operations) |
 | 🦭 Phocinae — типизированные решения: сервер, guard, MCP, CLI, rulepack, DSH-плагины | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [все 12](./FAMILY.md#7-phocinae) |
 | 📦 Каталоги и установка — dsh-kit, catalog, portal, сайт семейства | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [все 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> Примечание: основной реестр runtime- и доменных плагинов содержит **137 записей** (126 активных / 8 замороженных / 3 выведенных из эксплуатации), а остальные 11 репозиториев Phocinae образуют отдельную линию org; полный список, область установки и сведения о замороженных и выведенных из эксплуатации плагинах — в [FAMILY.md](./FAMILY.md) и [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md).
+> Примечание: по данным [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) в реестре семейства **137 записей** (126 активных / 8 замороженных / 3 выведенных из эксплуатации): 43 основной линии, 62 проверки комплаенса, 29 отраслевых операций и 3 инфраструктуры. Таблица выше сгруппирована по назначению, как в FAMILY.md; один репозиторий может входить в несколько групп, поэтому числа по группам нельзя складывать. 12 репозиториев Phocinae не входят в реестр; подробнее о группах — в [FAMILY.md](./FAMILY.md), об области установки — в [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md).
 
 ## 🔧 Вклад в upstream-проекты
 
-1,030 объединённых PR в 121 внешнем репозитории (только объединённые записи; ★ по срезу на 2026-12-14): в основной таблице — 15 представительных репозиториев, остальные 15 с более чем 10,000★ и 40 с 1,000★–10,000★ — в свёрнутых блоках ниже, а ещё 51 репозиторий с менее чем 1,000★ входят в общее число.
+Все 66 внешних репозиториев ниже показывают мой аккаунт в списке GitHub Contributors (критерий — не объединение PR; ★ по срезу на 2026-12-14): в основной таблице 27 репозиториев с более чем 10,000★, в свёрнутом блоке — 39 репозиториев с 10,000★ и менее.
 
 | Репозиторий | ★ | Владелец и направление |
 |---|---:|---|
-| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,194 | сообщество ohmyzsh · фреймворк конфигурации Zsh |
-| [dify](https://github.com/langgenius/dify) | 163,044 | официально от LangGenius · открытая платформа для LLM-приложений |
 | [axios](https://github.com/axios/axios) | 109,388 | организация Axios · HTTP-клиент на основе промисов для браузеров и Node.js |
-| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,167 | Punkpeye (Frank Fiegel), независимый мейнтейнер · коллекция MCP-серверов сообщества |
 | [deer-flow](https://github.com/bytedance/deer-flow) | 86,434 | официально от ByteDance |
+| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet (rUv / Reuven Cohen), независимый мейнтейнер |
 | [caddy](https://github.com/caddyserver/caddy) | 80,183 | организация caddyserver · независимый открытый веб-сервер |
 | [milvus](https://github.com/milvus-io/milvus) | 46,873 | LF AI & Data Foundation · векторная база данных milvus-io |
-| [black](https://github.com/psf/black) | 42,294 | официально от Python Software Foundation · форматтер кода Black |
-| [fiber](https://github.com/gofiber/fiber) | 40,489 | официально от проекта gofiber · веб-фреймворк для Go |
-| [go-redis](https://github.com/redis/go-redis) | 22,299 | официально от Redis · Go-клиент для Redis |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | официально от Microsoft |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | официально от Tencent · хранилище ключ-значение, лежащее в основе WeChat |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | официально от DeepSeek |
-| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | организация cordiverse · ядро плагинов для DSH |
-| [mcp](https://github.com/awslabs/mcp) | 10,026 | официально от Amazon Web Services (AWS) |
-
-<details>
-<summary><b>Показать остальные 15 внешних репозиториев с более чем 10,000★</b></summary>
-
-| Репозиторий | ★ | Владелец и направление |
-|---|---:|---|
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet (rUv / Reuven Cohen), независимый мейнтейнер |
 | [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,602 | организация reactive-resume · независимый открытый проект |
+| [black](https://github.com/psf/black) | 42,294 | официально от Python Software Foundation · форматтер кода Black |
 | [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,111 | ajeetdsouza (Ajeet D'Souza), независимый мейнтейнер · более умная команда cd |
+| [fiber](https://github.com/gofiber/fiber) | 40,489 | официально от проекта gofiber · веб-фреймворк для Go |
 | [laya](https://github.com/NandhaKishorM/laya) | 36,348 | NandhaKishorM, независимый мейнтейнер |
 | [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,177 | организация-сообщество walkinglabs · обучающий сайт по harness-инжинирингу |
 | [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26,649 | организация awesome-dsh-plugin · каталог сообщества |
 | [cli](https://github.com/urfave/cli) | 24,335 | организация urfave · Go CLI-фреймворк, поддерживаемый сообществом |
+| [go-redis](https://github.com/redis/go-redis) | 22,299 | официально от Redis · Go-клиент для Redis |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | официально от Microsoft |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | официально от Tencent · хранилище ключ-значение, лежащее в основе WeChat |
 | [ioredis](https://github.com/redis/ioredis) | 15,375 | официально от Redis · Redis-клиент для Node.js |
 | [dsh-market](https://github.com/dsh-market/dsh-market) | 14,698 | организация dsh-market · маркетплейс плагинов сообщества |
 | [pgx](https://github.com/jackc/pgx) | 14,636 | jackc (Jack Christensen), независимый мейнтейнер · драйвер и набор инструментов PostgreSQL для Go |
 | [nakama](https://github.com/heroiclabs/nakama) | 13,877 | официально от Heroic Labs · открытый игровой бэкенд |
 | [txtai](https://github.com/neuml/txtai) | 13,841 | независимый открытый проект NeuML |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | официально от DeepSeek |
 | [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | организация webpack · плагин и CLI для анализа бандлов |
 | [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,079 | официально от Tencent |
 | [dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,804 | zhu1090093659, независимый мейнтейнер |
-
-</details>
+| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | организация cordiverse · ядро плагинов для DSH |
+| [mcp](https://github.com/awslabs/mcp) | 10,026 | официально от Amazon Web Services (AWS) |
 
 <details>
-<summary><b>Показать 40 внешних репозиториев с 1,000★–10,000★</b></summary>
+<summary><b>Показать 39 внешних репозиториев с 10,000★ и менее</b></summary>
 
 | Репозиторий | ★ | Владелец и направление |
 |---|---:|---|
@@ -131,7 +120,6 @@
 | [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 1,443 | 0xsline, независимый мейнтейнер · каталог сообщества |
 | [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 1,317 | ysr666, независимый мейнтейнер |
 | [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 1,229 | организация-сообщество omdsh-dev · расширение боковой панели браузера для DSH |
-| [open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) | 1,212 | Anil Chandra Naidu Matcha, независимый мейнтейнер · переозвучка видео с помощью ИИ с приоритетом локальной работы |
 | [dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 1,148 | организация-сообщество omdsh-dev · плагин генеративного интерфейса для DSH |
 | [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,077 | Anil Chandra Naidu Matcha, независимый мейнтейнер · руководство по API Seedance 2.6 |
 | [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 1,057 | Electricitysheep, независимый мейнтейнер · справочник по DSH |
