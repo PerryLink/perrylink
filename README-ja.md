@@ -16,13 +16,9 @@
 <img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781">
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
 <a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-195%2F242-6e7781"></a>
-<a href="https://perrylink.github.io/"><img alt="plugin index" src="https://img.shields.io/badge/plugin%20index-185%20pages-0b5fff"></a>
-<a href="https://github.com/PerryLink/dsh-auto-review/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/badge/license-Apache--2.0-blue"></a>
 </p>
 
 北京を拠点に活動する独立系オープンソース開発者の PerryLink です。DeepSeek 公式とは関係がありません。外部の上流プロジェクトの修正、[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) プラグイン・エコシステムの維持、ローカルの typed-decision ラボ [Phocinae](https://github.com/Phocinae) の運営の三本柱で活動し、プラグイン・カーネル [Cordis](https://github.com/cordiverse/cordis) にも 18 件のマージ済み PR を貢献しています。
-
-**中国語読者向け・資料だけを確認したい方へ** [手元の資料に合うチェッカーを選ぶ（中国語）→](https://perrylink.github.io/zh/checkers/choose/) · 新しいチェッカーとワークベンチツールは[コンプライアンス班](./FAMILY.md#5-compliance-checkers)にあります。
 
 ## ▶ はじめに
 

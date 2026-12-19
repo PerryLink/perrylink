@@ -16,13 +16,9 @@
 <img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781">
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
 <a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-195%2F242-6e7781"></a>
-<a href="https://perrylink.github.io/"><img alt="plugin index" src="https://img.shields.io/badge/plugin%20index-185%20pages-0b5fff"></a>
-<a href="https://github.com/PerryLink/dsh-auto-review/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/badge/license-Apache--2.0-blue"></a>
 </p>
 
 Soy PerryLink, desarrollador open source independiente en Pekín, sin relación con DeepSeek. Trabajo en tres frentes: corregir proyectos upstream externos, mantener un ecosistema de plugins para [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) y dirigir [Phocinae](https://github.com/Phocinae), mi laboratorio local de decisiones tipadas (typed-decision); además he contribuido 18 pull requests fusionados al kernel de plugins [Cordis](https://github.com/cordiverse/cordis).
-
-**Lectores en chino · ¿solo quieres verificar un documento?** [Elige un verificador según el material que tengas (en chino) →](https://perrylink.github.io/zh/checkers/choose/) · Hay verificadores y herramientas de banco de trabajo nuevos en el [grupo de cumplimiento](./FAMILY.md#5-compliance-checkers).
 
 ## ▶ Empieza aquí
 

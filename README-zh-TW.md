@@ -16,13 +16,9 @@
 <img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781">
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
 <a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-195%2F242-6e7781"></a>
-<a href="https://perrylink.github.io/"><img alt="plugin index" src="https://img.shields.io/badge/plugin%20index-185%20pages-0b5fff"></a>
-<a href="https://github.com/PerryLink/dsh-auto-review/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/badge/license-Apache--2.0-blue"></a>
 </p>
 
 我是 PerryLink，一位常駐北京的獨立開源開發者，與 DeepSeek 官方沒有隸屬關係。我的工作圍繞三條主線：修復外部上游專案、維護 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 外掛生態，以及經營我的本地型別化決策實驗室 [Phocinae](https://github.com/Phocinae)；同時也向上游外掛核心 [Cordis](https://github.com/cordiverse/cordis) 貢獻了 18 個已合併 PR。
-
-**中文讀者 · 只想核對一份材料？** [依「手上有什麼材料」選擇核查器（全中文）→](https://perrylink.github.io/zh/checkers/choose/) · 新增核查器與工作台工具見[合規組](./FAMILY.md#5-compliance-checkers)。
 
 ## ▶ 從這裡開始
 

@@ -16,13 +16,9 @@
 <img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781">
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
 <a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-195%2F242-6e7781"></a>
-<a href="https://perrylink.github.io/"><img alt="plugin index" src="https://img.shields.io/badge/plugin%20index-185%20pages-0b5fff"></a>
-<a href="https://github.com/PerryLink/dsh-auto-review/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/badge/license-Apache--2.0-blue"></a>
 </p>
 
 저는 베이징에서 활동하는 독립 오픈소스 개발자 PerryLink이며, DeepSeek 공식과는 아무런 소속 관계가 없습니다. 외부 업스트림 프로젝트 수정, [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 플러그인 생태계 유지, 로컬 타입 기반 의사결정 연구소 [Phocinae](https://github.com/Phocinae) 운영이라는 세 가지 축으로 일하고 있으며, 플러그인 커널 [Cordis](https://github.com/cordiverse/cordis)에도 18개의 병합된 PR을 기여했습니다.
-
-**중국어 독자 · 자료 하나만 검증하고 싶다면?** [가진 자료에 맞는 검사기 선택(중국어) →](https://perrylink.github.io/zh/checkers/choose/) · 새 검사기와 워크벤치 도구는 [컴플라이언스 그룹](./FAMILY.md#5-compliance-checkers)에 있습니다.
 
 ## ▶ 시작하기
 
