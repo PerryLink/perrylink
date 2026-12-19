@@ -2,8 +2,6 @@
 
 # 안녕하세요, PerryLink입니다 👋
 
-**베이징 기반 독립 오픈소스 개발자**
-
 <a href="README.md">简体中文</a> · <a href="README-en.md">English</a> · <a href="README-zh-TW.md">繁體中文</a> · <a href="README-ja.md">日本語</a> · <b>한국어</b> · <a href="README-hi.md">हिन्दी</a> · <a href="README-es.md">Español</a> · <a href="README-pt.md">Português</a> · <a href="README-fr.md">Français</a> · <a href="README-de.md">Deutsch</a> · <a href="README-ru.md">Русский</a>
 
 </div>
