@@ -2,77 +2,43 @@
 
 # Olá, sou o PerryLink 👋
 
-**Desenvolvedor open source independente em Pequim.**
+**Desenvolvedor open source independente em Pequim**
 
-*Um número, um site: cada número desta página é medido, datado e rastreável até sua fonte autoritativa.*
-
-[English](README.md) · [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
+<a href="README.md">简体中文</a> · <a href="README-en.md">English</a> · <a href="README-zh-TW.md">繁體中文</a> · <a href="README-ja.md">日本語</a> · <a href="README-ko.md">한국어</a> · <a href="README-hi.md">हिन्दी</a> · <a href="README-es.md">Español</a> · <b>Português</b> · <a href="README-fr.md">Français</a> · <a href="README-de.md">Deutsch</a> · <a href="README-ru.md">Русский</a>
 
 </div>
 
 ---
 
-<!-- Editing note: every figure on this page is measured and dated, and each one has exactly one
-     authoritative site. Read INSTRUMENTATION.md before changing a number. This page is self-contained
-     since 2026-10-31; rounds go to CHANGELOG.md. -->
-
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
-<a href="https://github.com/PerryLink?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/PerryLink?label=followers&color=24292f"></a>
-<a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPerryLink&query=%24.public_repos&label=repos&color=24292f"></a>
 <a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1030-6e7781"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="repositories where a merge is credited" src="https://img.shields.io/badge/credited%20repos-118-6e7781"></a>
-<a href="https://github.com/PerryLink/dsh-kit"><img alt="actively maintained plugins" src="https://img.shields.io/badge/plugins-126-6e7781"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="compliance tools" src="https://img.shields.io/badge/compliance-62-6e7781"></a>
-<br>
-<a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm names" src="https://img.shields.io/badge/npm-242%20names-cb3837?logo=npm"></a>
 <img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781">
-<a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-195%2F242-6e7781"></a>
-<a href="https://github.com/PerryLink/dsh-auto-review/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/badge/license-Apache--2.0-blue"></a>
-<a href="https://github.com/PerryLink/dsh-mcp-panel/blob/main/package.json"><img alt="node" src="https://img.shields.io/badge/node-%5E24.22.3%20%7C%7C%20%3E%3D26.13.1-3310133?logo=node.js"></a>
-<br>
-<a href="https://github.com/PerryLink/dsh-mcp-panel/blob/main/package.json"><img alt="dsh host corridor" src="https://img.shields.io/badge/dsh-%E2%89%A50.2.2--0%20%3C0.3.0-4B32C3"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
-<a href="https://glama.ai/mcp/servers/PerryLink/jevcore"><img alt="Glama (flagship MCP server jevcore)" src="https://glama.ai/mcp/servers/PerryLink/jevcore/badges/score.svg"></a>
-<a href="https://github.com/PerryLink/dsh-plugin-certification"><img alt="self-certified (family attestation) — dsh-auto-review" src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-certification/main/badges/PerryLink__dsh-auto-review.svg"></a>
-<a href="https://registry.modelcontextprotocol.io/v0/servers?search=perrylink"><img alt="MCP Registry" src="https://img.shields.io/badge/MCP%20Registry-4%20servers-6f42c1"></a>
-<br>
+<a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-195%2F242-6e7781"></a>
 <a href="https://perrylink.github.io/"><img alt="plugin index" src="https://img.shields.io/badge/plugin%20index-185%20pages-0b5fff"></a>
-<a href="https://gitee.com/perrylink"><img alt="Gitee mirror" src="https://img.shields.io/badge/Gitee-mirror-c71d23?logo=gitee"></a>
-<a href="https://gitcode.com/PerryLink"><img alt="GitCode mirror" src="https://img.shields.io/badge/GitCode-mirror-2f6f4f"></a>
-<a href="https://dshfind.com/plugins?q=PerryLink"><img alt="dshfind downloads across the family" src="https://img.shields.io/badge/dshfind%20downloads-45.5k%2B%20across%209%20plugins-6e7781"></a>
-<a href="https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/catalog-source.json"><img alt="DSH Desktop Market source" src="https://img.shields.io/badge/DSH%20Desktop%20Market-source-0969da"></a>
+<a href="https://github.com/PerryLink/dsh-auto-review/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/badge/license-Apache--2.0-blue"></a>
 </p>
 
-<sub>“Certified” é uma atestação da nossa própria família, não uma auditoria independente nem um aval do DeepSeek. Contadores sem data própria foram medidos novamente em 2026-12-14.</sub>
+Sou o PerryLink, desenvolvedor open source independente em Pequim, sem vínculo com o DeepSeek. Atuo em três frentes: corrigir projetos upstream externos, manter um ecossistema de plugins para o [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) e dirigir a [Phocinae](https://github.com/Phocinae), meu laboratório local de decisões tipadas (typed-decision); também contribuí com 18 pull requests mesclados para o kernel de plugins [Cordis](https://github.com/cordiverse/cordis).
 
-Eu conserto os projetos das outras pessoas, mantenho uma família de plugins para o [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) e dirijo a [Phocinae](https://github.com/Phocinae), meu laboratório de modelos typed-decision. Desenvolvedor open source independente em Pequim — sem vínculo com o DeepSeek e não sou funcionário do DeepSeek.
-
-**Upstream** — 1030 pull requests mesclados em 121 repositórios que não são meus, da AWS, Apple, Docker, Microsoft, NVIDIA, Prometheus, Redis, Tencent e do projeto vLLM até projetos de uma pessoa só. Dos 1030, **996 deixaram um commit no branch padrão de 118 repositórios creditados; 34 merges em 3 repositórios não creditam commit**, o que dá 121 repositórios no total. Esses três são `SihanTeng/awesome-deepseek-harness-plugins` (32 merges), `Tencent/MMKV` (1) e `Anil-matcha/open-genjutsu` (1). **A família** — 126 plugins Apache-2.0 mantidos ativamente: segurança, fluxos de trabalho, pesquisa, pontes de mensageria e experiência de desenvolvimento; desde 2026-10-08 uma suíte de conformidade de 53 verificadores mais nove ferramentas de conformidade mais novas, e 27 ferramentas de negócio que viraram um mercado de plugins task-first em 2026-11-03: seis alimentam as suítes de finanças/contratos, o restante são ferramentas especializadas (faturamento, banco, contratos, qualidade, alfândega, logística, RH, varejo, construção, tabelas PDF, parâmetros de modelo), uma é companheira de instalação e uma é utilitário de avaliação. **O nome de tradução foi separado em 2026-11-08:** `dsh-param-repair` (1.0.12) é o plugin de mapeamento de parâmetros de fornecedor e reparo determinístico de JSON que antes se chamava `dsh-translate`, e `dsh-translate` (0.3.17) agora é um tradutor de página inteira que roda na rota de modelo da própria sessão e mantém código, caminhos, comandos e nomes de produto literalmente. **Evidência temporal (atualizada 2026-12-15):** `dsh-sherlock` 0.5.9 é uma bancada local somente de catálogo para linhas do tempo de fontes públicas e conflitos de datas — cinco relógios, TEG, T-S-C-E, registro de consultas, diff/verify/review e um relatório HTML autocontido; não constrói site, não busca pessoas nem emite veredicto verdadeiro/falso. **As 27 ferramentas de domínio estão em 0.2.2–0.3.2 sem etiqueta alpha**; a maioria é marcada explicitamente como não-GA no README, cada primeira execução que testamos fica capturada em um pack, e cinco packs de cenário as encadeiam de ponta a ponta. O antigo `dsh-eval-harness` virou `dsh-eval-pack`. O catálogo público é **[perrylink.github.io](https://perrylink.github.io/)** — 185 páginas sob o índice de plugins (o sitemap do site lista 114 URLs além da raiz), completas no HTML servido e sem JavaScript renderizando, então quem chega de um resultado de busca vê o texto em vez de um estado de carregamento.
-
-Também contribuo com o **[Cordis](https://github.com/cordiverse/cordis)**, o kernel de plugins que o DeepSeek Harness incorpora como `@deepseek-ai/cordis` — dezoito pull requests mesclados lá, de limpeza de async-generators ao comportamento de reload.
-
-**Leitores em chinês · só quer verificar um documento?** [Escolha um verificador pelo material que você tem (em chinês) →](https://perrylink.github.io/zh/checkers/choose/) · Há verificadores e ferramentas de bancada novos, veja o [grupo de conformidade](./FAMILY.md#5-compliance-checkers).
+**Leitores em chinês · só quer verificar um documento?** [Escolha um verificador pelo material que você tem (em chinês) →](https://perrylink.github.io/zh/checkers/choose/) · Verificadores e ferramentas de bancada novos estão no [grupo de conformidade](./FAMILY.md#5-compliance-checkers).
 
 ## ▶ Comece aqui
 
-*Animação: este repositório é só documentação, então não há nada para executar — a repetição mostra os números comprometidos em `README.md` (atualizado em 2026-12-14) e `INSTRUMENTATION.md` §1 (medido de novo em 2026-12-14), os dois arquivos que são donos deles. Cada linha é um valor comprometido, não uma re-renderização desta página.*
-
 | O que | Onde |
 |---|---|
-| **Family index** — 173 active + 13 archived at the 2026-12-14 snapshot (not exhaustive; see FAMILY.md) | [FAMILY.md](./FAMILY.md) · [site page](https://perrylink.github.io/dsh-plugins/family.html) |
-| **Temporal evidence** — public sources, five clocks, TEG, conflicts, reviewable local reports | [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [0.5.9 release](https://github.com/PerryLink/dsh-sherlock/releases/tag/v0.5.9) · [time model](https://github.com/PerryLink/dsh-sherlock/blob/main/docs/TIME-EVIDENCE-MODEL.md) |
-| **Standards & guides** — ENTRY/FLOW/BOOST, the checker, the rule text | [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
-| **Developer tools** — start / ready / tools / dev, one front door | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-plugin-start](https://github.com/PerryLink/dsh-plugin-start) · [dsh-plugin-ready](https://github.com/PerryLink/dsh-plugin-ready) · [dsh-plugin-tools](https://github.com/PerryLink/dsh-plugin-tools) |
-| **Task-first market** — 11 task families, five scenario packs, two suites | [market](https://perrylink.github.io/dsh-plugins/market.html) · [market/index.json](https://perrylink.github.io/dsh-plugins/market/index.json) · [packs](https://perrylink.github.io/dsh-plugins/packs/finance.html) |
-| **Phocinae** — local typed decisions, no text generation | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) |
-| **Install the mainline** — 41 defaults + 54 opt-in specs | [dsh-kit](https://github.com/PerryLink/dsh-kit) · [plugins.txt](https://github.com/PerryLink/dsh-kit/blob/main/plugins.txt) |
-
-*Estrutura: reproduzir → verificar → aterrissar. Um merge só conta quando o branch padrão carrega um commit de autoria desta conta; o lado da família é uma lista de 126 plugins onde cada número tem exatamente um site. Os rótulos dentro do diagrama são os números reais, então a mesma imagem serve aos cinco idiomas.*
+| **Índice da família** — 173 ativos + 13 arquivados no snapshot de 2026-12-14 (não exaustivo; veja FAMILY.md) | [FAMILY.md](./FAMILY.md) · [página do site](https://perrylink.github.io/dsh-plugins/family.html) |
+| **Evidência temporal** — fontes públicas, cinco relógios, TEG, conflitos, relatórios locais revisáveis | [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [lançamento 0.5.9](https://github.com/PerryLink/dsh-sherlock/releases/tag/v0.5.9) · [modelo temporal](https://github.com/PerryLink/dsh-sherlock/blob/main/docs/TIME-EVIDENCE-MODEL.md) |
+| **Padrões e guias** — ENTRY/FLOW/BOOST, verificadores, texto das regras | [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
+| **Ferramentas para desenvolvedores** — start / ready / tools / dev, uma única porta de entrada | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-plugin-start](https://github.com/PerryLink/dsh-plugin-start) · [dsh-plugin-ready](https://github.com/PerryLink/dsh-plugin-ready) · [dsh-plugin-tools](https://github.com/PerryLink/dsh-plugin-tools) |
+| **Mercado task-first** — 11 famílias de tarefas, cinco packs de cenários, duas suítes | [market](https://perrylink.github.io/dsh-plugins/market.html) · [market/index.json](https://perrylink.github.io/dsh-plugins/market/index.json) · [packs](https://perrylink.github.io/dsh-plugins/packs/finance.html) |
+| **Phocinae** — decisões tipadas locais, sem geração de texto | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) |
+| **Instalar a linha principal** — 41 padrões + 54 specs opt-in | [dsh-kit](https://github.com/PerryLink/dsh-kit) · [plugins.txt](https://github.com/PerryLink/dsh-kit/blob/main/plugins.txt) |
 
 ## 🔧 Contribuições upstream
 
-*Cada repositório abaixo é externo a `PerryLink/*`, cada linha é trabalho mesclado e propostas abertas não são listadas de propósito — em 2026-12-14T12:12:00.000Z há 238 abertas em 139 repositórios. As ★ foram medidas em 2026-12-14 para cada linha; a terceira coluna nomeia a parte dona do projeto, porque o nome da conta sozinho não diz se é uma empresa, um órgão de padrões ou uma pessoa. Todo repositório externo acima de 1.000★ que encontramos com trabalho mesclado está listado (★ em 2026-12-14; não é um ranking): trinta acima de 10.000★ na tabela, quarenta entre 1.000★ e 10.000★ no recolhido abaixo, e outros cinquenta e um abaixo de 1.000★ contados nos 1030 mas não listados individualmente.*
+Todos os repositórios abaixo são externos a `PerryLink/*`, e cada linha é trabalho mesclado; propostas abertas não são listadas. As ★ foram medidas em 2026-12-14 e não são um ranking. A terceira coluna nomeia o titular do projeto, porque o nome da conta sozinho não distingue empresa, órgão de padrões ou pessoa. A tabela principal lista 30 repositórios acima de 10,000★; o recolhido abaixo lista 40 entre 1,000★ e 10,000★.
 
 | Repositório | ★ | Titular do projeto |
 |---|---|---|
@@ -108,7 +74,7 @@ Também contribuo com o **[Cordis](https://github.com/cordiverse/cordis)**, o ke
 | [mcp](https://github.com/awslabs/mcp) | 10,026 | **Amazon Web Services (AWS)** — the official `awslabs` org |
 
 <details>
-<summary><b>Outros quarenta entre 1.000★ e 10.000★ — uma linha cada</b></summary>
+<summary><b>Outros quarenta entre 1,000★ e 10,000★ — uma linha cada</b></summary>
 
 | Repositório | ★ | Titular do projeto |
 |---|---|---|
@@ -155,57 +121,39 @@ Também contribuo com o **[Cordis](https://github.com/cordiverse/cordis)**, o ke
 
 </details>
 
-Outros **51 repositórios externos abaixo de 1.000★** carregam trabalho mesclado e são contados nos 1030; não estão listados individualmente.
+Outros **51 repositórios externos abaixo de 1,000★** carregam trabalho mesclado e entram no total de **1,030** pull requests mesclados; não são listados individualmente.
 
 ## 📦 A família completa de plugins DSH
 
-A família são **três camadas mais uma linha separada de modelos de decisão**, não uma lista única de instalação. Cada repositório está indexado em **[FAMILY.md](./FAMILY.md)**.
+A família são **três camadas mais uma linha separada de modelos de decisão**, não uma única lista de instalação. Cada repositório está indexado em **[FAMILY.md](./FAMILY.md)**, e o catálogo público está em **[perrylink.github.io](https://perrylink.github.io/)**.
 
 | Grupo | Quantidade | Comece aqui |
 |---|---:|---|
-| 🧭 Standards & checks — ENTRY/FLOW conformance, rule text, certification, clinic, score, preflight | 7 | [standards](https://github.com/PerryLink/dsh-standards) · [spec](https://github.com/PerryLink/dsh-plugin-spec) · [clinic](https://github.com/PerryLink/dsh-clinic)<br>[certification](https://github.com/PerryLink/dsh-certification) · [score](https://github.com/PerryLink/dsh-score) · [all 7](./FAMILY.md#1-three-level-standards-and-checks) |
-| 📘 Guides — ENTRY/FLOW/BOOST guide and the practical primer | 2 | [guide](https://github.com/PerryLink/dsh-plugin-guide) · [primer](https://github.com/PerryLink/dsh-primer) |
-| 🛠️ Developer toolchain — start / ready / tools / dev / scaffold / codemod / test-drive | 8 | [dev](https://github.com/PerryLink/dsh-plugin-dev) · [start](https://github.com/PerryLink/dsh-plugin-start) · [scaffold](https://github.com/PerryLink/dsh-scaffold)<br>[codemod](https://github.com/PerryLink/dsh-codemod) · [test-drive](https://github.com/PerryLink/dsh-test-drive) · [all 8](./FAMILY.md#3-developer-toolchain) |
-| 🧩 Runtime plugins — security, workflow, UX, research, observability, messaging, developer experience | 32 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report)<br>[memento](https://github.com/PerryLink/dsh-memento) · [permission-rules](https://github.com/PerryLink/dsh-permission-rules) · [all 32](./FAMILY.md#4-runtime-plugins) |
-| **Translation** — full-page UI translation on your own model route; the old parameter/JSON-repair plugin is now `dsh-param-repair` | — | [dsh-translate](https://github.com/PerryLink/dsh-translate) · [dsh-param-repair](https://github.com/PerryLink/dsh-param-repair) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
-| **Temporal evidence** — local public-source timeline/conflict workbench; no hosted site, identity search, or truth verdict | — | [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [time model](https://github.com/PerryLink/dsh-sherlock/blob/main/docs/TIME-EVIDENCE-MODEL.md) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
-| ✅ Compliance checkers — 53-checker suite plus newer checker/audit tools | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger)<br>[excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [checker index](https://perrylink.github.io/zh/checkers/) · [all 62](./FAMILY.md#5-compliance-checkers) |
-| 🏢 Domain operations — finance, legal, trade, HR, construction, ESG, quality, documents | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice)<br>[legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [market](https://perrylink.github.io/dsh-plugins/market.html) · [all 29](./FAMILY.md#6-domain-operations) |
-| 🦭 Phocinae — typed decisions: server, guard, MCP, CLI, rulepack, DSH plugins | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence)<br>[batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [context-verdict](https://github.com/Phocinae/dsh-context-verdict) · [all 12](./FAMILY.md#7-phocinae) |
-| 📦 Catalogs & install — dsh-kit, catalog, portal, family site | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog)<br>[site](https://perrylink.github.io/dsh-plugins/) · [all 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
+| 🧭 Padrões e verificações — conformidade ENTRY/FLOW, texto das regras, certificação, clinic, score, preflight | 7 | [standards](https://github.com/PerryLink/dsh-standards) · [spec](https://github.com/PerryLink/dsh-plugin-spec) · [clinic](https://github.com/PerryLink/dsh-clinic)<br>[certification](https://github.com/PerryLink/dsh-certification) · [score](https://github.com/PerryLink/dsh-score) · [todos os 7](./FAMILY.md#1-three-level-standards-and-checks) |
+| 📘 Guias — guia ENTRY/FLOW/BOOST e manual prático | 2 | [guide](https://github.com/PerryLink/dsh-plugin-guide) · [primer](https://github.com/PerryLink/dsh-primer) |
+| 🛠️ Cadeia de ferramentas para desenvolvedores — start / ready / tools / dev / scaffold / codemod / test-drive | 8 | [dev](https://github.com/PerryLink/dsh-plugin-dev) · [start](https://github.com/PerryLink/dsh-plugin-start) · [scaffold](https://github.com/PerryLink/dsh-scaffold)<br>[codemod](https://github.com/PerryLink/dsh-codemod) · [test-drive](https://github.com/PerryLink/dsh-test-drive) · [todos os 8](./FAMILY.md#3-developer-toolchain) |
+| 🧩 Plugins de execução — segurança, fluxos de trabalho, UX, pesquisa, observabilidade, mensageria, experiência do desenvolvedor | 32 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report)<br>[memento](https://github.com/PerryLink/dsh-memento) · [permission-rules](https://github.com/PerryLink/dsh-permission-rules) · [todos os 32](./FAMILY.md#4-runtime-plugins) |
+| **Tradução** — tradução de UI de página inteira na rota de modelo da própria sessão; o antigo plugin de parâmetros/reparo de JSON agora é `dsh-param-repair` | — | [dsh-translate](https://github.com/PerryLink/dsh-translate) · [dsh-param-repair](https://github.com/PerryLink/dsh-param-repair) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
+| **Evidência temporal** — bancada local de linhas do tempo e conflitos com fontes públicas; sem site hospedado, busca de identidade ou veredicto de verdade | — | [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [modelo temporal](https://github.com/PerryLink/dsh-sherlock/blob/main/docs/TIME-EVIDENCE-MODEL.md) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
+| ✅ Verificadores de conformidade — suíte de 53 verificadores mais ferramentas novas de verificação/auditoria | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger)<br>[excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [índice de verificadores](https://perrylink.github.io/zh/checkers/) · [todos os 62](./FAMILY.md#5-compliance-checkers) |
+| 🏢 Operações de domínio — finanças, jurídico, comércio, RH, construção, ESG, qualidade, documentos | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice)<br>[legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [market](https://perrylink.github.io/dsh-plugins/market.html) · [todos os 29](./FAMILY.md#6-domain-operations) |
+| 🦭 Phocinae — decisões tipadas: servidor, guard, MCP, CLI, rulepack, plugins DSH | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence)<br>[batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [context-verdict](https://github.com/Phocinae/dsh-context-verdict) · [todos os 12](./FAMILY.md#7-phocinae) |
+| 📦 Catálogos e instalação — dsh-kit, catalog, portal, site da família | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog)<br>[site](https://perrylink.github.io/dsh-plugins/) · [todos os 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-Cada linha lista pontos de entrada representativos, não o grupo inteiro; o link `all N` abre a seção completa em [FAMILY.md](./FAMILY.md). Só `dsh-phocinae` entra na lista 126/137; os outros 11 repositórios da Phocinae são uma linha de org separada, fora dessas contagens.
+Cada linha lista pontos de entrada representativos, e `all N` abre a seção completa em [FAMILY.md](./FAMILY.md); só `dsh-phocinae` entra na lista 126/137, enquanto os outros 11 repositórios da Phocinae formam uma linha de org separada, fora dessas contagens.
 
-A lista de runtime/domínio é **137 linhas: 126 ativas, 8 congeladas, 3 aposentadas**. O `dsh-kit` instala a linha principal de 95 specs (41 padrão + 54 specs opt-in), não a família inteira. Escopos de instalação: [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md); catálogo de máquina: [dsh-family-catalog](https://github.com/PerryLink/dsh-family-catalog); detalhe por repositório: [FAMILY.md](./FAMILY.md). O novo tradutor `dsh-translate`, a suíte de pesquisa de 24 pacotes (cinco pacotes adicionados em 2026-11-10) e o `dsh-sherlock` são somente de catálogo e ficam fora dessas 137 linhas.
+Entradas congeladas, movidas e aposentadas estão em [FAMILY.md](./FAMILY.md#9-frozen-moved-and-retired).
 
-## 🪦 Aposentados e congelados
+A lista principal de runtime/domínio tem **137 linhas: 126 ativas, 8 congeladas e 3 aposentadas**; o escopo de instalação está em [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) e o detalhe por repositório em [FAMILY.md](./FAMILY.md).
 
-Duas decisões diferentes, ambas sobre não manter uma duplicata.
+## 🌍 Distribuição e espelhos
 
-**Aposentados — o harness oficial absorveu a capacidade.** Três plugins pararam porque o harness agora entrega a mesma capacidade de forma nativa — [dsh-background-agents](https://github.com/PerryLink/dsh-background-agents) (subagentes continuáveis nativos), [dsh-session-pin](https://github.com/PerryLink/dsh-session-pin) (fixação de sessão embutida) e [dsh-team-rooms](https://github.com/PerryLink/dsh-team-rooms) (Agent Teams, experimental/opt-in).
-
-**Congelados — o trabalho de funcionalidade parou.** Oito linhas próprias estão congeladas: `dsh-autotier`, `dsh-budget`, `dsh-cert-mcp` (somente referência), `dsh-claude-move`, `dsh-community-bench`, `dsh-defend`, `dsh-draw` e `dsh-reach`. O `pan17/dsh-wechat` de terceiros é separado; verifique o status upstream. Para as nossas linhas, as atualizações de compatibilidade param, as instalações existentes continuam funcionando e não mantemos uma segunda implementação. É uma decisão de adoção medida, não um veredicto de qualidade.
-
-## 🌍 Onde os plugins vivem
-
-- **GitHub** (este perfil), **[Gitee](https://gitee.com/perrylink)**, **[GitCode](https://gitcode.com/PerryLink)** e **npm** — código-fonte, CI e releases vivem aqui. O Gitee espelha todos os repositórios ativos da família (branch padrão e tags; última sincronização bem-sucedida em 2026-12-14), então um leitor na China continental pode navegar ou clonar sem proxy; a cópia do GitCode foi atualizada por uma execução manual em 2026-12-15 após a atualização da credencial: 217 repositórios atualizados e 79 já em dia; cinco espelhos com commits só no GitCode não foram sobrescritos (lista em INSTRUMENTATION.md). A conta npm `perrylink` tem **242 nomes e 3.409 versões** (busca no registry `maintainer:perrylink`, 2026-12-14); **195** deles carregam uma atestação de procedência SLSA em pelo menos uma versão, **189** no `latest` atual e **47** não carregam nenhuma.
-- **Downloads npm** — **496.144 nos 30 dias até 2026-12-13** (os 242 nomes têm série completa de 30 dias, então não é um limite inferior). O [dshfind](https://dshfind.com/plugins?q=PerryLink) lista os repositórios da família no sitemap e publica um selo de downloads para **9** deles — três em 10k+, dois em 5k+, dois em 2k+, um em 1k+ e um em 500+ — que somam **45.500+**. Os selos são faixas arredondadas, então é um piso e não um total.
-- **DSH Desktop Market** — adicione `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json` em Market → Sources para navegar a família dentro do app (**173 pacotes, catálogo gerado em 2026-12-13**). A mesma build expõe um servidor MCP stdio (`plugin_search` / `plugin_get`) sobre o índice de descoberta em chinês. O catálogo inclui uma **suíte de pesquisa de 24 pacotes** publicada em 2026-11-08, cinco pacotes adicionados em 2026-11-10 (somente catálogo; não está na lista de instalação) e o `dsh-translate` reaproveitado como tradutor de página inteira.
-- **MCP Registry** — quatro servidores, todos publicados a partir de seus fluxos de release via GitHub OIDC: `dsh-cert-mcp` (🧊 congelado, somente referência), `dsh-customs-mcp`, `jevcore-mcp` e `laya-mcp`.
-- **GitHub Actions** — [dsh-github](https://github.com/PerryLink/dsh-github) e [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) também entregam composite actions, então instalam como `uses: PerryLink/dsh-test-drive@vX`.
-- **Diretórios de terceiros** — uma dúzia longa de listas e índices DSH ingere o [tópico `dsh-plugin`](https://github.com/topics/dsh-plugin); um flagship, o dsh-auto-review, carrega um [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review).
-
-<details>
-<summary><b>Introdução em chinês</b></summary>
-
-Desenvolvedor open source independente, em Pequim, sem vínculo com o DeepSeek. Três linhas: **consertar bugs em projetos alheios** (AWS, Apple, Docker, Microsoft, NVIDIA, Redis, Tencent, vLLM, e também projetos de uma pessoa só); **manter um ecossistema de plugins Apache-2.0 para o DeepSeek Harness** — segurança, fluxos de trabalho, pesquisa, pontes de mensageria, experiência de desenvolvimento, mais a suíte de conformidade e um lote de ferramentas S1 públicas em 2026-10-31 (algumas se fundiram na finance/contract suite, outras foram descongeladas em 2026-11-01; cada README marca not GA), e suítes de nome simples (`dsh-finops-suite` / `dsh-contract-suite`); e a **[Phocinae](https://github.com/Phocinae)**, minha própria org local de modelos e ferramentas typed-decision.
-
-O catálogo de plugins está em **[perrylink.github.io](https://perrylink.github.io/)**, com o texto direto no HTML servido, sem renderização por JavaScript. Também envio correções ao [Cordis](https://github.com/cordiverse/cordis) (o kernel de plugins que o DeepSeek Harness incorpora como `@deepseek-ai/cordis`) e ao [deepseek-ai](https://github.com/deepseek-ai); o Cordis é um dos upstreams onde envio correções continuamente.
-
-Os números são mantidos em um só lugar, a parte em inglês acima; aqui não se repetem para não saírem de sincronia.
-
-</details>
+- **GitHub / Gitee / GitCode** — código-fonte, CI e releases ficam no GitHub; o [Gitee](https://gitee.com/perrylink) espelha a família ativa (branches padrão e tags, última sincronização bem-sucedida em 2026-12-14) para leitores da China continental navegarem ou clonarem sem proxy, e o [GitCode](https://gitcode.com/PerryLink) é um segundo espelho.
+- **[npm](https://www.npmjs.com/search?q=perrylink) e procedência SLSA** — a conta npm `perrylink` tem **242 nomes e 3,409 versões** (busca no registry `maintainer:perrylink`, 2026-12-14); **195** têm atestação de procedência SLSA em pelo menos uma versão, **189** no `latest` atual e **47** não têm nenhuma. Os downloads foram **496,144 nos 30 dias até 2026-12-13**, com série completa de 30 dias para todos os 242 nomes.
+- **DSH Desktop Market** — adicione `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json` em Market → Sources para navegar pela família no app (**173 pacotes, catálogo gerado em 2026-12-13**).
+- **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink) e GitHub Actions** — quatro servidores MCP são publicados a partir de seus fluxos de release via GitHub OIDC: `dsh-cert-mcp` (congelado, apenas referência), `dsh-customs-mcp`, `jevcore-mcp` e `laya-mcp`; [dsh-github](https://github.com/PerryLink/dsh-github) e [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) também fornecem composite actions (`uses: PerryLink/dsh-test-drive@vX`).
+- **Diretórios de terceiros** — mais de uma dúzia de listas e índices DSH ingerem o [tópico `dsh-plugin`](https://github.com/topics/dsh-plugin); o [dshfind](https://dshfind.com/plugins?q=PerryLink) publica selos de download para **9** plugins da família (faixas arredondadas somando **45,500+**) e o carro-chefe `dsh-auto-review` carrega um [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review).
 
 ---
 
-*Medido, não lembrado.* Como cada número é medido está em [INSTRUMENTATION.md](https://github.com/PerryLink/perrylink/blob/main/INSTRUMENTATION.md), e o que cada rodada corrigiu está em [CHANGELOG.md](https://github.com/PerryLink/perrylink/blob/main/CHANGELOG.md).
+<sub>Como cada número é medido: [INSTRUMENTATION.md](https://github.com/PerryLink/perrylink/blob/main/INSTRUMENTATION.md) · O que cada rodada corrigiu: [CHANGELOG.md](https://github.com/PerryLink/perrylink/blob/main/CHANGELOG.md).</sub>
