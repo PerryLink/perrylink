@@ -145,7 +145,3 @@
 - **DSH Desktop Market** — Market → Sources に `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json` を追加すると、アプリ内でファミリーを閲覧できます（**173 パッケージ、カタログ生成 2026-12-13**）。
 - **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink) と GitHub Actions** — 4 つの MCP サーバーはすべて GitHub OIDC を使ったリリースワークフローから公開されています：`dsh-cert-mcp`（凍結、参照用のみ）、`dsh-customs-mcp`、`jevcore-mcp`、`laya-mcp`。[dsh-github](https://github.com/PerryLink/dsh-github) と [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) は composite action も提供しています（`uses: PerryLink/dsh-test-drive@vX`）。
 - **サードパーティのディレクトリ** — 十数件の DSH リストやインデックスが [`dsh-plugin` topic](https://github.com/topics/dsh-plugin) を取り込んでいます。[dshfind](https://dshfind.com/plugins?q=PerryLink) は家族プラグインを収録してダウンロードバッジを掲載し、旗艦の `dsh-auto-review` は [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review) を持っています。
-
----
-
-<sub>各数値の測定方法は [INSTRUMENTATION.md](https://github.com/PerryLink/perrylink/blob/main/INSTRUMENTATION.md)、各ラウンドの修正内容は [CHANGELOG.md](https://github.com/PerryLink/perrylink/blob/main/CHANGELOG.md) にあります。</sub>

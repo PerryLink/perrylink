@@ -145,7 +145,3 @@
 - **DSH Desktop Market** — 在 Market → Sources 加入 `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json`，即可在應用程式內瀏覽家族（**173 個套件，目錄產生於 2026-12-13**）。
 - **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink) 與 GitHub Actions** — 四個 MCP server 皆透過 GitHub OIDC 從其發佈工作流程發佈：`dsh-cert-mcp`（已凍結，僅供參考）、`dsh-customs-mcp`、`jevcore-mcp` 與 `laya-mcp`；[dsh-github](https://github.com/PerryLink/dsh-github) 與 [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) 也提供 composite action（`uses: PerryLink/dsh-test-drive@vX`）。
 - **第三方目錄** — 十多個 DSH 清單與索引會抓取 [`dsh-plugin` topic](https://github.com/topics/dsh-plugin)；[dshfind](https://dshfind.com/plugins?q=PerryLink) 收錄家族外掛並展示下載徽章，旗艦 `dsh-auto-review` 帶有 [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review)。
-
----
-
-<sub>每個數字的測量方式見 [INSTRUMENTATION.md](https://github.com/PerryLink/perrylink/blob/main/INSTRUMENTATION.md)，每輪修正見 [CHANGELOG.md](https://github.com/PerryLink/perrylink/blob/main/CHANGELOG.md)。</sub>

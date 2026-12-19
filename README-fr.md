@@ -145,7 +145,3 @@ La famille se compose de **trois couches et d'une ligne séparée de modèles de
 - **DSH Desktop Market** — ajoutez `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json` dans Market → Sources pour parcourir la famille dans l'application (**173 paquets, catalogue généré le 2026-12-13**).
 - **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink) et GitHub Actions** — quatre serveurs MCP sont publiés depuis leurs workflows de release via GitHub OIDC : `dsh-cert-mcp` (gelé, référence uniquement), `dsh-customs-mcp`, `jevcore-mcp` et `laya-mcp` ; [dsh-github](https://github.com/PerryLink/dsh-github) et [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) fournissent aussi des composite actions (`uses: PerryLink/dsh-test-drive@vX`).
 - **Annuaires tiers** — plus d'une douzaine de listes et d'index DSH ingèrent le [topic `dsh-plugin`](https://github.com/topics/dsh-plugin) ; [dshfind](https://dshfind.com/plugins?q=PerryLink) référence les plugins de la famille avec des badges de téléchargement, et le fer de lance `dsh-auto-review` porte un [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review).
-
----
-
-<sub>Comment chaque chiffre est mesuré : [INSTRUMENTATION.md](https://github.com/PerryLink/perrylink/blob/main/INSTRUMENTATION.md) · Ce que chaque cycle a corrigé : [CHANGELOG.md](https://github.com/PerryLink/perrylink/blob/main/CHANGELOG.md).</sub>
