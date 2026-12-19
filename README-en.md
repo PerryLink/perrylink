@@ -23,13 +23,13 @@ I'm PerryLink, an independent open-source developer based in Beijing, not affili
 | What | Where |
 |---|---|
 | **Install and use** — install the mainline in one step or browse the online plugin market | [dsh-kit](https://github.com/PerryLink/dsh-kit) · [online plugin catalogue](https://perrylink.github.io/) · [task market](https://perrylink.github.io/dsh-plugins/market.html) |
-| **Explore the full ecosystem** — index of 173 active + 13 archived repositories | [FAMILY.md](./FAMILY.md) · [ecosystem overview](https://perrylink.github.io/dsh-plugins/family.html) |
+| **Explore the full ecosystem** — as of 2026-12-19, 228 owned dsh-* repositories on GitHub (215 active + 13 archived) | [FAMILY.md](./FAMILY.md) · [ecosystem overview](https://perrylink.github.io/dsh-plugins/family.html) · [GitHub repository list](https://github.com/PerryLink?tab=repositories&q=dsh-) |
 | **Build DSH plugins** — ENTRY/FLOW/BOOST standards, guides, and toolchain | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
 | **Standalone specialist tools** — local typed decisions and public-source temporal evidence | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) |
 
 ## 📦 The DSH plugin family
 
-The family is **three layers plus a separate decision-model line**, not a single install list. Every repository is indexed in **[FAMILY.md](./FAMILY.md)**, and the public catalogue lives at **[perrylink.github.io](https://perrylink.github.io/)**.
+The family is **three layers plus a separate decision-model line**; grouped entries are indexed in **[FAMILY.md](./FAMILY.md)**, and the public catalogue lives at **[perrylink.github.io](https://perrylink.github.io/)**.
 
 | Group | Count | Start here |
 |---|---:|---|
@@ -43,7 +43,7 @@ The family is **three layers plus a separate decision-model line**, not a single
 | 🦭 Phocinae — typed decisions: server, guard, MCP, CLI, rulepack, DSH plugins | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [all 12](./FAMILY.md#7-phocinae) |
 | 📦 Catalogs & install — dsh-kit, catalog, portal, family site | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [all 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> Note: verified against [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json), the family roster has **137 entries** (126 active / 8 frozen / 3 retired): 43 mainline, 62 compliance checkers, 29 domain operations, and 3 infrastructure. The table above groups repositories by purpose as in FAMILY.md; a repository can appear in more than one group, so group counts are not additive. The 12 Phocinae repositories sit outside the roster; see [FAMILY.md](./FAMILY.md) for grouped details and [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) for install scope.
+> Note: as of 2026-12-19, PerryLink owns **228 non-fork dsh-* repositories** on GitHub (215 active / 13 archived). [FAMILY.md](./FAMILY.md) is a 2026-12-14 index snapshot, not the full set; the [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) roster has **137 entries** (126 active / 8 frozen / 3 retired): 43 mainline, 62 compliance checkers, 29 domain operations, and 3 infrastructure. The table above groups repositories by purpose as in FAMILY.md; a repository can appear in more than one group, so group counts are not additive. The 12 Phocinae repositories sit outside the roster; see [FAMILY.md](./FAMILY.md) for grouped details and [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) for install scope.
 
 ## 🔧 Upstream contributions
 

@@ -23,13 +23,13 @@ Soy PerryLink, desarrollador open source independiente en Pekín, sin relación 
 | Qué | Dónde |
 |---|---|
 | **Instalar y usar** — instala la línea principal en un paso o explora el mercado online de plugins | [dsh-kit](https://github.com/PerryLink/dsh-kit) · [catálogo online de plugins](https://perrylink.github.io/) · [mercado de tareas](https://perrylink.github.io/dsh-plugins/market.html) |
-| **Explorar todo el ecosistema** — índice de 173 repositorios activos + 13 archivados | [FAMILY.md](./FAMILY.md) · [vista general del ecosistema](https://perrylink.github.io/dsh-plugins/family.html) |
+| **Explorar todo el ecosistema** — al 2026-12-19, 228 repositorios dsh-* propios en GitHub (215 activos + 13 archivados) | [FAMILY.md](./FAMILY.md) · [vista general del ecosistema](https://perrylink.github.io/dsh-plugins/family.html) · [lista de repositorios en GitHub](https://github.com/PerryLink?tab=repositories&q=dsh-) |
 | **Desarrollar plugins DSH** — estándares ENTRY/FLOW/BOOST, guías y cadena de herramientas | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
 | **Herramientas especializadas independientes** — decisiones tipadas locales y evidencia temporal de fuentes públicas | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) |
 
 ## 📦 La familia completa de plugins DSH
 
-La familia son **tres capas más una línea separada de modelos de decisión**, no una única lista de instalación. Cada repositorio está indexado en **[FAMILY.md](./FAMILY.md)**, y el catálogo público está en **[perrylink.github.io](https://perrylink.github.io/)**.
+La familia son **tres capas más una línea separada de modelos de decisión**; el índice por grupos está en **[FAMILY.md](./FAMILY.md)** y el catálogo público en **[perrylink.github.io](https://perrylink.github.io/)**.
 
 | Grupo | Cantidad | Empieza aquí |
 |---|---:|---|
@@ -43,7 +43,7 @@ La familia son **tres capas más una línea separada de modelos de decisión**, 
 | 🦭 Phocinae — decisiones tipadas: servidor, guard, MCP, CLI, rulepack, plugins de DSH | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [los 12](./FAMILY.md#7-phocinae) |
 | 📦 Catálogos e instalación — dsh-kit, catalog, portal, sitio de la familia | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [los 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> Nota: según [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json), la lista de la familia tiene **137 entradas** (126 activas / 8 congeladas / 3 retiradas): 43 de línea principal, 62 verificadores de cumplimiento, 29 de operaciones de dominio y 3 de infraestructura. La tabla superior agrupa por uso según FAMILY.md; un repositorio puede aparecer en varios grupos, así que las cifras por grupo no son sumables. Los 12 repositorios de Phocinae quedan fuera de la lista; consulta [FAMILY.md](./FAMILY.md) para el detalle por grupos y [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) para el alcance de instalación.
+> Nota: al 2026-12-19, PerryLink tiene **228 repositorios dsh-* no fork** en GitHub (215 activos / 13 archivados). [FAMILY.md](./FAMILY.md) es una instantánea de índice del 2026-12-14, no el conjunto completo; la lista de [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) tiene **137 entradas** (126 activas / 8 congeladas / 3 retiradas): 43 de línea principal, 62 verificadores de cumplimiento, 29 de operaciones de dominio y 3 de infraestructura. La tabla superior agrupa por uso según FAMILY.md; un repositorio puede aparecer en varios grupos, así que las cifras por grupo no son sumables. Los 12 repositorios de Phocinae quedan fuera de la lista; consulta [FAMILY.md](./FAMILY.md) para el detalle por grupos y [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) para el alcance de instalación.
 
 ## 🔧 Contribuciones upstream
 

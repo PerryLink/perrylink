@@ -23,13 +23,13 @@
 | Что | Где |
 |---|---|
 | **Установить и использовать** — установите основную линию одним шагом или откройте онлайн-маркет плагинов | [dsh-kit](https://github.com/PerryLink/dsh-kit) · [онлайн-каталог плагинов](https://perrylink.github.io/) · [маркет задач](https://perrylink.github.io/dsh-plugins/market.html) |
-| **Изучить всю экосистему** — индекс из 173 активных + 13 архивных репозиториев | [FAMILY.md](./FAMILY.md) · [обзор экосистемы](https://perrylink.github.io/dsh-plugins/family.html) |
+| **Изучить всю экосистему** — по состоянию на 2026-12-19, 228 собственных репозиториев dsh-* на GitHub (215 активных + 13 архивных) | [FAMILY.md](./FAMILY.md) · [обзор экосистемы](https://perrylink.github.io/dsh-plugins/family.html) · [список репозиториев на GitHub](https://github.com/PerryLink?tab=repositories&q=dsh-) |
 | **Разрабатывать DSH-плагины** — стандарты ENTRY/FLOW/BOOST, руководства и инструментарий | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
 | **Независимые специализированные инструменты** — локальные типизированные решения и временные доказательства из публичных источников | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) |
 
 ## 📦 Полное семейство DSH-плагинов
 
-Семейство состоит из **трёх слоёв и отдельной линии моделей принятия решений**, а не из единого списка установки. Каждый репозиторий проиндексирован в **[FAMILY.md](./FAMILY.md)**, публичный каталог находится на **[perrylink.github.io](https://perrylink.github.io/)**.
+Семейство состоит из **трёх слоёв и отдельной линии моделей принятия решений**; индекс по группам — в **[FAMILY.md](./FAMILY.md)**, публичный каталог — на **[perrylink.github.io](https://perrylink.github.io/)**.
 
 | Группа | Количество | С чего начать |
 |---|---:|---|
@@ -43,7 +43,7 @@
 | 🦭 Phocinae — типизированные решения: сервер, guard, MCP, CLI, rulepack, DSH-плагины | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [все 12](./FAMILY.md#7-phocinae) |
 | 📦 Каталоги и установка — dsh-kit, catalog, portal, сайт семейства | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [все 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> Примечание: по данным [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) в реестре семейства **137 записей** (126 активных / 8 замороженных / 3 выведенных из эксплуатации): 43 основной линии, 62 проверки комплаенса, 29 отраслевых операций и 3 инфраструктуры. Таблица выше сгруппирована по назначению, как в FAMILY.md; один репозиторий может входить в несколько групп, поэтому числа по группам нельзя складывать. 12 репозиториев Phocinae не входят в реестр; подробнее о группах — в [FAMILY.md](./FAMILY.md), об области установки — в [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md).
+> Примечание: по состоянию на 2026-12-19 у PerryLink на GitHub **228 собственных репозиториев dsh-* (без форков)**: 215 активных и 13 архивных. [FAMILY.md](./FAMILY.md) — снимок индекса от 2026-12-14, а не полный набор; в реестре [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) **137 записей** (126 активных / 8 замороженных / 3 выведенных из эксплуатации): 43 основной линии, 62 проверки комплаенса, 29 отраслевых операций и 3 инфраструктуры. Таблица выше сгруппирована по назначению, как в FAMILY.md; один репозиторий может входить в несколько групп, поэтому числа по группам нельзя складывать. 12 репозиториев Phocinae не входят в реестр; подробнее о группах — в [FAMILY.md](./FAMILY.md), об области установки — в [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md).
 
 ## 🔧 Вклад в upstream-проекты
 

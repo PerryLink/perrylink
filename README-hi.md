@@ -23,13 +23,13 @@
 | क्या | कहाँ |
 |---|---|
 | **सीधे इंस्टॉल करके उपयोग करें** — एक कदम में मेनलाइन इंस्टॉल करें या ऑनलाइन प्लगइन मार्केट देखें | [dsh-kit](https://github.com/PerryLink/dsh-kit) · [ऑनलाइन प्लगइन सूची](https://perrylink.github.io/) · [टास्क मार्केट](https://perrylink.github.io/dsh-plugins/market.html) |
-| **पूरा इकोसिस्टम देखें** — 173 सक्रिय + 13 संग्रहीत रिपॉज़िटरी की सूची | [FAMILY.md](./FAMILY.md) · [इकोसिस्टम अवलोकन](https://perrylink.github.io/dsh-plugins/family.html) |
+| **पूरा इकोसिस्टम देखें** — 2026-12-19 तक GitHub पर PerryLink की 228 dsh-* रिपॉज़िटरी (215 सक्रिय + 13 संग्रहीत) | [FAMILY.md](./FAMILY.md) · [इकोसिस्टम अवलोकन](https://perrylink.github.io/dsh-plugins/family.html) · [GitHub रिपॉज़िटरी सूची](https://github.com/PerryLink?tab=repositories&q=dsh-) |
 | **DSH प्लगइन बनाएँ** — ENTRY/FLOW/BOOST मानक, गाइड और टूलचेन | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
 | **स्वतंत्र विशेष टूल** — स्थानीय typed निर्णय और सार्वजनिक-स्रोत समय-साक्ष्य | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) |
 
 ## 📦 DSH प्लगइन परिवार
 
-यह परिवार **तीन परतों और एक अलग निर्णय-मॉडल शाखा** से बना है, कोई एकल इंस्टॉल सूची नहीं। हर रिपॉज़िटरी **[FAMILY.md](./FAMILY.md)** में अनुक्रमित है, और सार्वजनिक कैटलॉग **[perrylink.github.io](https://perrylink.github.io/)** पर है।
+यह परिवार **तीन परतों और एक अलग निर्णय-मॉडल शाखा** से बना है; समूह-वार सूची **[FAMILY.md](./FAMILY.md)** में और सार्वजनिक कैटलॉग **[perrylink.github.io](https://perrylink.github.io/)** पर है।
 
 | समूह | संख्या | यहाँ से शुरू करें |
 |---|---:|---|
@@ -43,7 +43,7 @@
 | 🦭 Phocinae — typed निर्णय: सर्वर, guard, MCP, CLI, rulepack, DSH प्लगइन | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [सभी 12](./FAMILY.md#7-phocinae) |
 | 📦 कैटलॉग और इंस्टॉल — dsh-kit, catalog, portal, परिवार साइट | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [सभी 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> नोट: [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) से सत्यापित परिवार सूची में **137 प्रविष्टियाँ** (126 सक्रिय / 8 फ़्रोज़न / 3 रिटायर्ड) हैं: मेनलाइन 43, Compliance जाँचक 62, डोमेन संचालन 29 और इंफ़्रास्ट्रक्चर 3। ऊपर की तालिका FAMILY.md के अनुसार उपयोग के आधार पर समूहित है; एक ही रिपॉज़िटरी कई समूहों में आ सकती है, इसलिए समूहों की संख्या सीधे नहीं जोड़ी जा सकती। Phocinae की 12 रिपॉज़िटरी इस सूची से बाहर हैं; समूह विवरण [FAMILY.md](./FAMILY.md) और इंस्टॉल दायरा [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) में देखें।
+> नोट: 2026-12-19 तक GitHub पर PerryLink के पास **228 गैर-फ़ोर्क dsh-* रिपॉज़िटरी** हैं (215 सक्रिय / 13 संग्रहीत)। [FAMILY.md](./FAMILY.md) 2026-12-14 का सूची स्नैपशॉट है, पूरी सूची नहीं; [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) सूची में **137 प्रविष्टियाँ** (126 सक्रिय / 8 फ़्रोज़न / 3 रिटायर्ड) हैं: मेनलाइन 43, Compliance जाँचक 62, डोमेन संचालन 29 और इंफ़्रास्ट्रक्चर 3। ऊपर की तालिका FAMILY.md के अनुसार उपयोग के आधार पर समूहित है; एक ही रिपॉज़िटरी कई समूहों में आ सकती है, इसलिए समूहों की संख्या सीधे नहीं जोड़ी जा सकती। Phocinae की 12 रिपॉज़िटरी इस सूची से बाहर हैं; समूह विवरण [FAMILY.md](./FAMILY.md) और इंस्टॉल दायरा [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) में देखें।
 
 ## 🔧 Upstream योगदान
 
