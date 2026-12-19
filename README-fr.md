@@ -13,7 +13,7 @@
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
 <a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1030-6e7781"></a>
-<img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781">
+<a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
 <a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-195%2F242-6e7781"></a>
 </p>
@@ -24,100 +24,10 @@ Je suis PerryLink, développeur open source indépendant basé à Pékin, sans l
 
 | Quoi | Où |
 |---|---|
-| **Index de la famille** — 173 actifs + 13 archivés à l'instantané du 2026-12-14 (non exhaustif ; voir FAMILY.md) | [FAMILY.md](./FAMILY.md) · [page du site](https://perrylink.github.io/dsh-plugins/family.html) |
-| **Preuves temporelles** — sources publiques, cinq horloges, TEG, conflits, rapports locaux vérifiables | [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [version 0.5.9](https://github.com/PerryLink/dsh-sherlock/releases/tag/v0.5.9) · [modèle temporel](https://github.com/PerryLink/dsh-sherlock/blob/main/docs/TIME-EVIDENCE-MODEL.md) |
-| **Normes et guides** — ENTRY/FLOW/BOOST, vérificateurs, texte des règles | [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
-| **Outils pour développeurs** — start / ready / tools / dev, une seule porte d'entrée | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-plugin-start](https://github.com/PerryLink/dsh-plugin-start) · [dsh-plugin-ready](https://github.com/PerryLink/dsh-plugin-ready) · [dsh-plugin-tools](https://github.com/PerryLink/dsh-plugin-tools) |
-| **Marché task-first** — 11 familles de tâches, cinq packs de scénarios, deux suites | [market](https://perrylink.github.io/dsh-plugins/market.html) · [market/index.json](https://perrylink.github.io/dsh-plugins/market/index.json) · [packs](https://perrylink.github.io/dsh-plugins/packs/finance.html) |
-| **Phocinae** — décisions typées locales, sans génération de texte | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) |
-| **Installer la ligne principale** — 41 éléments par défaut + 54 specs optionnelles | [dsh-kit](https://github.com/PerryLink/dsh-kit) · [plugins.txt](https://github.com/PerryLink/dsh-kit/blob/main/plugins.txt) |
-
-## 🔧 Contributions en amont
-
-Tous les dépôts ci-dessous sont externes à `PerryLink/*` et chaque ligne correspond à du travail fusionné ; les propositions ouvertes ne sont pas listées. Les ★ ont été mesurées le 2026-12-14 et ne constituent pas un classement. La troisième colonne nomme le propriétaire du projet, car le nom du compte seul ne permet pas de distinguer une entreprise, un organisme de normalisation ou une personne. Le tableau principal liste 30 dépôts au-dessus de 10,000★ ; le repli ci-dessous en liste 40 entre 1,000★ et 10,000★.
-
-| Dépôt | ★ | Propriétaire du projet |
-|---|---|---|
-| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,194 | **the ohmyzsh project** — the community `ohmyzsh` org; the Zsh configuration framework |
-| [dify](https://github.com/langgenius/dify) | 163,044 | **LangGenius** — the official `langgenius` org; the open-source LLM application platform (dify.ai) |
-| [axios](https://github.com/axios/axios) | 109,388 | **Axios** — the `axios` org; the promise-based HTTP client for the browser and Node.js |
-| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,167 | Punkpeye (Frank Fiegel) — individual maintainer; a community collection of MCP servers |
-| [deer-flow](https://github.com/bytedance/deer-flow) | 86,434 | **ByteDance** — the official `bytedance` org |
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet (rUv / Reuven Cohen) — individual maintainer |
-| [caddy](https://github.com/caddyserver/caddy) | 80,183 | the `caddyserver` org — independent open-source web server (caddyserver.com) |
-| [milvus](https://github.com/milvus-io/milvus) | 46,873 | **LF AI & Data Foundation** — the `milvus-io` org; the vector database project donated by Zilliz |
-| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,602 | `reactive-resume` org — independent open-source project (rxresu.me) |
-| [black](https://github.com/psf/black) | 42,294 | **Python Software Foundation** — the official `psf` org; the Black formatter |
-| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,111 | ajeetdsouza (Ajeet D'Souza) — individual maintainer; the smarter `cd` command |
-| [fiber](https://github.com/gofiber/fiber) | 40,489 | **the gofiber project** — the official `gofiber` org (gofiber.io), the Express-inspired Go web framework |
-| [laya](https://github.com/NandhaKishorM/laya) | 36,348 | NandhaKishorM — individual maintainer |
-| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,177 | `walkinglabs` community org — the harness-engineering tutorial site |
-| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26,649 | `awesome-dsh-plugin` org — community catalog, no company behind it |
-| [cli](https://github.com/urfave/cli) | 24,335 | the `urfave` org — community-maintained Go CLI framework |
-| [go-redis](https://github.com/redis/go-redis) | 22,299 | **Redis** — the `redis` org; the Go client for Redis |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | **Microsoft** — the official `microsoft` org |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | **Tencent** — the official `Tencent` org; the key-value store behind WeChat |
-| [ioredis](https://github.com/redis/ioredis) | 15,375 | **Redis** — the official `redis` org; the Node.js Redis client |
-| [dsh-market](https://github.com/dsh-market/dsh-market) | 14,698 | `dsh-market` org — the community plugin market behind dshmarket.com |
-| [pgx](https://github.com/jackc/pgx) | 14,636 | jackc (Jack Christensen) — individual maintainer; the PostgreSQL driver and toolkit for Go |
-| [nakama](https://github.com/heroiclabs/nakama) | 13,877 | **Heroic Labs** — the official `heroiclabs` org; the open-source game backend |
-| [txtai](https://github.com/neuml/txtai) | 13,841 | **NeuML** — the `txtai` project of NeuML, an independent open-source project |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | **DeepSeek** — the official `deepseek-ai` org |
-| [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | the `webpack` org — the bundle analysis plugin and CLI |
-| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,079 | **Tencent** — the official `Tencent` org |
-| [dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,804 | zhu1090093659 — individual maintainer |
-| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | **cordiverse** org — the kernel DeepSeek Harness vendors as `@deepseek-ai/cordis` |
-| [mcp](https://github.com/awslabs/mcp) | 10,026 | **Amazon Web Services (AWS)** — the official `awslabs` org |
-
-<details>
-<summary><b>Quarante autres entre 1,000★ et 10,000★ — une ligne chacun</b></summary>
-
-| Dépôt | ★ | Propriétaire du projet |
-|---|---|---|
-| [jc](https://github.com/kellyjonbrazil/jc) | 8,722 | kellyjonbrazil (Kelly Brazil) — individual maintainer |
-| [models.dev](https://github.com/anomalyco/models.dev) | 7,923 | `anomalyco` org — the model-catalogue site behind models.dev |
-| [openpencil](https://github.com/ZSeven-W/openpencil) | 7,609 | `ZSeven-W` org — an independent open-source vector-design tool |
-| [kraken](https://github.com/uber/kraken) | 6,789 | **Uber** — the official `uber` org; the Kraken P2P Docker registry |
-| [ouroboros](https://github.com/Q00/ouroboros) | 6,440 | Q00 (`@zep-us`) — individual maintainer |
-| [koishi](https://github.com/koishijs/koishi) | 6,376 | `koishijs` org — the cross-platform chatbot framework |
-| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,206 | sooperset — individual maintainer; an MCP server for Jira and Confluence |
-| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,063 | **Tencent** — the official `Tencent` org |
-| [client_golang](https://github.com/prometheus/client_golang) | 6,052 | **Prometheus** — the official `prometheus` org (CNCF project); the Go instrumentation client |
-| [skillhub](https://github.com/iflytek/skillhub) | 5,566 | **iFLYTEK** — the official `iflytek` org; self-hosted registry for agent skills |
-| [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 5,484 | `omdsh-dev` community org — the DeepSeek Harness sidebar plugin |
-| [go-sdk](https://github.com/modelcontextprotocol/go-sdk) | 5,472 | the `modelcontextprotocol` org — the Go SDK for MCP |
-| [aibrix](https://github.com/vllm-project/aibrix) | 5,250 | **the vLLM project** — the official `vllm-project` org |
-| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,077 | **Apple** — the official `apple` org |
-| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,882 | `agentclientprotocol` org — governed jointly by **Zed Industries** and **JetBrains** |
-| [docker-agent](https://github.com/docker/docker-agent) | 4,745 | **Docker, Inc.** — the official `docker` org |
-| [client_python](https://github.com/prometheus/client_python) | 4,388 | **Prometheus** — the official `prometheus` org (CNCF project); the Python instrumentation client |
-| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,100 | `anywhere-labs` community org — 3 public repos, created 2026-05; not a company |
-| [evalscope](https://github.com/modelscope/evalscope) | 3,816 | `modelscope` org — the ModelScope model-hub project |
-| [deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) | 3,796 | `dsh-tauri` community org — self-described non-official and non-commercial |
-| [content](https://github.com/nuxt/content) | 3,683 | **Nuxt** — the official `nuxt` org |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,615 | 0xsline — individual maintainer; a local-first conversational AI video editor |
-| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,293 | punkpeye (Frank Fiegel) — individual maintainer at Glama |
-| [minio-go](https://github.com/minio/minio-go) | 3,024 | **MinIO** — the official `minio` org; the Go client for MinIO and S3-compatible storage |
-| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,859 | `agentclientprotocol` org — governed by Zed and JetBrains |
-| [open5gs](https://github.com/open5gs/open5gs) | 2,841 | the `open5gs` 5G core project — community, no company owner |
-| [neural-compressor](https://github.com/intel/neural-compressor) | 2,737 | **Intel** — the official `intel` org; the neural-network compression toolkit |
-| [NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | 2,725 | **NVIDIA** — the official `NVIDIA` org |
-| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,689 | yibie — individual maintainer; community catalog for Jev |
-| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,233 | AnotiaWang — individual maintainer |
-| [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,842 | weibocom — the Weibo open-source org |
-| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,703 | punkpeye (Frank Fiegel) — individual maintainer at Glama |
-| [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) | 1,507 | AdamPlatin123 — individual maintainer, catalog is a generated artifact |
-| [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 1,443 | 0xsline — individual maintainer, community catalog |
-| [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 1,317 | ysr666 — individual maintainer |
-| [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 1,229 | `omdsh-dev` community org — the DeepSeek Harness browser sidebar extension |
-| [open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) | 1,212 | Anil Chandra Naidu Matcha — individual maintainer; local-first AI video recasting |
-| [dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 1,148 | the `omdsh-dev` community org — the DSH generative-UI plugin |
-| [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,077 | Anil Chandra Naidu Matcha — individual maintainer; Seedance 2.6 API guide |
-| [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 1,057 | Electricitysheep — individual maintainer; the DSH handbook |
-
-</details>
-
-**51 autres dépôts externes sous 1,000★** portent du travail fusionné et sont comptés dans le total de **1,030** pull requests fusionnées ; ils ne sont pas listés individuellement.
+| **Installer et utiliser** — installez la ligne principale en une étape ou parcourez le marché en ligne des plugins | [dsh-kit](https://github.com/PerryLink/dsh-kit) · [catalogue en ligne des plugins](https://perrylink.github.io/) · [marché des tâches](https://perrylink.github.io/dsh-plugins/market.html) |
+| **Explorer tout l'écosystème** — index de 173 dépôts actifs + 13 archivés | [FAMILY.md](./FAMILY.md) · [vue d'ensemble de l'écosystème](https://perrylink.github.io/dsh-plugins/family.html) |
+| **Développer des plugins DSH** — normes ENTRY/FLOW/BOOST, guides et chaîne d'outils | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
+| **Outils spécialisés indépendants** — décisions typées locales et preuves temporelles issues de sources publiques | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) |
 
 ## 📦 La famille complète de plugins DSH
 
@@ -125,30 +35,118 @@ La famille se compose de **trois couches et d'une ligne séparée de modèles de
 
 | Groupe | Nombre | Commencer ici |
 |---|---:|---|
-| 🧭 Normes et contrôles — conformité ENTRY/FLOW, texte des règles, certification, clinic, score, preflight | 7 | [standards](https://github.com/PerryLink/dsh-standards) · [spec](https://github.com/PerryLink/dsh-plugin-spec) · [clinic](https://github.com/PerryLink/dsh-clinic)<br>[certification](https://github.com/PerryLink/dsh-certification) · [score](https://github.com/PerryLink/dsh-score) · [les 7](./FAMILY.md#1-three-level-standards-and-checks) |
-| 📘 Guides — guide ENTRY/FLOW/BOOST et manuel pratique | 2 | [guide](https://github.com/PerryLink/dsh-plugin-guide) · [primer](https://github.com/PerryLink/dsh-primer) |
-| 🛠️ Chaîne d'outils pour développeurs — start / ready / tools / dev / scaffold / codemod / test-drive | 8 | [dev](https://github.com/PerryLink/dsh-plugin-dev) · [start](https://github.com/PerryLink/dsh-plugin-start) · [scaffold](https://github.com/PerryLink/dsh-scaffold)<br>[codemod](https://github.com/PerryLink/dsh-codemod) · [test-drive](https://github.com/PerryLink/dsh-test-drive) · [les 8](./FAMILY.md#3-developer-toolchain) |
-| 🧩 Plugins d'exécution — sécurité, flux de travail, UX, recherche, observabilité, messagerie, expérience développeur | 32 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report)<br>[memento](https://github.com/PerryLink/dsh-memento) · [permission-rules](https://github.com/PerryLink/dsh-permission-rules) · [les 32](./FAMILY.md#4-runtime-plugins) |
-| **Traduction** — traduction d'interface pleine page sur la route de modèle de la session ; l'ancien plugin de paramètres/réparation JSON est désormais `dsh-param-repair` | — | [dsh-translate](https://github.com/PerryLink/dsh-translate) · [dsh-param-repair](https://github.com/PerryLink/dsh-param-repair) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
-| **Preuves temporelles** — atelier local de chronologies et de conflits issus de sources publiques ; pas de site hébergé, de recherche d'identité ni de verdict vrai/faux | — | [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [modèle temporel](https://github.com/PerryLink/dsh-sherlock/blob/main/docs/TIME-EVIDENCE-MODEL.md) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
-| ✅ Vérificateurs de conformité — suite de 53 vérificateurs et nouveaux outils de vérification/audit | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger)<br>[excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [index des vérificateurs](https://perrylink.github.io/zh/checkers/) · [les 62](./FAMILY.md#5-compliance-checkers) |
-| 🏢 Opérations métier — finance, juridique, commerce, RH, construction, ESG, qualité, documents | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice)<br>[legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [market](https://perrylink.github.io/dsh-plugins/market.html) · [les 29](./FAMILY.md#6-domain-operations) |
-| 🦭 Phocinae — décisions typées : serveur, guard, MCP, CLI, rulepack, plugins DSH | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence)<br>[batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [context-verdict](https://github.com/Phocinae/dsh-context-verdict) · [les 12](./FAMILY.md#7-phocinae) |
-| 📦 Catalogues et installation — dsh-kit, catalog, portal, site de la famille | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog)<br>[site](https://perrylink.github.io/dsh-plugins/) · [les 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
+| 🧭 Normes et contrôles — conformité ENTRY/FLOW, texte des règles, certification, clinic, score, preflight | 7 | [standards](https://github.com/PerryLink/dsh-standards) · [spec](https://github.com/PerryLink/dsh-plugin-spec) · [clinic](https://github.com/PerryLink/dsh-clinic) · [certification](https://github.com/PerryLink/dsh-certification) · [les 7](./FAMILY.md#1-three-level-standards-and-checks) |
+| 📘 Guides — guide ENTRY/FLOW/BOOST et manuel pratique | 2 | [guide](https://github.com/PerryLink/dsh-plugin-guide) · [primer](https://github.com/PerryLink/dsh-primer) · [les 2](./FAMILY.md#2-three-level-guides) |
+| 🛠️ Chaîne d'outils pour développeurs — start / ready / tools / dev / scaffold / codemod / test-drive | 8 | [dev](https://github.com/PerryLink/dsh-plugin-dev) · [start](https://github.com/PerryLink/dsh-plugin-start) · [scaffold](https://github.com/PerryLink/dsh-scaffold) · [test-drive](https://github.com/PerryLink/dsh-test-drive) · [les 8](./FAMILY.md#3-developer-toolchain) |
+| 🧩 Plugins d'exécution — sécurité, flux de travail, UX, recherche, observabilité, messagerie, expérience développeur | 32 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report) · [memento](https://github.com/PerryLink/dsh-memento) · [les 32](./FAMILY.md#4-runtime-plugins) |
+| 🔎 Ateliers spécialisés — traduction pleine page, réparation de paramètres et atelier de chronologies/conflits issus de sources publiques | 3 | [dsh-translate](https://github.com/PerryLink/dsh-translate) · [dsh-param-repair](https://github.com/PerryLink/dsh-param-repair) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
+| ✅ Vérificateurs de conformité — suite de 53 vérificateurs et nouveaux outils de vérification/audit | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) · [excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [les 62](./FAMILY.md#5-compliance-checkers) |
+| 🏢 Opérations métier — finance, juridique, commerce, RH, construction, ESG, qualité, documents | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice) · [legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [les 29](./FAMILY.md#6-domain-operations) |
+| 🦭 Phocinae — décisions typées : serveur, guard, MCP, CLI, rulepack, plugins DSH | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [les 12](./FAMILY.md#7-phocinae) |
+| 📦 Catalogues et installation — dsh-kit, catalog, portal, site de la famille | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [les 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-Chaque ligne ne donne que des points d'entrée représentatifs, et `all N` ouvre la section complète dans [FAMILY.md](./FAMILY.md) ; seul `dsh-phocinae` compte dans la liste 126/137, tandis que les 11 autres dépôts Phocinae forment une ligne d'org distincte, hors de ces décomptes.
+> Remarque : la liste principale runtime et domaine compte **137 entrées** (126 actives / 8 gelées / 3 retirées), et les 11 autres dépôts Phocinae forment une ligne d'org distincte ; voir [FAMILY.md](./FAMILY.md) et [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) pour la liste complète, la portée d'installation et les détails sur les entrées gelées/retirées.
 
-Les entrées gelées, déplacées et retirées sont dans [FAMILY.md](./FAMILY.md#9-frozen-moved-and-retired).
+## 🔧 Contributions en amont
 
-La liste principale runtime/domaine compte **137 lignes : 126 actives, 8 gelées et 3 retirées** ; la portée d'installation est dans [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) et le détail par dépôt dans [FAMILY.md](./FAMILY.md).
+1,030 pull requests fusionnées dans 121 dépôts externes (travail fusionné uniquement ; ★ à l'instantané du 2026-12-14) : le tableau principal présente 15 dépôts représentatifs, les 15 autres au-dessus de 10,000★ et les 40 entre 1,000★ et 10,000★ figurent dans les replis ci-dessous, et 51 autres sous 1,000★ sont comptés dans le total.
+
+| Dépôt | ★ | Propriétaire et positionnement |
+|---|---:|---|
+| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,194 | la communauté ohmyzsh · framework de configuration Zsh |
+| [dify](https://github.com/langgenius/dify) | 163,044 | LangGenius officiel · plateforme d'applications LLM open source |
+| [axios](https://github.com/axios/axios) | 109,388 | l'organisation Axios · client HTTP basé sur les promesses pour navigateurs et Node.js |
+| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,167 | Punkpeye (Frank Fiegel), mainteneur individuel · collection communautaire de serveurs MCP |
+| [deer-flow](https://github.com/bytedance/deer-flow) | 86,434 | ByteDance officiel |
+| [caddy](https://github.com/caddyserver/caddy) | 80,183 | l'organisation caddyserver · serveur web open source indépendant |
+| [milvus](https://github.com/milvus-io/milvus) | 46,873 | LF AI & Data Foundation · base de données vectorielle milvus-io |
+| [black](https://github.com/psf/black) | 42,294 | Python Software Foundation officiel · formateur de code Black |
+| [fiber](https://github.com/gofiber/fiber) | 40,489 | le projet gofiber officiel · framework web Go |
+| [go-redis](https://github.com/redis/go-redis) | 22,299 | Redis officiel · client Go pour Redis |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | Microsoft officiel |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | Tencent officiel · stockage clé-valeur derrière WeChat |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | DeepSeek officiel |
+| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | l'organisation cordiverse · noyau de plugins pour DSH |
+| [mcp](https://github.com/awslabs/mcp) | 10,026 | Amazon Web Services (AWS) officiel |
+
+<details>
+<summary><b>Afficher les 15 autres dépôts externes au-dessus de 10,000★</b></summary>
+
+| Dépôt | ★ | Propriétaire et positionnement |
+|---|---:|---|
+| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet (rUv / Reuven Cohen), mainteneur individuel |
+| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,602 | l'organisation reactive-resume · projet open source indépendant |
+| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,111 | ajeetdsouza (Ajeet D'Souza), mainteneur individuel · commande cd plus intelligente |
+| [laya](https://github.com/NandhaKishorM/laya) | 36,348 | NandhaKishorM, mainteneur individuel |
+| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,177 | l'organisation communautaire walkinglabs · site de tutoriels sur le harness engineering |
+| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26,649 | l'organisation awesome-dsh-plugin · catalogue communautaire |
+| [cli](https://github.com/urfave/cli) | 24,335 | l'organisation urfave · framework CLI Go maintenu par la communauté |
+| [ioredis](https://github.com/redis/ioredis) | 15,375 | Redis officiel · client Redis pour Node.js |
+| [dsh-market](https://github.com/dsh-market/dsh-market) | 14,698 | l'organisation dsh-market · marketplace de plugins communautaire |
+| [pgx](https://github.com/jackc/pgx) | 14,636 | jackc (Jack Christensen), mainteneur individuel · pilote et boîte à outils PostgreSQL pour Go |
+| [nakama](https://github.com/heroiclabs/nakama) | 13,877 | Heroic Labs officiel · backend de jeu open source |
+| [txtai](https://github.com/neuml/txtai) | 13,841 | projet open source indépendant de NeuML |
+| [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | l'organisation webpack · plugin d'analyse de bundles et CLI |
+| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,079 | Tencent officiel |
+| [dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,804 | zhu1090093659, mainteneur individuel |
+
+</details>
+
+<details>
+<summary><b>Afficher 40 dépôts externes entre 1,000★ et 10,000★</b></summary>
+
+| Dépôt | ★ | Propriétaire et positionnement |
+|---|---:|---|
+| [jc](https://github.com/kellyjonbrazil/jc) | 8,722 | kellyjonbrazil (Kelly Brazil), mainteneur individuel |
+| [models.dev](https://github.com/anomalyco/models.dev) | 7,923 | l'organisation anomalyco · site de catalogue de modèles |
+| [openpencil](https://github.com/ZSeven-W/openpencil) | 7,609 | l'organisation ZSeven-W · outil de design vectoriel open source indépendant |
+| [kraken](https://github.com/uber/kraken) | 6,789 | Uber officiel · registre Docker P2P Kraken |
+| [ouroboros](https://github.com/Q00/ouroboros) | 6,440 | Q00 (@zep-us), mainteneur individuel |
+| [koishi](https://github.com/koishijs/koishi) | 6,376 | l'organisation koishijs · framework de chatbots multiplateforme |
+| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,206 | sooperset, mainteneur individuel · serveur MCP pour Jira et Confluence |
+| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,063 | Tencent officiel |
+| [client_golang](https://github.com/prometheus/client_golang) | 6,052 | Prometheus officiel · client d'instrumentation Go |
+| [skillhub](https://github.com/iflytek/skillhub) | 5,566 | iFLYTEK officiel · registre auto-hébergé de compétences d'agents |
+| [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 5,484 | l'organisation communautaire omdsh-dev · plugin de barre latérale DSH |
+| [go-sdk](https://github.com/modelcontextprotocol/go-sdk) | 5,472 | l'organisation modelcontextprotocol · SDK Go pour MCP |
+| [aibrix](https://github.com/vllm-project/aibrix) | 5,250 | le projet vLLM officiel |
+| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,077 | Apple officiel |
+| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,882 | l'organisation agentclientprotocol · gouverné conjointement par Zed Industries et JetBrains |
+| [docker-agent](https://github.com/docker/docker-agent) | 4,745 | Docker, Inc. officiel |
+| [client_python](https://github.com/prometheus/client_python) | 4,388 | Prometheus officiel · client d'instrumentation Python |
+| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,100 | l'organisation communautaire anywhere-labs |
+| [evalscope](https://github.com/modelscope/evalscope) | 3,816 | l'organisation modelscope · projet de hub de modèles ModelScope |
+| [deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) | 3,796 | l'organisation communautaire dsh-tauri |
+| [content](https://github.com/nuxt/content) | 3,683 | Nuxt officiel |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,615 | 0xsline, mainteneur individuel · éditeur vidéo IA conversationnel local-first |
+| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,293 | punkpeye (Frank Fiegel), mainteneur individuel |
+| [minio-go](https://github.com/minio/minio-go) | 3,024 | MinIO officiel · client Go pour MinIO et le stockage compatible S3 |
+| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,859 | l'organisation agentclientprotocol · gouverné par Zed et JetBrains |
+| [open5gs](https://github.com/open5gs/open5gs) | 2,841 | la communauté open5gs · projet de cœur de réseau 5G |
+| [neural-compressor](https://github.com/intel/neural-compressor) | 2,737 | Intel officiel · boîte à outils de compression de réseaux neuronaux |
+| [NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | 2,725 | NVIDIA officiel |
+| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,689 | yibie, mainteneur individuel · catalogue communautaire pour Jev |
+| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,233 | AnotiaWang, mainteneur individuel |
+| [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,842 | weibocom · organisation open source Weibo |
+| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,703 | punkpeye (Frank Fiegel), mainteneur individuel |
+| [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) | 1,507 | AdamPlatin123, mainteneur individuel · catalogue généré |
+| [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 1,443 | 0xsline, mainteneur individuel · catalogue communautaire |
+| [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 1,317 | ysr666, mainteneur individuel |
+| [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 1,229 | l'organisation communautaire omdsh-dev · extension de barre latérale navigateur pour DSH |
+| [open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) | 1,212 | Anil Chandra Naidu Matcha, mainteneur individuel · recasting vidéo IA local-first |
+| [dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 1,148 | l'organisation communautaire omdsh-dev · plugin d'UI générative pour DSH |
+| [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,077 | Anil Chandra Naidu Matcha, mainteneur individuel · guide de l'API Seedance 2.6 |
+| [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 1,057 | Electricitysheep, mainteneur individuel · manuel DSH |
+
+</details>
 
 ## 🌍 Distribution et miroirs
 
 - **GitHub / Gitee / GitCode** — les sources, la CI et les versions vivent sur GitHub ; [Gitee](https://gitee.com/perrylink) assure un miroir de la famille active (branches par défaut et tags, dernière synchronisation réussie le 2026-12-14) pour que les lecteurs de Chine continentale puissent naviguer ou cloner sans proxy, et [GitCode](https://gitcode.com/PerryLink) est un second miroir.
-- **[npm](https://www.npmjs.com/search?q=perrylink) et provenance SLSA** — le compte npm `perrylink` détient **242 noms et 3,409 versions** (recherche registry `maintainer:perrylink`, 2026-12-14) ; **195** disposent d'une attestation de provenance SLSA sur au moins une version, **189** sur le `latest` actuel et **47** sur aucune. Les téléchargements s'élèvent à **496,144 sur les 30 jours jusqu'au 2026-12-13**, avec une série complète de 30 jours pour les 242 noms.
+- **[npm](https://www.npmjs.com/search?q=perrylink) et provenance SLSA** — le compte `perrylink` détient **242 noms et 3,409 versions**, dont **195** disposent d'une attestation de provenance SLSA sur au moins une version ; les téléchargements s'élèvent à **496,144 sur les 30 jours jusqu'au 2026-12-13**.
 - **DSH Desktop Market** — ajoutez `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json` dans Market → Sources pour parcourir la famille dans l'application (**173 paquets, catalogue généré le 2026-12-13**).
 - **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink) et GitHub Actions** — quatre serveurs MCP sont publiés depuis leurs workflows de release via GitHub OIDC : `dsh-cert-mcp` (gelé, référence uniquement), `dsh-customs-mcp`, `jevcore-mcp` et `laya-mcp` ; [dsh-github](https://github.com/PerryLink/dsh-github) et [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) fournissent aussi des composite actions (`uses: PerryLink/dsh-test-drive@vX`).
-- **Annuaires tiers** — plus d'une douzaine de listes et d'index DSH ingèrent le [topic `dsh-plugin`](https://github.com/topics/dsh-plugin) ; [dshfind](https://dshfind.com/plugins?q=PerryLink) publie des badges de téléchargement pour **9** plugins de la famille (paliers arrondis totalisant **45,500+**) et le fer de lance `dsh-auto-review` porte un [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review).
+- **Annuaires tiers** — plus d'une douzaine de listes et d'index DSH ingèrent le [topic `dsh-plugin`](https://github.com/topics/dsh-plugin) ; [dshfind](https://dshfind.com/plugins?q=PerryLink) référence les plugins de la famille avec des badges de téléchargement, et le fer de lance `dsh-auto-review` porte un [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review).
 
 ---
 

@@ -13,7 +13,7 @@
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
 <a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1030-6e7781"></a>
-<img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781">
+<a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-496.1k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
 <a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-195%2F242-6e7781"></a>
 </p>
@@ -24,100 +24,10 @@
 
 | 내용 | 위치 |
 |---|---|
-| **패밀리 색인** — 2026-12-14 스냅샷 기준 173개 활성 + 13개 보관(전체 목록은 아니며 FAMILY.md 참고) | [FAMILY.md](./FAMILY.md) · [사이트 페이지](https://perrylink.github.io/dsh-plugins/family.html) |
-| **시간 증거** — 공개 출처, 다섯 개의 시계, TEG, 충돌, 검토 가능한 로컬 보고서 | [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [0.5.9 릴리스](https://github.com/PerryLink/dsh-sherlock/releases/tag/v0.5.9) · [시간 모델](https://github.com/PerryLink/dsh-sherlock/blob/main/docs/TIME-EVIDENCE-MODEL.md) |
-| **표준과 가이드** — ENTRY/FLOW/BOOST, 검사기, 규칙 문서 | [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
-| **개발자 도구** — start / ready / tools / dev, 하나의 진입점 | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-plugin-start](https://github.com/PerryLink/dsh-plugin-start) · [dsh-plugin-ready](https://github.com/PerryLink/dsh-plugin-ready) · [dsh-plugin-tools](https://github.com/PerryLink/dsh-plugin-tools) |
-| **작업 우선 마켓** — 11개 작업군, 5개 시나리오 팩, 2개 스위트 | [market](https://perrylink.github.io/dsh-plugins/market.html) · [market/index.json](https://perrylink.github.io/dsh-plugins/market/index.json) · [packs](https://perrylink.github.io/dsh-plugins/packs/finance.html) |
-| **Phocinae** — 텍스트 생성 없는 로컬 타입 기반 의사결정 | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) |
-| **메인라인 설치** — 기본 41개 + 선택 사양 spec 54개 | [dsh-kit](https://github.com/PerryLink/dsh-kit) · [plugins.txt](https://github.com/PerryLink/dsh-kit/blob/main/plugins.txt) |
-
-## 🔧 업스트림 기여
-
-아래 저장소는 모두 `PerryLink/*` 외부의 저장소이며, 모든 행은 병합된 작업입니다(열린 제안은 제외). ★ 수치는 2026-12-14에 측정한 값이며 순위가 아닙니다. 계정 이름만으로는 기업, 표준 단체, 개인을 구분할 수 없기에 세 번째 열에 프로젝트 소유자를 적었습니다. 본표에는 10,000★ 초과 저장소 30개, 접힌 영역에는 1,000★–10,000★ 저장소 40개가 실려 있습니다.
-
-| 저장소 | ★ | 프로젝트 소유자 |
-|---|---|---|
-| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,194 | **the ohmyzsh project** — the community `ohmyzsh` org; the Zsh configuration framework |
-| [dify](https://github.com/langgenius/dify) | 163,044 | **LangGenius** — the official `langgenius` org; the open-source LLM application platform (dify.ai) |
-| [axios](https://github.com/axios/axios) | 109,388 | **Axios** — the `axios` org; the promise-based HTTP client for the browser and Node.js |
-| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,167 | Punkpeye (Frank Fiegel) — individual maintainer; a community collection of MCP servers |
-| [deer-flow](https://github.com/bytedance/deer-flow) | 86,434 | **ByteDance** — the official `bytedance` org |
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet (rUv / Reuven Cohen) — individual maintainer |
-| [caddy](https://github.com/caddyserver/caddy) | 80,183 | the `caddyserver` org — independent open-source web server (caddyserver.com) |
-| [milvus](https://github.com/milvus-io/milvus) | 46,873 | **LF AI & Data Foundation** — the `milvus-io` org; the vector database project donated by Zilliz |
-| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,602 | `reactive-resume` org — independent open-source project (rxresu.me) |
-| [black](https://github.com/psf/black) | 42,294 | **Python Software Foundation** — the official `psf` org; the Black formatter |
-| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,111 | ajeetdsouza (Ajeet D'Souza) — individual maintainer; the smarter `cd` command |
-| [fiber](https://github.com/gofiber/fiber) | 40,489 | **the gofiber project** — the official `gofiber` org (gofiber.io), the Express-inspired Go web framework |
-| [laya](https://github.com/NandhaKishorM/laya) | 36,348 | NandhaKishorM — individual maintainer |
-| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,177 | `walkinglabs` community org — the harness-engineering tutorial site |
-| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26,649 | `awesome-dsh-plugin` org — community catalog, no company behind it |
-| [cli](https://github.com/urfave/cli) | 24,335 | the `urfave` org — community-maintained Go CLI framework |
-| [go-redis](https://github.com/redis/go-redis) | 22,299 | **Redis** — the `redis` org; the Go client for Redis |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | **Microsoft** — the official `microsoft` org |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | **Tencent** — the official `Tencent` org; the key-value store behind WeChat |
-| [ioredis](https://github.com/redis/ioredis) | 15,375 | **Redis** — the official `redis` org; the Node.js Redis client |
-| [dsh-market](https://github.com/dsh-market/dsh-market) | 14,698 | `dsh-market` org — the community plugin market behind dshmarket.com |
-| [pgx](https://github.com/jackc/pgx) | 14,636 | jackc (Jack Christensen) — individual maintainer; the PostgreSQL driver and toolkit for Go |
-| [nakama](https://github.com/heroiclabs/nakama) | 13,877 | **Heroic Labs** — the official `heroiclabs` org; the open-source game backend |
-| [txtai](https://github.com/neuml/txtai) | 13,841 | **NeuML** — the `txtai` project of NeuML, an independent open-source project |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | **DeepSeek** — the official `deepseek-ai` org |
-| [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | the `webpack` org — the bundle analysis plugin and CLI |
-| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,079 | **Tencent** — the official `Tencent` org |
-| [dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,804 | zhu1090093659 — individual maintainer |
-| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | **cordiverse** org — the kernel DeepSeek Harness vendors as `@deepseek-ai/cordis` |
-| [mcp](https://github.com/awslabs/mcp) | 10,026 | **Amazon Web Services (AWS)** — the official `awslabs` org |
-
-<details>
-<summary><b>1,000★–10,000★ 사이의 추가 40개 — 한 줄씩</b></summary>
-
-| 저장소 | ★ | 프로젝트 소유자 |
-|---|---|---|
-| [jc](https://github.com/kellyjonbrazil/jc) | 8,722 | kellyjonbrazil (Kelly Brazil) — individual maintainer |
-| [models.dev](https://github.com/anomalyco/models.dev) | 7,923 | `anomalyco` org — the model-catalogue site behind models.dev |
-| [openpencil](https://github.com/ZSeven-W/openpencil) | 7,609 | `ZSeven-W` org — an independent open-source vector-design tool |
-| [kraken](https://github.com/uber/kraken) | 6,789 | **Uber** — the official `uber` org; the Kraken P2P Docker registry |
-| [ouroboros](https://github.com/Q00/ouroboros) | 6,440 | Q00 (`@zep-us`) — individual maintainer |
-| [koishi](https://github.com/koishijs/koishi) | 6,376 | `koishijs` org — the cross-platform chatbot framework |
-| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,206 | sooperset — individual maintainer; an MCP server for Jira and Confluence |
-| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,063 | **Tencent** — the official `Tencent` org |
-| [client_golang](https://github.com/prometheus/client_golang) | 6,052 | **Prometheus** — the official `prometheus` org (CNCF project); the Go instrumentation client |
-| [skillhub](https://github.com/iflytek/skillhub) | 5,566 | **iFLYTEK** — the official `iflytek` org; self-hosted registry for agent skills |
-| [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 5,484 | `omdsh-dev` community org — the DeepSeek Harness sidebar plugin |
-| [go-sdk](https://github.com/modelcontextprotocol/go-sdk) | 5,472 | the `modelcontextprotocol` org — the Go SDK for MCP |
-| [aibrix](https://github.com/vllm-project/aibrix) | 5,250 | **the vLLM project** — the official `vllm-project` org |
-| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,077 | **Apple** — the official `apple` org |
-| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,882 | `agentclientprotocol` org — governed jointly by **Zed Industries** and **JetBrains** |
-| [docker-agent](https://github.com/docker/docker-agent) | 4,745 | **Docker, Inc.** — the official `docker` org |
-| [client_python](https://github.com/prometheus/client_python) | 4,388 | **Prometheus** — the official `prometheus` org (CNCF project); the Python instrumentation client |
-| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,100 | `anywhere-labs` community org — 3 public repos, created 2026-05; not a company |
-| [evalscope](https://github.com/modelscope/evalscope) | 3,816 | `modelscope` org — the ModelScope model-hub project |
-| [deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) | 3,796 | `dsh-tauri` community org — self-described non-official and non-commercial |
-| [content](https://github.com/nuxt/content) | 3,683 | **Nuxt** — the official `nuxt` org |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,615 | 0xsline — individual maintainer; a local-first conversational AI video editor |
-| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,293 | punkpeye (Frank Fiegel) — individual maintainer at Glama |
-| [minio-go](https://github.com/minio/minio-go) | 3,024 | **MinIO** — the official `minio` org; the Go client for MinIO and S3-compatible storage |
-| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,859 | `agentclientprotocol` org — governed by Zed and JetBrains |
-| [open5gs](https://github.com/open5gs/open5gs) | 2,841 | the `open5gs` 5G core project — community, no company owner |
-| [neural-compressor](https://github.com/intel/neural-compressor) | 2,737 | **Intel** — the official `intel` org; the neural-network compression toolkit |
-| [NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | 2,725 | **NVIDIA** — the official `NVIDIA` org |
-| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,689 | yibie — individual maintainer; community catalog for Jev |
-| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,233 | AnotiaWang — individual maintainer |
-| [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,842 | weibocom — the Weibo open-source org |
-| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,703 | punkpeye (Frank Fiegel) — individual maintainer at Glama |
-| [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) | 1,507 | AdamPlatin123 — individual maintainer, catalog is a generated artifact |
-| [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 1,443 | 0xsline — individual maintainer, community catalog |
-| [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 1,317 | ysr666 — individual maintainer |
-| [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 1,229 | `omdsh-dev` community org — the DeepSeek Harness browser sidebar extension |
-| [open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) | 1,212 | Anil Chandra Naidu Matcha — individual maintainer; local-first AI video recasting |
-| [dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 1,148 | the `omdsh-dev` community org — the DSH generative-UI plugin |
-| [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,077 | Anil Chandra Naidu Matcha — individual maintainer; Seedance 2.6 API guide |
-| [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 1,057 | Electricitysheep — individual maintainer; the DSH handbook |
-
-</details>
-
-그 밖에 **1,000★ 미만의 외부 저장소 51개**에도 병합된 작업이 있으며 **1,030**개의 병합된 PR 총계에 포함되지만 개별적으로는 나열하지 않았습니다.
+| **바로 설치해 사용** — 메인라인을 한 번에 설치하거나 온라인 플러그인 마켓 둘러보기 | [dsh-kit](https://github.com/PerryLink/dsh-kit) · [온라인 플러그인 카탈로그](https://perrylink.github.io/) · [작업 마켓](https://perrylink.github.io/dsh-plugins/market.html) |
+| **전체 생태계 둘러보기** — 173개 활성 + 13개 보관 저장소 색인 | [FAMILY.md](./FAMILY.md) · [생태계 개요](https://perrylink.github.io/dsh-plugins/family.html) |
+| **DSH 플러그인 개발** — ENTRY/FLOW/BOOST 표준, 개발 가이드, 툴체인 | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
+| **독립 전문 도구** — 로컬 타입 기반 의사결정과 공개 출처 시간 증거 | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) |
 
 ## 📦 DSH 플러그인 패밀리
 
@@ -125,30 +35,118 @@
 
 | 그룹 | 수 | 시작점 |
 |---|---:|---|
-| 🧭 표준과 검사 — ENTRY/FLOW 적합성, 규칙 문서, 인증, clinic, score, preflight | 7 | [standards](https://github.com/PerryLink/dsh-standards) · [spec](https://github.com/PerryLink/dsh-plugin-spec) · [clinic](https://github.com/PerryLink/dsh-clinic)<br>[certification](https://github.com/PerryLink/dsh-certification) · [score](https://github.com/PerryLink/dsh-score) · [전체 7개](./FAMILY.md#1-three-level-standards-and-checks) |
-| 📘 가이드 — ENTRY/FLOW/BOOST 가이드와 실전 입문서 | 2 | [guide](https://github.com/PerryLink/dsh-plugin-guide) · [primer](https://github.com/PerryLink/dsh-primer) |
-| 🛠️ 개발자 툴체인 — start / ready / tools / dev / scaffold / codemod / test-drive | 8 | [dev](https://github.com/PerryLink/dsh-plugin-dev) · [start](https://github.com/PerryLink/dsh-plugin-start) · [scaffold](https://github.com/PerryLink/dsh-scaffold)<br>[codemod](https://github.com/PerryLink/dsh-codemod) · [test-drive](https://github.com/PerryLink/dsh-test-drive) · [전체 8개](./FAMILY.md#3-developer-toolchain) |
-| 🧩 런타임 플러그인 — 보안, 워크플로, UX, 리서치, 관측성, 메시징, 개발자 경험 | 32 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report)<br>[memento](https://github.com/PerryLink/dsh-memento) · [permission-rules](https://github.com/PerryLink/dsh-permission-rules) · [전체 32개](./FAMILY.md#4-runtime-plugins) |
-| **번역** — 세션 자체의 모델 라우트에서 전체 페이지 UI 번역; 기존 파라미터/JSON 복구 플러그인은 이제 `dsh-param-repair`입니다 | — | [dsh-translate](https://github.com/PerryLink/dsh-translate) · [dsh-param-repair](https://github.com/PerryLink/dsh-param-repair) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
-| **시간 증거** — 로컬 공개 출처 타임라인/충돌 워크벤치; 사이트 호스팅, 신원 검색, 진위 판정은 하지 않음 | — | [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [시간 모델](https://github.com/PerryLink/dsh-sherlock/blob/main/docs/TIME-EVIDENCE-MODEL.md) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
-| ✅ 컴플라이언스 검사기 — 53개 검사기 스위트와 최신 검사/감사 도구 | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger)<br>[excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [검사기 색인](https://perrylink.github.io/zh/checkers/) · [전체 62개](./FAMILY.md#5-compliance-checkers) |
-| 🏢 도메인 운영 — 재무, 법무, 무역, 인사, 건설, ESG, 품질, 문서 | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice)<br>[legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [market](https://perrylink.github.io/dsh-plugins/market.html) · [전체 29개](./FAMILY.md#6-domain-operations) |
-| 🦭 Phocinae — 타입 기반 의사결정: 서버, guard, MCP, CLI, rulepack, DSH 플러그인 | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence)<br>[batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [context-verdict](https://github.com/Phocinae/dsh-context-verdict) · [전체 12개](./FAMILY.md#7-phocinae) |
-| 📦 카탈로그와 설치 — dsh-kit, catalog, portal, 패밀리 사이트 | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog)<br>[site](https://perrylink.github.io/dsh-plugins/) · [전체 5개](./FAMILY.md#8-catalogs-and-install-surfaces) |
+| 🧭 표준과 검사 — ENTRY/FLOW 적합성, 규칙 문서, 인증, clinic, score, preflight | 7 | [standards](https://github.com/PerryLink/dsh-standards) · [spec](https://github.com/PerryLink/dsh-plugin-spec) · [clinic](https://github.com/PerryLink/dsh-clinic) · [certification](https://github.com/PerryLink/dsh-certification) · [전체 7개](./FAMILY.md#1-three-level-standards-and-checks) |
+| 📘 가이드 — ENTRY/FLOW/BOOST 가이드와 실전 입문서 | 2 | [guide](https://github.com/PerryLink/dsh-plugin-guide) · [primer](https://github.com/PerryLink/dsh-primer) · [전체 2개](./FAMILY.md#2-three-level-guides) |
+| 🛠️ 개발자 툴체인 — start / ready / tools / dev / scaffold / codemod / test-drive | 8 | [dev](https://github.com/PerryLink/dsh-plugin-dev) · [start](https://github.com/PerryLink/dsh-plugin-start) · [scaffold](https://github.com/PerryLink/dsh-scaffold) · [test-drive](https://github.com/PerryLink/dsh-test-drive) · [전체 8개](./FAMILY.md#3-developer-toolchain) |
+| 🧩 런타임 플러그인 — 보안, 워크플로, UX, 리서치, 관측성, 메시징, 개발자 경험 | 32 | [auto-review](https://github.com/PerryLink/dsh-auto-review) · [industry-research](https://github.com/PerryLink/dsh-industry-research) · [research-report](https://github.com/PerryLink/dsh-research-report) · [memento](https://github.com/PerryLink/dsh-memento) · [전체 32개](./FAMILY.md#4-runtime-plugins) |
+| 🔎 전문 워크벤치 — 전체 페이지 번역, 파라미터 복구, 공개 출처 타임라인/충돌 워크벤치 | 3 | [dsh-translate](https://github.com/PerryLink/dsh-translate) · [dsh-param-repair](https://github.com/PerryLink/dsh-param-repair) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) · [FAMILY §4](./FAMILY.md#4-runtime-plugins) |
+| ✅ 컴플라이언스 검사기 — 53개 검사기 스위트와 최신 검사/감사 도구 | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) · [excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [전체 62개](./FAMILY.md#5-compliance-checkers) |
+| 🏢 도메인 운영 — 재무, 법무, 무역, 인사, 건설, ESG, 품질, 문서 | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice) · [legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [전체 29개](./FAMILY.md#6-domain-operations) |
+| 🦭 Phocinae — 타입 기반 의사결정: 서버, guard, MCP, CLI, rulepack, DSH 플러그인 | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [전체 12개](./FAMILY.md#7-phocinae) |
+| 📦 카탈로그와 설치 — dsh-kit, catalog, portal, 패밀리 사이트 | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [전체 5개](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-각 행은 대표 진입점만 보여 주며 `all N` 링크는 [FAMILY.md](./FAMILY.md)의 전체 섹션을 엽니다. Phocinae 저장소 12개 중 126/137 명단에 포함되는 것은 `dsh-phocinae` 하나뿐이고, 나머지 11개는 명단 밖의 별도 org 계열입니다.
+> 참고: 런타임/도메인 주 명단은 **137개 항목**(활성 126 / 동결 8 / 은퇴 3)이며, Phocinae의 나머지 11개 저장소는 별도의 org 계열입니다. 전체 목록, 설치 범위, 동결/은퇴 설명은 [FAMILY.md](./FAMILY.md)와 [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md)를 참고하세요.
 
-동결, 이전, 은퇴 항목은 [FAMILY.md](./FAMILY.md#9-frozen-moved-and-retired)에 정리되어 있습니다.
+## 🔧 업스트림 기여
 
-런타임/도메인 주 명단은 **137개 항목: 활성 126, 동결 8, 은퇴 3**입니다. 설치 범위는 [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md), 저장소별 상세는 [FAMILY.md](./FAMILY.md)를 참고하세요.
+121개 외부 저장소에 총 1,030개의 PR을 병합했습니다(병합된 기록만 포함, ★는 2026-12-14 스냅샷). 본표에는 대표 저장소 15개를 실었고, 나머지 10,000★ 초과 15개와 1,000★–10,000★ 40개는 아래 접힌 영역에 있으며, 1,000★ 미만 51개는 총계에 포함됩니다.
+
+| 저장소 | ★ | 소유자·한 줄 소개 |
+|---|---:|---|
+| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,194 | ohmyzsh 커뮤니티 · Zsh 설정 프레임워크 |
+| [dify](https://github.com/langgenius/dify) | 163,044 | LangGenius 공식 · 오픈소스 LLM 애플리케이션 플랫폼 |
+| [axios](https://github.com/axios/axios) | 109,388 | Axios 조직 · 브라우저와 Node.js용 프로미스 기반 HTTP 클라이언트 |
+| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,167 | Punkpeye(Frank Fiegel) 개인 유지보수 · 커뮤니티 MCP 서버 모음 |
+| [deer-flow](https://github.com/bytedance/deer-flow) | 86,434 | ByteDance 공식 |
+| [caddy](https://github.com/caddyserver/caddy) | 80,183 | caddyserver 조직 · 독립 오픈소스 웹 서버 |
+| [milvus](https://github.com/milvus-io/milvus) | 46,873 | LF AI & Data Foundation · milvus-io 벡터 데이터베이스 |
+| [black](https://github.com/psf/black) | 42,294 | Python Software Foundation 공식 · Black 코드 포매터 |
+| [fiber](https://github.com/gofiber/fiber) | 40,489 | gofiber 프로젝트 공식 · Go 웹 프레임워크 |
+| [go-redis](https://github.com/redis/go-redis) | 22,299 | Redis 공식 · Redis용 Go 클라이언트 |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | Microsoft 공식 |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | Tencent 공식 · WeChat이 사용하는 키-값 저장소 |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | DeepSeek 공식 |
+| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | cordiverse 조직 · DSH 플러그인 커널 |
+| [mcp](https://github.com/awslabs/mcp) | 10,026 | Amazon Web Services(AWS) 공식 |
+
+<details>
+<summary><b>나머지 10,000★ 초과 외부 저장소 15개 펼치기</b></summary>
+
+| 저장소 | ★ | 소유자·한 줄 소개 |
+|---|---:|---|
+| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet(rUv / Reuven Cohen) 개인 유지보수 |
+| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,602 | reactive-resume 조직 · 독립 오픈소스 프로젝트 |
+| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,111 | ajeetdsouza(Ajeet D'Souza) 개인 유지보수 · 더 똑똑한 cd 명령어 |
+| [laya](https://github.com/NandhaKishorM/laya) | 36,348 | NandhaKishorM 개인 유지보수 |
+| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,177 | walkinglabs 커뮤니티 조직 · 하네스 엔지니어링 튜토리얼 사이트 |
+| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26,649 | awesome-dsh-plugin 조직 · 커뮤니티 카탈로그 |
+| [cli](https://github.com/urfave/cli) | 24,335 | urfave 조직 · 커뮤니티가 유지보수하는 Go CLI 프레임워크 |
+| [ioredis](https://github.com/redis/ioredis) | 15,375 | Redis 공식 · Node.js Redis 클라이언트 |
+| [dsh-market](https://github.com/dsh-market/dsh-market) | 14,698 | dsh-market 조직 · 커뮤니티 플러그인 마켓 |
+| [pgx](https://github.com/jackc/pgx) | 14,636 | jackc(Jack Christensen) 개인 유지보수 · Go용 PostgreSQL 드라이버 및 툴킷 |
+| [nakama](https://github.com/heroiclabs/nakama) | 13,877 | Heroic Labs 공식 · 오픈소스 게임 백엔드 |
+| [txtai](https://github.com/neuml/txtai) | 13,841 | NeuML의 독립 오픈소스 프로젝트 |
+| [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | webpack 조직 · 번들 분석 플러그인 및 CLI |
+| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,079 | Tencent 공식 |
+| [dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,804 | zhu1090093659 개인 유지보수 |
+
+</details>
+
+<details>
+<summary><b>1,000★–10,000★ 외부 저장소 40개 펼치기</b></summary>
+
+| 저장소 | ★ | 소유자·한 줄 소개 |
+|---|---:|---|
+| [jc](https://github.com/kellyjonbrazil/jc) | 8,722 | kellyjonbrazil(Kelly Brazil) 개인 유지보수 |
+| [models.dev](https://github.com/anomalyco/models.dev) | 7,923 | anomalyco 조직 · 모델 카탈로그 사이트 |
+| [openpencil](https://github.com/ZSeven-W/openpencil) | 7,609 | ZSeven-W 조직 · 독립 오픈소스 벡터 디자인 도구 |
+| [kraken](https://github.com/uber/kraken) | 6,789 | Uber 공식 · Kraken P2P Docker 레지스트리 |
+| [ouroboros](https://github.com/Q00/ouroboros) | 6,440 | Q00(@zep-us) 개인 유지보수 |
+| [koishi](https://github.com/koishijs/koishi) | 6,376 | koishijs 조직 · 크로스 플랫폼 챗봇 프레임워크 |
+| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,206 | sooperset 개인 유지보수 · Jira와 Confluence용 MCP 서버 |
+| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,063 | Tencent 공식 |
+| [client_golang](https://github.com/prometheus/client_golang) | 6,052 | Prometheus 공식 · Go 계측 클라이언트 |
+| [skillhub](https://github.com/iflytek/skillhub) | 5,566 | iFLYTEK 공식 · 에이전트 스킬용 셀프 호스팅 레지스트리 |
+| [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 5,484 | omdsh-dev 커뮤니티 조직 · DSH 사이드바 플러그인 |
+| [go-sdk](https://github.com/modelcontextprotocol/go-sdk) | 5,472 | modelcontextprotocol 조직 · MCP용 Go SDK |
+| [aibrix](https://github.com/vllm-project/aibrix) | 5,250 | vLLM 프로젝트 공식 |
+| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,077 | Apple 공식 |
+| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,882 | agentclientprotocol 조직 · Zed Industries와 JetBrains가 공동 관리 |
+| [docker-agent](https://github.com/docker/docker-agent) | 4,745 | Docker, Inc. 공식 |
+| [client_python](https://github.com/prometheus/client_python) | 4,388 | Prometheus 공식 · Python 계측 클라이언트 |
+| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,100 | anywhere-labs 커뮤니티 조직 |
+| [evalscope](https://github.com/modelscope/evalscope) | 3,816 | modelscope 조직 · ModelScope 모델 허브 프로젝트 |
+| [deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) | 3,796 | dsh-tauri 커뮤니티 조직 |
+| [content](https://github.com/nuxt/content) | 3,683 | Nuxt 공식 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,615 | 0xsline 개인 유지보수 · 로컬 우선 대화형 AI 비디오 편집기 |
+| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,293 | punkpeye(Frank Fiegel) 개인 유지보수 |
+| [minio-go](https://github.com/minio/minio-go) | 3,024 | MinIO 공식 · MinIO 및 S3 호환 스토리지용 Go 클라이언트 |
+| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,859 | agentclientprotocol 조직 · Zed와 JetBrains가 관리 |
+| [open5gs](https://github.com/open5gs/open5gs) | 2,841 | open5gs 커뮤니티 · 5G 코어 프로젝트 |
+| [neural-compressor](https://github.com/intel/neural-compressor) | 2,737 | Intel 공식 · 신경망 압축 툴킷 |
+| [NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | 2,725 | NVIDIA 공식 |
+| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,689 | yibie 개인 유지보수 · Jev 커뮤니티 카탈로그 |
+| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,233 | AnotiaWang 개인 유지보수 |
+| [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,842 | weibocom · Weibo 오픈소스 조직 |
+| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,703 | punkpeye(Frank Fiegel) 개인 유지보수 |
+| [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) | 1,507 | AdamPlatin123 개인 유지보수 · 생성된 카탈로그 |
+| [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 1,443 | 0xsline 개인 유지보수 · 커뮤니티 카탈로그 |
+| [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 1,317 | ysr666 개인 유지보수 |
+| [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 1,229 | omdsh-dev 커뮤니티 조직 · DSH 브라우저 사이드바 확장 |
+| [open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) | 1,212 | Anil Chandra Naidu Matcha 개인 유지보수 · 로컬 우선 AI 비디오 리캐스팅 |
+| [dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 1,148 | omdsh-dev 커뮤니티 조직 · DSH 생성형 UI 플러그인 |
+| [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,077 | Anil Chandra Naidu Matcha 개인 유지보수 · Seedance 2.6 API 가이드 |
+| [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 1,057 | Electricitysheep 개인 유지보수 · DSH 핸드북 |
+
+</details>
 
 ## 🌍 배포 채널과 미러
 
 - **GitHub / Gitee / GitCode** — 소스, CI, 릴리스는 GitHub에 있습니다. [Gitee](https://gitee.com/perrylink)는 활성 패밀리를 미러링하며(기본 브랜치와 태그, 마지막 성공 동기화 2026-12-14) 중국 본토 독자가 프록시 없이 둘러보거나 clone할 수 있게 합니다. [GitCode](https://gitcode.com/PerryLink)는 또 다른 미러입니다.
-- **[npm](https://www.npmjs.com/search?q=perrylink)과 SLSA provenance** — `perrylink` npm 계정은 **242개 패키지 이름과 3,409개 버전**을 보유합니다(registry 검색 `maintainer:perrylink`, 2026-12-14). **195**개는 하나 이상의 버전에 SLSA provenance 증명이 있고, **189**개는 현재 `latest`에 증명이 있으며, **47**개는 없습니다. 2026-12-13까지 30일간 다운로드는 **496,144회**이며 242개 이름 모두 30일 전체 시계열을 갖습니다.
+- **[npm](https://www.npmjs.com/search?q=perrylink)과 SLSA provenance** — `perrylink` 계정은 **242개 패키지 이름과 3,409개 버전**을 보유하며, 그중 **195**개가 하나 이상의 버전에 SLSA provenance 증명을 갖고 있습니다. 2026-12-13까지 30일간 다운로드는 **496,144회**입니다.
 - **DSH Desktop Market** — Market → Sources에 `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json`을 추가하면 앱 안에서 패밀리를 둘러볼 수 있습니다(**173개 패키지, 카탈로그 생성 2026-12-13**).
 - **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink)와 GitHub Actions** — 네 개의 MCP 서버는 모두 GitHub OIDC를 이용한 릴리스 워크플로에서 게시됩니다: `dsh-cert-mcp`(동결, 참고용), `dsh-customs-mcp`, `jevcore-mcp`, `laya-mcp`. [dsh-github](https://github.com/PerryLink/dsh-github)과 [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive)는 composite action도 제공합니다(`uses: PerryLink/dsh-test-drive@vX`).
-- **서드파티 디렉터리** — 십여 개가 넘는 DSH 목록과 색인이 [`dsh-plugin` topic](https://github.com/topics/dsh-plugin)을 수집합니다. [dshfind](https://dshfind.com/plugins?q=PerryLink)는 **9**개 패밀리 플러그인의 다운로드 배지를 게시하며(반올림 구간 합계 **45,500+**), 대표 프로젝트 `dsh-auto-review`는 [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review)를 갖추고 있습니다.
+- **서드파티 디렉터리** — 십여 개가 넘는 DSH 목록과 색인이 [`dsh-plugin` topic](https://github.com/topics/dsh-plugin)을 수집합니다. [dshfind](https://dshfind.com/plugins?q=PerryLink)는 패밀리 플러그인을 수록하고 다운로드 배지를 표시하며, 대표 프로젝트 `dsh-auto-review`는 [OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review)를 갖추고 있습니다.
 
 ---
 
