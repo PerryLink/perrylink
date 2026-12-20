@@ -19,6 +19,7 @@
 <a href="https://gitcode.com/PerryLink"><img alt="GitCode mirror" src="https://img.shields.io/badge/GitCode-mirror-2f6f4f"></a>
 <a href="https://dshfind.com/plugins?q=PerryLink"><img alt="dshfind downloads across the family" src="https://img.shields.io/badge/dshfind%20downloads-45.5k%2B%20across%209%20plugins-6e7781"></a>
 <a href="https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/catalog-source.json"><img alt="DSH Desktop Market source" src="https://img.shields.io/badge/DSH%20Desktop%20Market-source-0969da"></a>
+<a href="https://github.com/PerryLink/nc-licenses"><img alt="NC License Family" src="https://img.shields.io/badge/NC%20licenses-No%20Claude%20copyleft-blueviolet"></a>
 </p>
 
 Je suis PerryLink, développeur open source indépendant basé à Pékin, sans lien avec DeepSeek. Mon travail s'organise autour de trois axes : corriger des projets amont externes, maintenir un écosystème de plugins pour [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) et animer [Phocinae](https://github.com/Phocinae), mon laboratoire local de décisions typées (typed-decision) ; j'ai aussi contribué 19 pull requests fusionnées au noyau de plugins [Cordis](https://github.com/cordiverse/cordis).
