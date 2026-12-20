@@ -146,6 +146,8 @@
 
 均为 source-available 自定义许可，不是 OSI/FSF 认可的开源许可；NC = No Claude，不是 NonCommercial。与 Anthropic、The Shop、try-works 无隶属关系。
 
+2026-12-21 修订版。每名被许可方均受工具使用限制约束；Anthropic 及其他 Excluded Party 不是被许可方；部分法域的法定例外可能限制该条件。
+
 ## 🌍 分发渠道与镜像
 
 - **GitHub / Gitee / GitCode** — 源码、CI 与发布都在 GitHub；[Gitee](https://gitee.com/perrylink) 镜像活跃家族（默认分支与 tag，最近成功同步 2026-12-14），便于中国大陆读者免代理浏览或克隆；[GitCode](https://gitcode.com/PerryLink) 是另一个镜像。
