@@ -146,6 +146,8 @@ Canonical index: https://github.com/PerryLink/nc-licenses · Website: https://pe
 
 All seven are source-available custom licenses, not OSI/FSF-approved and not open source. NC means No Claude, not NonCommercial. Not affiliated with Anthropic, The Shop, or try-works.
 
+Revised 2026-12-21. Every licensee is barred from processing the work with Claude, Claude Code, or Anthropic tools, subject to statutory exceptions in some jurisdictions; no Excluded Party is a licensee.
+
 ## 🌍 Distribution and mirrors
 
 - **GitHub / Gitee / GitCode** — source, CI and releases live on GitHub; [Gitee](https://gitee.com/perrylink) mirrors the active family (default branches and tags, last successful sync 2026-12-14) so readers in mainland China can browse or clone without a proxy, and [GitCode](https://gitcode.com/PerryLink) is a second mirror.
