@@ -132,6 +132,20 @@ The 66 external repositories below all show me in their GitHub Contributors list
 
 </details>
 
+## 🧩 No-Claude licenses (NC family, PerryLink editions)
+
+Canonical index: https://github.com/PerryLink/nc-licenses · Website: https://perrylink.github.io/nc-licenses/
+
+- [PerryLink GPLNC-1.0](https://github.com/PerryLink/gplnc) — `LicenseRef-PerryLink-GPLNC-1.0`
+- [PerryLink AGPLNC-1.0](https://github.com/PerryLink/agplnc) — `LicenseRef-PerryLink-AGPLNC-1.0`
+- [PerryLink GPL2NC-1.0](https://github.com/PerryLink/gpl2nc) — `LicenseRef-PerryLink-GPL2NC-1.0`
+- [PerryLink MPLNC-1.0](https://github.com/PerryLink/mplnc) — `LicenseRef-PerryLink-MPLNC-1.0`
+- [PerryLink LGPLNC-1.0](https://github.com/PerryLink/lgplnc) — `LicenseRef-PerryLink-LGPLNC-1.0`
+- [PerryLink EUPLNC-1.0](https://github.com/PerryLink/euplnc) — `LicenseRef-PerryLink-EUPLNC-1.0`
+- [PerryLink BYNC-1.0](https://github.com/PerryLink/bync) — `LicenseRef-PerryLink-BYNC-1.0`
+
+All seven are source-available custom licenses, not OSI/FSF-approved and not open source. NC means No Claude, not NonCommercial. Not affiliated with Anthropic, The Shop, or try-works.
+
 ## 🌍 Distribution and mirrors
 
 - **GitHub / Gitee / GitCode** — source, CI and releases live on GitHub; [Gitee](https://gitee.com/perrylink) mirrors the active family (default branches and tags, last successful sync 2026-12-14) so readers in mainland China can browse or clone without a proxy, and [GitCode](https://gitcode.com/PerryLink) is a second mirror.

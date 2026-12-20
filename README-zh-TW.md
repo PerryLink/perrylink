@@ -132,6 +132,20 @@
 
 </details>
 
+## 🧩 No-Claude 授權（NC 家族，PerryLink 版）
+
+統一索引：https://github.com/PerryLink/nc-licenses · 網站：https://perrylink.github.io/nc-licenses/ · [中文頁](https://perrylink.github.io/nc-licenses/zh/)
+
+- [PerryLink GPLNC-1.0](https://github.com/PerryLink/gplnc) — `LicenseRef-PerryLink-GPLNC-1.0`
+- [PerryLink AGPLNC-1.0](https://github.com/PerryLink/agplnc) — `LicenseRef-PerryLink-AGPLNC-1.0`
+- [PerryLink GPL2NC-1.0](https://github.com/PerryLink/gpl2nc) — `LicenseRef-PerryLink-GPL2NC-1.0`
+- [PerryLink MPLNC-1.0](https://github.com/PerryLink/mplnc) — `LicenseRef-PerryLink-MPLNC-1.0`
+- [PerryLink LGPLNC-1.0](https://github.com/PerryLink/lgplnc) — `LicenseRef-PerryLink-LGPLNC-1.0`
+- [PerryLink EUPLNC-1.0](https://github.com/PerryLink/euplnc) — `LicenseRef-PerryLink-EUPLNC-1.0`
+- [PerryLink BYNC-1.0](https://github.com/PerryLink/bync) — `LicenseRef-PerryLink-BYNC-1.0`
+
+均為 source-available 自訂授權，不是 OSI/FSF 認可的開源授權；NC = No Claude，不是 NonCommercial。與 Anthropic、The Shop、try-works 無隸屬關係。
+
 ## 🌍 發佈管道與鏡像
 
 - **GitHub / Gitee / GitCode** — 原始碼、CI 與發佈都在 GitHub；[Gitee](https://gitee.com/perrylink) 鏡像活躍家族（預設分支與 tag，最近成功同步 2026-12-14），讓中國大陸讀者免代理瀏覽或 clone；[GitCode](https://gitcode.com/PerryLink) 是另一個鏡像。
