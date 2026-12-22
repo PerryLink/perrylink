@@ -11,7 +11,7 @@
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
 <a href="https://github.com/PerryLink?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/PerryLink?label=followers&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1077-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-266-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
 <a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-209%2F262-6e7781"></a>
@@ -22,7 +22,7 @@
 <a href="https://github.com/PerryLink/nc-licenses"><img alt="NC License Family" src="https://img.shields.io/badge/NC%20licenses-No%20Claude%20copyleft-blueviolet"></a>
 </p>
 
-北京を拠点に活動する独立系オープンソース開発者の PerryLink です。DeepSeek 公式とは関係がありません。外部の上流プロジェクトの修正、[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) プラグイン・エコシステムの維持、ローカルの typed-decision ラボ [Phocinae](https://github.com/Phocinae) の運営の三本柱で活動し、プラグイン・カーネル [Cordis](https://github.com/cordiverse/cordis) にも 19 件のマージ済み PR を貢献しています。
+北京を拠点に活動する独立系オープンソース開発者の PerryLink です。DeepSeek 公式とは関係がありません。外部の上流プロジェクトの修正、[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) プラグイン・エコシステムの維持、ローカルの typed-decision ラボ [Phocinae](https://github.com/Phocinae) の運営の三本柱で活動し。
 
 ## ▶ はじめに
 
@@ -53,82 +53,67 @@
 
 ## 🔧 上流への貢献
 
-以下の 66 件の外部リポジトリは、いずれも GitHub の Contributors 一覧に私が表示されるものです（PR がマージされたかどうかでは判定しません。★ は 2026-12-14 時点のスナップショット）：メイン表は 10,000★ 超の 27 件、折りたたみは 10,000★ 以下の 39 件です。
+以下の 51 件の外部リポジトリは、いずれも GitHub の Contributors 一覧に私が表示されるものです（PR がマージされたかどうかでは判定しません。★ は 2026-12-22 時点のスナップショット）：メイン表は 10,000★ 超の 22 件、折りたたみは 10,000★ 以下の 29 件です。
 
 | リポジトリ | ★ | 帰属先・概要 |
 |---|---:|---|
-| [axios](https://github.com/axios/axios) | 109,388 | Axios 組織 · ブラウザーと Node.js 向けの Promise ベース HTTP クライアント |
-| [deer-flow](https://github.com/bytedance/deer-flow) | 86,434 | ByteDance 公式 |
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet（rUv / Reuven Cohen）個人メンテナー |
-| [caddy](https://github.com/caddyserver/caddy) | 80,183 | caddyserver 組織 · 独立系オープンソース Web サーバー |
-| [milvus](https://github.com/milvus-io/milvus) | 46,873 | LF AI & Data Foundation · milvus-io のベクトルデータベース |
-| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,602 | reactive-resume 組織 · 独立系オープンソースプロジェクト |
-| [black](https://github.com/psf/black) | 42,294 | Python Software Foundation 公式 · Black コードフォーマッター |
-| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,111 | ajeetdsouza（Ajeet D'Souza）個人メンテナー · よりスマートな cd コマンド |
-| [fiber](https://github.com/gofiber/fiber) | 40,489 | gofiber プロジェクト公式 · Go Web フレームワーク |
-| [laya](https://github.com/NandhaKishorM/laya) | 36,348 | NandhaKishorM 個人メンテナー |
-| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,177 | walkinglabs コミュニティ組織 · ハーネスエンジニアリングのチュートリアルサイト |
-| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26,649 | awesome-dsh-plugin 組織 · コミュニティカタログ |
-| [cli](https://github.com/urfave/cli) | 24,335 | urfave 組織 · コミュニティが維持する Go CLI フレームワーク |
-| [go-redis](https://github.com/redis/go-redis) | 22,299 | Redis 公式 · Redis の Go クライアント |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | Microsoft 公式 |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | Tencent 公式 · WeChat を支えるキーバリューストア |
-| [ioredis](https://github.com/redis/ioredis) | 15,375 | Redis 公式 · Node.js 向け Redis クライアント |
-| [dsh-market](https://github.com/dsh-market/dsh-market) | 14,698 | dsh-market 組織 · コミュニティのプラグインマーケット |
-| [pgx](https://github.com/jackc/pgx) | 14,636 | jackc（Jack Christensen）個人メンテナー · Go 向け PostgreSQL ドライバーとツールキット |
-| [nakama](https://github.com/heroiclabs/nakama) | 13,877 | Heroic Labs 公式 · オープンソースのゲームバックエンド |
-| [txtai](https://github.com/neuml/txtai) | 13,841 | NeuML の独立系オープンソースプロジェクト |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | DeepSeek 公式 |
+| [axios](https://github.com/axios/axios) | 109,533 | Axios 組織 · ブラウザーと Node.js 向けの Promise ベース HTTP クライアント |
+| [deer-flow](https://github.com/bytedance/deer-flow) | 86,697 | ByteDance 公式 |
+| [ruflo](https://github.com/ruvnet/ruflo) | 84,924 | ruvnet（rUv / Reuven Cohen）個人メンテナー |
+| [caddy](https://github.com/caddyserver/caddy) | 80,359 | caddyserver 組織 · 独立系オープンソース Web サーバー |
+| [milvus](https://github.com/milvus-io/milvus) | 46,930 | LF AI & Data Foundation · milvus-io のベクトルデータベース |
+| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,793 | reactive-resume 組織 · 独立系オープンソースプロジェクト |
+| [black](https://github.com/psf/black) | 42,342 | Python Software Foundation 公式 · Black コードフォーマッター |
+| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,205 | ajeetdsouza（Ajeet D'Souza）個人メンテナー · よりスマートな cd コマンド |
+| [fiber](https://github.com/gofiber/fiber) | 41,158 | gofiber プロジェクト公式 · Go Web フレームワーク |
+| [laya](https://github.com/NandhaKishorM/laya) | 36,471 | NandhaKishorM 個人メンテナー |
+| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,456 | walkinglabs コミュニティ組織 · ハーネスエンジニアリングのチュートリアルサイト |
+| [cli](https://github.com/urfave/cli) | 24,341 | urfave 組織 · コミュニティが維持する Go CLI フレームワーク |
+| [go-redis](https://github.com/redis/go-redis) | 22,306 | Redis 公式 · Redis の Go クライアント |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 20,228 | Microsoft 公式 |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,787 | Tencent 公式 · WeChat を支えるキーバリューストア |
+| [ioredis](https://github.com/redis/ioredis) | 15,377 | Redis 公式 · Node.js 向け Redis クライアント |
+| [pgx](https://github.com/jackc/pgx) | 14,572 | jackc（Jack Christensen）個人メンテナー · Go 向け PostgreSQL ドライバーとツールキット |
+| [nakama](https://github.com/heroiclabs/nakama) | 13,925 | Heroic Labs 公式 · オープンソースのゲームバックエンド |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,382 | DeepSeek 公式 |
 | [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | webpack 組織 · バンドル分析プラグインと CLI |
-| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,079 | Tencent 公式 |
-| [dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,804 | zhu1090093659 個人メンテナー |
-| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | cordiverse 組織 · DSH のプラグインカーネル |
-| [mcp](https://github.com/awslabs/mcp) | 10,026 | Amazon Web Services（AWS）公式 |
+| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,185 | Tencent 公式 |
+| [mcp](https://github.com/awslabs/mcp) | 10,057 | Amazon Web Services（AWS）公式 |
 
 <details>
-<summary><b>10,000★ 以下の外部リポジトリ 39 件を表示</b></summary>
+<summary><b>10,000★ 以下の外部リポジトリ 29 件を表示</b></summary>
 
 | リポジトリ | ★ | 帰属先・概要 |
 |---|---:|---|
-| [jc](https://github.com/kellyjonbrazil/jc) | 8,722 | kellyjonbrazil（Kelly Brazil）個人メンテナー |
-| [models.dev](https://github.com/anomalyco/models.dev) | 7,923 | anomalyco 組織 · モデルカタログサイト |
-| [openpencil](https://github.com/ZSeven-W/openpencil) | 7,609 | ZSeven-W 組織 · 独立系オープンソースのベクターデザインツール |
-| [kraken](https://github.com/uber/kraken) | 6,789 | Uber 公式 · Kraken P2P Docker レジストリ |
-| [ouroboros](https://github.com/Q00/ouroboros) | 6,440 | Q00（@zep-us）個人メンテナー |
-| [koishi](https://github.com/koishijs/koishi) | 6,376 | koishijs 組織 · クロスプラットフォームのチャットボットフレームワーク |
-| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,206 | sooperset 個人メンテナー · Jira と Confluence 向けの MCP サーバー |
-| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,063 | Tencent 公式 |
-| [client_golang](https://github.com/prometheus/client_golang) | 6,052 | Prometheus 公式 · Go 向けインストルメンテーションクライアント |
-| [skillhub](https://github.com/iflytek/skillhub) | 5,566 | iFLYTEK 公式 · エージェントスキル向けのセルフホスト型レジストリ |
-| [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 5,484 | omdsh-dev コミュニティ組織 · DSH サイドバープラグイン |
-| [go-sdk](https://github.com/modelcontextprotocol/go-sdk) | 5,472 | modelcontextprotocol 組織 · MCP の Go SDK |
-| [aibrix](https://github.com/vllm-project/aibrix) | 5,250 | vLLM プロジェクト公式 |
-| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,077 | Apple 公式 |
-| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,882 | agentclientprotocol 組織 · Zed Industries と JetBrains が共同運営 |
-| [docker-agent](https://github.com/docker/docker-agent) | 4,745 | Docker, Inc. 公式 |
-| [client_python](https://github.com/prometheus/client_python) | 4,388 | Prometheus 公式 · Python 向けインストルメンテーションクライアント |
-| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,100 | anywhere-labs コミュニティ組織 |
-| [evalscope](https://github.com/modelscope/evalscope) | 3,816 | modelscope 組織 · ModelScope モデルハブプロジェクト |
-| [deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) | 3,796 | dsh-tauri コミュニティ組織 |
-| [content](https://github.com/nuxt/content) | 3,683 | Nuxt 公式 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,615 | 0xsline 個人メンテナー · ローカルファーストの会話型 AI 動画エディター |
-| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,293 | punkpeye（Frank Fiegel）個人メンテナー |
-| [minio-go](https://github.com/minio/minio-go) | 3,024 | MinIO 公式 · MinIO と S3 互換ストレージ向けの Go クライアント |
-| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,859 | agentclientprotocol 組織 · Zed と JetBrains が運営 |
-| [open5gs](https://github.com/open5gs/open5gs) | 2,841 | open5gs コミュニティ · 5G コアプロジェクト |
-| [neural-compressor](https://github.com/intel/neural-compressor) | 2,737 | Intel 公式 · ニューラルネットワーク圧縮ツールキット |
+| [jc](https://github.com/kellyjonbrazil/jc) | 8,725 | kellyjonbrazil（Kelly Brazil）個人メンテナー |
+| [models.dev](https://github.com/anomalyco/models.dev) | 8,044 | anomalyco 組織 · モデルカタログサイト |
+| [openpencil](https://github.com/ZSeven-W/openpencil) | 7,840 | ZSeven-W 組織 · 独立系オープンソースのベクターデザインツール |
+| [kraken](https://github.com/uber/kraken) | 6,792 | Uber 公式 · Kraken P2P Docker レジストリ |
+| [ouroboros](https://github.com/Q00/ouroboros) | 6,452 | Q00（@zep-us）個人メンテナー |
+| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,239 | sooperset 個人メンテナー · Jira と Confluence 向けの MCP サーバー |
+| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,096 | Tencent 公式 |
+| [client_golang](https://github.com/prometheus/client_golang) | 6,055 | Prometheus 公式 · Go 向けインストルメンテーションクライアント |
+| [skillhub](https://github.com/iflytek/skillhub) | 5,604 | iFLYTEK 公式 · エージェントスキル向けのセルフホスト型レジストリ |
+| [aibrix](https://github.com/vllm-project/aibrix) | 5,263 | vLLM プロジェクト公式 |
+| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,084 | Apple 公式 |
+| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,930 | agentclientprotocol 組織 · Zed Industries と JetBrains が共同運営 |
+| [docker-agent](https://github.com/docker/docker-agent) | 4,761 | Docker, Inc. 公式 |
+| [client_python](https://github.com/prometheus/client_python) | 4,393 | Prometheus 公式 · Python 向けインストルメンテーションクライアント |
+| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,230 | anywhere-labs コミュニティ組織 |
+| [evalscope](https://github.com/modelscope/evalscope) | 3,844 | modelscope 組織 · ModelScope モデルハブプロジェクト |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,729 | 0xsline 個人メンテナー · ローカルファーストの会話型 AI 動画エディター |
+| [content](https://github.com/nuxt/content) | 3,684 | Nuxt 公式 |
+| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,294 | punkpeye（Frank Fiegel）個人メンテナー |
+| [minio-go](https://github.com/minio/minio-go) | 3,026 | MinIO 公式 · MinIO と S3 互換ストレージ向けの Go クライアント |
+| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,880 | agentclientprotocol 組織 · Zed と JetBrains が運営 |
+| [open5gs](https://github.com/open5gs/open5gs) | 2,857 | open5gs コミュニティ · 5G コアプロジェクト |
+| [neural-compressor](https://github.com/intel/neural-compressor) | 2,742 | Intel 公式 · ニューラルネットワーク圧縮ツールキット |
 | [NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | 2,725 | NVIDIA 公式 |
-| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,689 | yibie 個人メンテナー · Jev のコミュニティカタログ |
-| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,233 | AnotiaWang 個人メンテナー |
+| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,700 | yibie 個人メンテナー · Jev のコミュニティカタログ |
+| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,237 | AnotiaWang 個人メンテナー |
 | [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,842 | weibocom · Weibo のオープンソース組織 |
-| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,703 | punkpeye（Frank Fiegel）個人メンテナー |
-| [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) | 1,507 | AdamPlatin123 個人メンテナー · 自動生成カタログ |
-| [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 1,443 | 0xsline 個人メンテナー · コミュニティカタログ |
-| [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 1,317 | ysr666 個人メンテナー |
-| [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 1,229 | omdsh-dev コミュニティ組織 · DSH ブラウザーサイドバー拡張 |
-| [dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 1,148 | omdsh-dev コミュニティ組織 · DSH 生成 UI プラグイン |
-| [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,077 | Anil Chandra Naidu Matcha 個人メンテナー · Seedance 2.6 API ガイド |
-| [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 1,057 | Electricitysheep 個人メンテナー · DSH ハンドブック |
+| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,714 | punkpeye（Frank Fiegel）個人メンテナー |
+| [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,079 | Anil Chandra Naidu Matcha 個人メンテナー · Seedance 2.6 API ガイド |
 
 </details>
 

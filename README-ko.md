@@ -11,7 +11,7 @@
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
 <a href="https://github.com/PerryLink?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/PerryLink?label=followers&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-1077-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-266-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
 <a href="https://github.com/PerryLink/perrylink"><img alt="npm provenance" src="https://img.shields.io/badge/npm%20provenance-209%2F262-6e7781"></a>
@@ -22,7 +22,7 @@
 <a href="https://github.com/PerryLink/nc-licenses"><img alt="NC License Family" src="https://img.shields.io/badge/NC%20licenses-No%20Claude%20copyleft-blueviolet"></a>
 </p>
 
-저는 베이징에서 활동하는 독립 오픈소스 개발자 PerryLink이며, DeepSeek 공식과는 아무런 소속 관계가 없습니다. 외부 업스트림 프로젝트 수정, [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 플러그인 생태계 유지, 로컬 타입 기반 의사결정 연구소 [Phocinae](https://github.com/Phocinae) 운영이라는 세 가지 축으로 일하고 있으며, 플러그인 커널 [Cordis](https://github.com/cordiverse/cordis)에도 19개의 병합된 PR을 기여했습니다.
+저는 베이징에서 활동하는 독립 오픈소스 개발자 PerryLink이며, DeepSeek 공식과는 아무런 소속 관계가 없습니다. 외부 업스트림 프로젝트 수정, [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 플러그인 생태계 유지, 로컬 타입 기반 의사결정 연구소 [Phocinae](https://github.com/Phocinae) 운영이라는 세 가지 축으로 일하고 있으며.
 
 ## ▶ 시작하기
 
@@ -53,82 +53,67 @@
 
 ## 🔧 업스트림 기여
 
-아래 66개 외부 저장소는 모두 GitHub Contributors 목록에서 제가 확인되는 저장소입니다(PR 병합 여부가 기준이 아님; ★는 2026-12-14 스냅샷). 본표에는 10,000★ 초과 27개, 접힌 영역에는 10,000★ 이하 39개를 담았습니다.
+아래 51개 외부 저장소는 모두 GitHub Contributors 목록에서 제가 확인되는 저장소입니다(PR 병합 여부가 기준이 아님; ★는 2026-12-22 스냅샷). 본표에는 10,000★ 초과 22개, 접힌 영역에는 10,000★ 이하 29개를 담았습니다.
 
 | 저장소 | ★ | 소유자·한 줄 소개 |
 |---|---:|---|
-| [axios](https://github.com/axios/axios) | 109,388 | Axios 조직 · 브라우저와 Node.js용 프로미스 기반 HTTP 클라이언트 |
-| [deer-flow](https://github.com/bytedance/deer-flow) | 86,434 | ByteDance 공식 |
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,294 | ruvnet(rUv / Reuven Cohen) 개인 유지보수 |
-| [caddy](https://github.com/caddyserver/caddy) | 80,183 | caddyserver 조직 · 독립 오픈소스 웹 서버 |
-| [milvus](https://github.com/milvus-io/milvus) | 46,873 | LF AI & Data Foundation · milvus-io 벡터 데이터베이스 |
-| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,602 | reactive-resume 조직 · 독립 오픈소스 프로젝트 |
-| [black](https://github.com/psf/black) | 42,294 | Python Software Foundation 공식 · Black 코드 포매터 |
-| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,111 | ajeetdsouza(Ajeet D'Souza) 개인 유지보수 · 더 똑똑한 cd 명령어 |
-| [fiber](https://github.com/gofiber/fiber) | 40,489 | gofiber 프로젝트 공식 · Go 웹 프레임워크 |
-| [laya](https://github.com/NandhaKishorM/laya) | 36,348 | NandhaKishorM 개인 유지보수 |
-| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,177 | walkinglabs 커뮤니티 조직 · 하네스 엔지니어링 튜토리얼 사이트 |
-| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 26,649 | awesome-dsh-plugin 조직 · 커뮤니티 카탈로그 |
-| [cli](https://github.com/urfave/cli) | 24,335 | urfave 조직 · 커뮤니티가 유지보수하는 Go CLI 프레임워크 |
-| [go-redis](https://github.com/redis/go-redis) | 22,299 | Redis 공식 · Redis용 Go 클라이언트 |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 19,918 | Microsoft 공식 |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,788 | Tencent 공식 · WeChat이 사용하는 키-값 저장소 |
-| [ioredis](https://github.com/redis/ioredis) | 15,375 | Redis 공식 · Node.js Redis 클라이언트 |
-| [dsh-market](https://github.com/dsh-market/dsh-market) | 14,698 | dsh-market 조직 · 커뮤니티 플러그인 마켓 |
-| [pgx](https://github.com/jackc/pgx) | 14,636 | jackc(Jack Christensen) 개인 유지보수 · Go용 PostgreSQL 드라이버 및 툴킷 |
-| [nakama](https://github.com/heroiclabs/nakama) | 13,877 | Heroic Labs 공식 · 오픈소스 게임 백엔드 |
-| [txtai](https://github.com/neuml/txtai) | 13,841 | NeuML의 독립 오픈소스 프로젝트 |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,362 | DeepSeek 공식 |
+| [axios](https://github.com/axios/axios) | 109,533 | Axios 조직 · 브라우저와 Node.js용 프로미스 기반 HTTP 클라이언트 |
+| [deer-flow](https://github.com/bytedance/deer-flow) | 86,697 | ByteDance 공식 |
+| [ruflo](https://github.com/ruvnet/ruflo) | 84,924 | ruvnet(rUv / Reuven Cohen) 개인 유지보수 |
+| [caddy](https://github.com/caddyserver/caddy) | 80,359 | caddyserver 조직 · 독립 오픈소스 웹 서버 |
+| [milvus](https://github.com/milvus-io/milvus) | 46,930 | LF AI & Data Foundation · milvus-io 벡터 데이터베이스 |
+| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,793 | reactive-resume 조직 · 독립 오픈소스 프로젝트 |
+| [black](https://github.com/psf/black) | 42,342 | Python Software Foundation 공식 · Black 코드 포매터 |
+| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,205 | ajeetdsouza(Ajeet D'Souza) 개인 유지보수 · 더 똑똑한 cd 명령어 |
+| [fiber](https://github.com/gofiber/fiber) | 41,158 | gofiber 프로젝트 공식 · Go 웹 프레임워크 |
+| [laya](https://github.com/NandhaKishorM/laya) | 36,471 | NandhaKishorM 개인 유지보수 |
+| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,456 | walkinglabs 커뮤니티 조직 · 하네스 엔지니어링 튜토리얼 사이트 |
+| [cli](https://github.com/urfave/cli) | 24,341 | urfave 조직 · 커뮤니티가 유지보수하는 Go CLI 프레임워크 |
+| [go-redis](https://github.com/redis/go-redis) | 22,306 | Redis 공식 · Redis용 Go 클라이언트 |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 20,228 | Microsoft 공식 |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,787 | Tencent 공식 · WeChat이 사용하는 키-값 저장소 |
+| [ioredis](https://github.com/redis/ioredis) | 15,377 | Redis 공식 · Node.js Redis 클라이언트 |
+| [pgx](https://github.com/jackc/pgx) | 14,572 | jackc(Jack Christensen) 개인 유지보수 · Go용 PostgreSQL 드라이버 및 툴킷 |
+| [nakama](https://github.com/heroiclabs/nakama) | 13,925 | Heroic Labs 공식 · 오픈소스 게임 백엔드 |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,382 | DeepSeek 공식 |
 | [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | webpack 조직 · 번들 분석 플러그인 및 CLI |
-| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,079 | Tencent 공식 |
-| [dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,804 | zhu1090093659 개인 유지보수 |
-| [Cordis](https://github.com/cordiverse/cordis) | 10,242 | cordiverse 조직 · DSH 플러그인 커널 |
-| [mcp](https://github.com/awslabs/mcp) | 10,026 | Amazon Web Services(AWS) 공식 |
+| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,185 | Tencent 공식 |
+| [mcp](https://github.com/awslabs/mcp) | 10,057 | Amazon Web Services(AWS) 공식 |
 
 <details>
-<summary><b>10,000★ 이하 외부 저장소 39개 펼치기</b></summary>
+<summary><b>10,000★ 이하 외부 저장소 29개 펼치기</b></summary>
 
 | 저장소 | ★ | 소유자·한 줄 소개 |
 |---|---:|---|
-| [jc](https://github.com/kellyjonbrazil/jc) | 8,722 | kellyjonbrazil(Kelly Brazil) 개인 유지보수 |
-| [models.dev](https://github.com/anomalyco/models.dev) | 7,923 | anomalyco 조직 · 모델 카탈로그 사이트 |
-| [openpencil](https://github.com/ZSeven-W/openpencil) | 7,609 | ZSeven-W 조직 · 독립 오픈소스 벡터 디자인 도구 |
-| [kraken](https://github.com/uber/kraken) | 6,789 | Uber 공식 · Kraken P2P Docker 레지스트리 |
-| [ouroboros](https://github.com/Q00/ouroboros) | 6,440 | Q00(@zep-us) 개인 유지보수 |
-| [koishi](https://github.com/koishijs/koishi) | 6,376 | koishijs 조직 · 크로스 플랫폼 챗봇 프레임워크 |
-| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,206 | sooperset 개인 유지보수 · Jira와 Confluence용 MCP 서버 |
-| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,063 | Tencent 공식 |
-| [client_golang](https://github.com/prometheus/client_golang) | 6,052 | Prometheus 공식 · Go 계측 클라이언트 |
-| [skillhub](https://github.com/iflytek/skillhub) | 5,566 | iFLYTEK 공식 · 에이전트 스킬용 셀프 호스팅 레지스트리 |
-| [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 5,484 | omdsh-dev 커뮤니티 조직 · DSH 사이드바 플러그인 |
-| [go-sdk](https://github.com/modelcontextprotocol/go-sdk) | 5,472 | modelcontextprotocol 조직 · MCP용 Go SDK |
-| [aibrix](https://github.com/vllm-project/aibrix) | 5,250 | vLLM 프로젝트 공식 |
-| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,077 | Apple 공식 |
-| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,882 | agentclientprotocol 조직 · Zed Industries와 JetBrains가 공동 관리 |
-| [docker-agent](https://github.com/docker/docker-agent) | 4,745 | Docker, Inc. 공식 |
-| [client_python](https://github.com/prometheus/client_python) | 4,388 | Prometheus 공식 · Python 계측 클라이언트 |
-| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,100 | anywhere-labs 커뮤니티 조직 |
-| [evalscope](https://github.com/modelscope/evalscope) | 3,816 | modelscope 조직 · ModelScope 모델 허브 프로젝트 |
-| [deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) | 3,796 | dsh-tauri 커뮤니티 조직 |
-| [content](https://github.com/nuxt/content) | 3,683 | Nuxt 공식 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,615 | 0xsline 개인 유지보수 · 로컬 우선 대화형 AI 비디오 편집기 |
-| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,293 | punkpeye(Frank Fiegel) 개인 유지보수 |
-| [minio-go](https://github.com/minio/minio-go) | 3,024 | MinIO 공식 · MinIO 및 S3 호환 스토리지용 Go 클라이언트 |
-| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,859 | agentclientprotocol 조직 · Zed와 JetBrains가 관리 |
-| [open5gs](https://github.com/open5gs/open5gs) | 2,841 | open5gs 커뮤니티 · 5G 코어 프로젝트 |
-| [neural-compressor](https://github.com/intel/neural-compressor) | 2,737 | Intel 공식 · 신경망 압축 툴킷 |
+| [jc](https://github.com/kellyjonbrazil/jc) | 8,725 | kellyjonbrazil(Kelly Brazil) 개인 유지보수 |
+| [models.dev](https://github.com/anomalyco/models.dev) | 8,044 | anomalyco 조직 · 모델 카탈로그 사이트 |
+| [openpencil](https://github.com/ZSeven-W/openpencil) | 7,840 | ZSeven-W 조직 · 독립 오픈소스 벡터 디자인 도구 |
+| [kraken](https://github.com/uber/kraken) | 6,792 | Uber 공식 · Kraken P2P Docker 레지스트리 |
+| [ouroboros](https://github.com/Q00/ouroboros) | 6,452 | Q00(@zep-us) 개인 유지보수 |
+| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,239 | sooperset 개인 유지보수 · Jira와 Confluence용 MCP 서버 |
+| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,096 | Tencent 공식 |
+| [client_golang](https://github.com/prometheus/client_golang) | 6,055 | Prometheus 공식 · Go 계측 클라이언트 |
+| [skillhub](https://github.com/iflytek/skillhub) | 5,604 | iFLYTEK 공식 · 에이전트 스킬용 셀프 호스팅 레지스트리 |
+| [aibrix](https://github.com/vllm-project/aibrix) | 5,263 | vLLM 프로젝트 공식 |
+| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,084 | Apple 공식 |
+| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,930 | agentclientprotocol 조직 · Zed Industries와 JetBrains가 공동 관리 |
+| [docker-agent](https://github.com/docker/docker-agent) | 4,761 | Docker, Inc. 공식 |
+| [client_python](https://github.com/prometheus/client_python) | 4,393 | Prometheus 공식 · Python 계측 클라이언트 |
+| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,230 | anywhere-labs 커뮤니티 조직 |
+| [evalscope](https://github.com/modelscope/evalscope) | 3,844 | modelscope 조직 · ModelScope 모델 허브 프로젝트 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,729 | 0xsline 개인 유지보수 · 로컬 우선 대화형 AI 비디오 편집기 |
+| [content](https://github.com/nuxt/content) | 3,684 | Nuxt 공식 |
+| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,294 | punkpeye(Frank Fiegel) 개인 유지보수 |
+| [minio-go](https://github.com/minio/minio-go) | 3,026 | MinIO 공식 · MinIO 및 S3 호환 스토리지용 Go 클라이언트 |
+| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,880 | agentclientprotocol 조직 · Zed와 JetBrains가 관리 |
+| [open5gs](https://github.com/open5gs/open5gs) | 2,857 | open5gs 커뮤니티 · 5G 코어 프로젝트 |
+| [neural-compressor](https://github.com/intel/neural-compressor) | 2,742 | Intel 공식 · 신경망 압축 툴킷 |
 | [NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | 2,725 | NVIDIA 공식 |
-| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,689 | yibie 개인 유지보수 · Jev 커뮤니티 카탈로그 |
-| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,233 | AnotiaWang 개인 유지보수 |
+| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,700 | yibie 개인 유지보수 · Jev 커뮤니티 카탈로그 |
+| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,237 | AnotiaWang 개인 유지보수 |
 | [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,842 | weibocom · Weibo 오픈소스 조직 |
-| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,703 | punkpeye(Frank Fiegel) 개인 유지보수 |
-| [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) | 1,507 | AdamPlatin123 개인 유지보수 · 생성된 카탈로그 |
-| [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 1,443 | 0xsline 개인 유지보수 · 커뮤니티 카탈로그 |
-| [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 1,317 | ysr666 개인 유지보수 |
-| [dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 1,229 | omdsh-dev 커뮤니티 조직 · DSH 브라우저 사이드바 확장 |
-| [dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 1,148 | omdsh-dev 커뮤니티 조직 · DSH 생성형 UI 플러그인 |
-| [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,077 | Anil Chandra Naidu Matcha 개인 유지보수 · Seedance 2.6 API 가이드 |
-| [dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 1,057 | Electricitysheep 개인 유지보수 · DSH 핸드북 |
+| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,714 | punkpeye(Frank Fiegel) 개인 유지보수 |
+| [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,079 | Anil Chandra Naidu Matcha 개인 유지보수 · Seedance 2.6 API 가이드 |
 
 </details>
 
