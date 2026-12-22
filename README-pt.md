@@ -22,7 +22,7 @@
 <a href="https://github.com/PerryLink/nc-licenses"><img alt="NC License Family" src="https://img.shields.io/badge/NC%20licenses-No%20Claude%20copyleft-blueviolet"></a>
 </p>
 
-Sou o PerryLink, desenvolvedor open source independente em Pequim, sem vínculo com o DeepSeek. Atuo em três frentes: corrigir projetos upstream externos, manter um ecossistema de plugins para o [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) e dirigir a [Phocinae](https://github.com/Phocinae), meu laboratório local de decisões tipadas (typed-decision); também contribuí com 19 pull requests mesclados para o kernel de plugins [Cordis](https://github.com/cordiverse/cordis).
+Sou o PerryLink, desenvolvedor open source independente em Pequim e não faço parte da equipe oficial do DeepSeek. Atualmente meu foco está em manter plugins do [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), corrigir problemas em projetos upstream externos e avançar na [Phocinae](https://github.com/Phocinae), minha série local de modelos de decisões tipadas (typed-decision); além disso, enviei 19 pull requests ao [Cordis](https://github.com/cordiverse/cordis), que já foram mesclados.
 
 ## ▶ Comece aqui
 

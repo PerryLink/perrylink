@@ -22,7 +22,7 @@
 <a href="https://github.com/PerryLink/nc-licenses"><img alt="NC License Family" src="https://img.shields.io/badge/NC%20licenses-No%20Claude%20copyleft-blueviolet"></a>
 </p>
 
-저는 베이징에서 활동하는 독립 오픈소스 개발자 PerryLink이며, DeepSeek 공식과는 아무런 소속 관계가 없습니다. 외부 업스트림 프로젝트 수정, [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 플러그인 생태계 유지, 로컬 타입 기반 의사결정 연구소 [Phocinae](https://github.com/Phocinae) 운영이라는 세 가지 축으로 일하고 있으며, 플러그인 커널 [Cordis](https://github.com/cordiverse/cordis)에도 19개의 병합된 PR을 기여했습니다.
+저는 베이징에서 활동하는 독립 오픈소스 개발자 PerryLink이며, DeepSeek 공식 팀 소속이 아닙니다. 현재는 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 플러그인 유지보수, 외부 업스트림 프로젝트의 문제 수정, 그리고 로컬 타입 기반 의사결정 모델 시리즈 [Phocinae](https://github.com/Phocinae) 발전에 주로 집중하고 있습니다. 또한 [Cordis](https://github.com/cordiverse/cordis)에 제출한 19개의 PR이 모두 병합되었습니다.
 
 ## ▶ 시작하기
 

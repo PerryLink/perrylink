@@ -22,7 +22,7 @@
 <a href="https://github.com/PerryLink/nc-licenses"><img alt="NC License Family" src="https://img.shields.io/badge/NC%20licenses-No%20Claude%20copyleft-blueviolet"></a>
 </p>
 
-Я PerryLink, независимый open-source разработчик из Пекина, не связанный с DeepSeek. Работаю по трём направлениям: исправляю внешние upstream-проекты, поддерживаю экосистему плагинов для [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) и развиваю [Phocinae](https://github.com/Phocinae) — свою локальную лабораторию typed-decision; кроме того, я отправил 19 объединённых PR в ядро плагинов [Cordis](https://github.com/cordiverse/cordis).
+Я PerryLink, независимый open-source разработчик из Пекина и не вхожу в официальную команду DeepSeek. Сейчас я сосредоточен на поддержке плагинов [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), исправлении проблем во внешних upstream-проектах и развитии [Phocinae](https://github.com/Phocinae) — моей локальной серии моделей typed-decision; кроме того, я отправил 19 PR в [Cordis](https://github.com/cordiverse/cordis), и они уже объединены.
 
 ## ▶ Начните здесь
 

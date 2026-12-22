@@ -22,7 +22,7 @@
 <a href="https://github.com/PerryLink/nc-licenses"><img alt="NC License Family" src="https://img.shields.io/badge/NC%20licenses-No%20Claude%20copyleft-blueviolet"></a>
 </p>
 
-北京を拠点に活動する独立系オープンソース開発者の PerryLink です。DeepSeek 公式とは関係がありません。外部の上流プロジェクトの修正、[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) プラグイン・エコシステムの維持、ローカルの typed-decision ラボ [Phocinae](https://github.com/Phocinae) の運営の三本柱で活動し、プラグイン・カーネル [Cordis](https://github.com/cordiverse/cordis) にも 19 件のマージ済み PR を貢献しています。
+北京を拠点に活動する独立系オープンソース開発者の PerryLink です。DeepSeek 公式のスタッフではありません。現在は [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) プラグインの保守、外部の上流プロジェクトの問題修正、そしてローカルの typed-decision モデルシリーズ [Phocinae](https://github.com/Phocinae) の推進に主に注力しています。また、[Cordis](https://github.com/cordiverse/cordis) に提出した 19 件の PR はマージ済みです。
 
 ## ▶ はじめに
 
