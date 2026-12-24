@@ -53,66 +53,71 @@
 
 ## 🔧 Upstream योगदान
 
-नीचे दी गई सभी 51 बाहरी रिपॉज़िटरी की GitHub Contributors सूची में मैं दिखता हूँ (PR मर्ज हुआ या नहीं, यह मानदंड नहीं है; ★ 2026-12-22 स्नैपशॉट): मुख्य तालिका में 10,000★ से ऊपर की 22 और मोड़ में 10,000★ या उससे नीचे की 29 रिपॉज़िटरी हैं।
+नीचे दी गई सभी 56 बाहरी रिपॉज़िटरी में मेरा एक मर्ज किया गया PR है (effective credited; DSH इकोसिस्टम/सूचियाँ, निषिद्ध रिपॉज़िटरी और पुरानी बचाव-सूची शामिल नहीं; ★ 2026-12-24 स्नैपशॉट): मुख्य तालिका में 10,000★ से ऊपर की 25 और मोड़ में 10,000★ या उससे नीचे की 31 रिपॉज़िटरी हैं।
 
 | रिपॉज़िटरी | ★ | स्वामी व परिचय |
 |---|---:|---|
-| [axios](https://github.com/axios/axios) | 109,533 | Axios संगठन · ब्राउज़र और Node.js के लिए प्रॉमिस-आधारित HTTP क्लाइंट |
-| [deer-flow](https://github.com/bytedance/deer-flow) | 86,697 | ByteDance आधिकारिक |
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,924 | ruvnet (rUv / Reuven Cohen), व्यक्तिगत मेंटेनर |
-| [caddy](https://github.com/caddyserver/caddy) | 80,359 | caddyserver संगठन · स्वतंत्र ओपन-सोर्स वेब सर्वर |
-| [milvus](https://github.com/milvus-io/milvus) | 46,930 | LF AI & Data Foundation · milvus-io वेक्टर डेटाबेस |
-| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,793 | reactive-resume संगठन · स्वतंत्र ओपन-सोर्स प्रोजेक्ट |
-| [black](https://github.com/psf/black) | 42,342 | Python Software Foundation आधिकारिक · Black कोड फ़ॉर्मेटर |
-| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,205 | ajeetdsouza (Ajeet D'Souza), व्यक्तिगत मेंटेनर · अधिक स्मार्ट cd कमांड |
-| [fiber](https://github.com/gofiber/fiber) | 41,158 | gofiber प्रोजेक्ट आधिकारिक · Go वेब फ़्रेमवर्क |
-| [laya](https://github.com/NandhaKishorM/laya) | 36,471 | NandhaKishorM, व्यक्तिगत मेंटेनर |
-| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,456 | walkinglabs समुदाय संगठन · Harness इंजीनियरिंग ट्यूटोरियल साइट |
-| [cli](https://github.com/urfave/cli) | 24,341 | urfave संगठन · समुदाय द्वारा मेंटेन किया गया Go CLI फ़्रेमवर्क |
+| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,557 | ohmyzsh संगठन · Zsh कॉन्फ़िगरेशन प्रबंधन के लिए समुदाय-चालित फ़्रेमवर्क |
+| [dify](https://github.com/langgenius/dify) | 163,652 | LangGenius आधिकारिक · ओपन-सोर्स LLM ऐप डेवलपमेंट प्लेटफ़ॉर्म |
+| [axios](https://github.com/axios/axios) | 109,546 | Axios संगठन · ब्राउज़र और Node.js के लिए प्रॉमिस-आधारित HTTP क्लाइंट |
+| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,547 | punkpeye (Frank Fiegel), व्यक्तिगत मेंटेनर · चुनिंदा MCP सर्वर की सूची |
+| [deer-flow](https://github.com/bytedance/deer-flow) | 86,756 | ByteDance आधिकारिक |
+| [ruflo](https://github.com/ruvnet/ruflo) | 85,104 | ruvnet (rUv / Reuven Cohen), व्यक्तिगत मेंटेनर |
+| [caddy](https://github.com/caddyserver/caddy) | 80,432 | caddyserver संगठन · स्वतंत्र ओपन-सोर्स वेब सर्वर |
+| [milvus](https://github.com/milvus-io/milvus) | 46,949 | LF AI & Data Foundation · milvus-io वेक्टर डेटाबेस |
+| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,876 | reactive-resume संगठन · स्वतंत्र ओपन-सोर्स प्रोजेक्ट |
+| [black](https://github.com/psf/black) | 42,351 | Python Software Foundation आधिकारिक · Black कोड फ़ॉर्मेटर |
+| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,247 | ajeetdsouza (Ajeet D'Souza), व्यक्तिगत मेंटेनर · अधिक स्मार्ट cd कमांड |
+| [fiber](https://github.com/gofiber/fiber) | 41,189 | gofiber प्रोजेक्ट आधिकारिक · Go वेब फ़्रेमवर्क |
+| [laya](https://github.com/NandhaKishorM/laya) | 36,504 | NandhaKishorM, व्यक्तिगत मेंटेनर |
+| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,508 | walkinglabs समुदाय संगठन · Harness इंजीनियरिंग ट्यूटोरियल साइट |
+| [cli](https://github.com/urfave/cli) | 24,342 | urfave संगठन · समुदाय द्वारा मेंटेन किया गया Go CLI फ़्रेमवर्क |
 | [go-redis](https://github.com/redis/go-redis) | 22,306 | Redis आधिकारिक · Redis के लिए Go क्लाइंट |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 20,228 | Microsoft आधिकारिक |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,787 | Tencent आधिकारिक · WeChat के पीछे की की-वैल्यू स्टोर |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 20,272 | Microsoft आधिकारिक |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,784 | Tencent आधिकारिक · WeChat के पीछे की की-वैल्यू स्टोर |
 | [ioredis](https://github.com/redis/ioredis) | 15,377 | Redis आधिकारिक · Node.js Redis क्लाइंट |
-| [pgx](https://github.com/jackc/pgx) | 14,572 | jackc (Jack Christensen), व्यक्तिगत मेंटेनर · Go के लिए PostgreSQL ड्राइवर और टूलकिट |
-| [nakama](https://github.com/heroiclabs/nakama) | 13,925 | Heroic Labs आधिकारिक · ओपन-सोर्स गेम बैकएंड |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,382 | DeepSeek आधिकारिक |
+| [pgx](https://github.com/jackc/pgx) | 14,580 | jackc (Jack Christensen), व्यक्तिगत मेंटेनर · Go के लिए PostgreSQL ड्राइवर और टूलकिट |
+| [nakama](https://github.com/heroiclabs/nakama) | 13,939 | Heroic Labs आधिकारिक · ओपन-सोर्स गेम बैकएंड |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,384 | DeepSeek आधिकारिक |
 | [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | webpack संगठन · बंडल विश्लेषण प्लगइन और CLI |
-| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,185 | Tencent आधिकारिक |
-| [mcp](https://github.com/awslabs/mcp) | 10,057 | Amazon Web Services (AWS) आधिकारिक |
+| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,217 | Tencent आधिकारिक |
+| [mcp](https://github.com/awslabs/mcp) | 10,062 | Amazon Web Services (AWS) आधिकारिक |
 
 <details>
-<summary><b>10,000★ या उससे नीचे की 29 बाहरी रिपॉज़िटरी दिखाएँ</b></summary>
+<summary><b>10,000★ या उससे नीचे की 31 बाहरी रिपॉज़िटरी दिखाएँ</b></summary>
 
 | रिपॉज़िटरी | ★ | स्वामी व परिचय |
 |---|---:|---|
-| [jc](https://github.com/kellyjonbrazil/jc) | 8,725 | kellyjonbrazil (Kelly Brazil), व्यक्तिगत मेंटेनर |
-| [models.dev](https://github.com/anomalyco/models.dev) | 8,044 | anomalyco संगठन · मॉडल कैटलॉग साइट |
-| [openpencil](https://github.com/ZSeven-W/openpencil) | 7,840 | ZSeven-W संगठन · स्वतंत्र ओपन-सोर्स वेक्टर डिज़ाइन टूल |
-| [kraken](https://github.com/uber/kraken) | 6,792 | Uber आधिकारिक · Kraken P2P Docker रजिस्ट्री |
-| [ouroboros](https://github.com/Q00/ouroboros) | 6,452 | Q00 (@zep-us), व्यक्तिगत मेंटेनर |
-| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,239 | sooperset, व्यक्तिगत मेंटेनर · Jira और Confluence के लिए MCP सर्वर |
-| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,096 | Tencent आधिकारिक |
+| [jc](https://github.com/kellyjonbrazil/jc) | 8,726 | kellyjonbrazil (Kelly Brazil), व्यक्तिगत मेंटेनर |
+| [models.dev](https://github.com/anomalyco/models.dev) | 8,089 | anomalyco संगठन · मॉडल कैटलॉग साइट |
+| [op-studio](https://github.com/ZSeven-W/op-studio) | 7,982 | ZSeven-W संगठन · AI-नेटिव एडिटर: वेक्टर डिज़ाइन, प्रोटोटाइप और संपादन योग्य 3D दृश्य |
+| [kraken](https://github.com/uber/kraken) | 6,791 | Uber आधिकारिक · Kraken P2P Docker रजिस्ट्री |
+| [ouroboros](https://github.com/Q00/ouroboros) | 6,454 | Q00 (@zep-us), व्यक्तिगत मेंटेनर |
+| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,245 | sooperset, व्यक्तिगत मेंटेनर · Jira और Confluence के लिए MCP सर्वर |
+| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,102 | Tencent आधिकारिक |
 | [client_golang](https://github.com/prometheus/client_golang) | 6,055 | Prometheus आधिकारिक · Go इंस्ट्रुमेंटेशन क्लाइंट |
-| [skillhub](https://github.com/iflytek/skillhub) | 5,604 | iFLYTEK आधिकारिक · एजेंट स्किल्स के लिए सेल्फ़-होस्टेड रजिस्ट्री |
-| [aibrix](https://github.com/vllm-project/aibrix) | 5,263 | vLLM प्रोजेक्ट आधिकारिक |
-| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,084 | Apple आधिकारिक |
-| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,930 | agentclientprotocol संगठन · Zed Industries और JetBrains द्वारा संयुक्त रूप से प्रशासित |
-| [docker-agent](https://github.com/docker/docker-agent) | 4,761 | Docker, Inc. आधिकारिक |
+| [certmagic](https://github.com/caddyserver/certmagic) | 5,636 | caddyserver संगठन · Go के लिए स्वचालित HTTPS और ACME प्रमाणपत्र प्रबंधन |
+| [skillhub](https://github.com/iflytek/skillhub) | 5,613 | iFLYTEK आधिकारिक · एजेंट स्किल्स के लिए सेल्फ़-होस्टेड रजिस्ट्री |
+| [aibrix](https://github.com/vllm-project/aibrix) | 5,270 | vLLM प्रोजेक्ट आधिकारिक |
+| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,088 | Apple आधिकारिक |
+| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,947 | agentclientprotocol संगठन · Zed Industries और JetBrains द्वारा संयुक्त रूप से प्रशासित |
+| [docker-agent](https://github.com/docker/docker-agent) | 4,764 | Docker, Inc. आधिकारिक |
 | [client_python](https://github.com/prometheus/client_python) | 4,393 | Prometheus आधिकारिक · Python इंस्ट्रुमेंटेशन क्लाइंट |
-| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,230 | anywhere-labs समुदाय संगठन |
-| [evalscope](https://github.com/modelscope/evalscope) | 3,844 | modelscope संगठन · ModelScope मॉडल-हब प्रोजेक्ट |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,729 | 0xsline, व्यक्तिगत मेंटेनर · लोकल-फ़र्स्ट संवादात्मक AI वीडियो एडिटर |
-| [content](https://github.com/nuxt/content) | 3,684 | Nuxt आधिकारिक |
-| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,294 | punkpeye (Frank Fiegel), व्यक्तिगत मेंटेनर |
-| [minio-go](https://github.com/minio/minio-go) | 3,026 | MinIO आधिकारिक · MinIO और S3-संगत स्टोरेज के लिए Go क्लाइंट |
-| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,880 | agentclientprotocol संगठन · Zed और JetBrains द्वारा प्रशासित |
-| [open5gs](https://github.com/open5gs/open5gs) | 2,857 | open5gs समुदाय · 5G कोर प्रोजेक्ट |
-| [neural-compressor](https://github.com/intel/neural-compressor) | 2,742 | Intel आधिकारिक · न्यूरल-नेटवर्क कम्प्रेशन टूलकिट |
+| [crossterm](https://github.com/crossterm-rs/crossterm) | 4,297 | crossterm-rs संगठन · क्रॉस-प्लेटफ़ॉर्म टर्मिनल मैनिपुलेशन लाइब्रेरी |
+| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,272 | anywhere-labs समुदाय संगठन |
+| [evalscope](https://github.com/modelscope/evalscope) | 3,855 | modelscope संगठन · ModelScope मॉडल-हब प्रोजेक्ट |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,760 | 0xsline, व्यक्तिगत मेंटेनर · लोकल-फ़र्स्ट संवादात्मक AI वीडियो एडिटर |
+| [content](https://github.com/nuxt/content) | 3,686 | Nuxt आधिकारिक |
+| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,295 | punkpeye (Frank Fiegel), व्यक्तिगत मेंटेनर |
+| [minio-go](https://github.com/minio/minio-go) | 3,027 | MinIO आधिकारिक · MinIO और S3-संगत स्टोरेज के लिए Go क्लाइंट |
+| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,886 | agentclientprotocol संगठन · Zed और JetBrains द्वारा प्रशासित |
+| [open5gs](https://github.com/open5gs/open5gs) | 2,858 | open5gs समुदाय · 5G कोर प्रोजेक्ट |
+| [neural-compressor](https://github.com/intel/neural-compressor) | 2,744 | Intel आधिकारिक · न्यूरल-नेटवर्क कम्प्रेशन टूलकिट |
 | [NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | 2,725 | NVIDIA आधिकारिक |
-| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,700 | yibie, व्यक्तिगत मेंटेनर · Jev के लिए समुदाय कैटलॉग |
-| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,237 | AnotiaWang, व्यक्तिगत मेंटेनर |
-| [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,842 | weibocom · Weibo ओपन-सोर्स संगठन |
-| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,714 | punkpeye (Frank Fiegel), व्यक्तिगत मेंटेनर |
+| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,703 | yibie, व्यक्तिगत मेंटेनर · Jev के लिए समुदाय कैटलॉग |
+| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,238 | AnotiaWang, व्यक्तिगत मेंटेनर |
+| [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,841 | weibocom · Weibo ओपन-सोर्स संगठन |
+| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,716 | punkpeye (Frank Fiegel), व्यक्तिगत मेंटेनर |
 | [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,079 | Anil Chandra Naidu Matcha, व्यक्तिगत मेंटेनर · Seedance 2.6 API गाइड |
 
 </details>

@@ -53,66 +53,71 @@ Die Familie besteht aus **drei Ebenen plus einer separaten Entscheidungsmodell-L
 
 ## 🔧 Upstream-Beiträge
 
-Die 51 externen Repositories unten führen mich in ihrer GitHub-Contributors-Liste auf (nicht danach gefiltert, ob ein PR gemergt wurde; ★ mit Stand 2026-12-22): Die Haupttabelle zeigt 22 Repositories über 10,000★, die ausgeklappte Liste fasst 29 mit 10,000★ oder weniger zusammen.
+Die 56 externen Repositories unten haben alle einen gemergten PR von mir (effective credited; ohne DSH-Ökosystem/-Listen, verbotene Repositories und die historische Avoid-Liste; ★ mit Stand 2026-12-24): Die Haupttabelle zeigt 25 Repositories über 10,000★, die ausgeklappte Liste fasst 31 mit 10,000★ oder weniger zusammen.
 
 | Repository | ★ | Eigentümer & Fokus |
 |---|---:|---|
-| [axios](https://github.com/axios/axios) | 109,533 | Axios-Organisation · Promise-basierter HTTP-Client für Browser und Node.js |
-| [deer-flow](https://github.com/bytedance/deer-flow) | 86,697 | ByteDance offiziell |
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,924 | ruvnet (rUv / Reuven Cohen), Einzelmaintainer |
-| [caddy](https://github.com/caddyserver/caddy) | 80,359 | caddyserver-Organisation · unabhängiger Open-Source-Webserver |
-| [milvus](https://github.com/milvus-io/milvus) | 46,930 | LF AI & Data Foundation · milvus-io-Vektordatenbank |
-| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,793 | reactive-resume-Organisation · unabhängiges Open-Source-Projekt |
-| [black](https://github.com/psf/black) | 42,342 | Python Software Foundation offiziell · Black-Code-Formatter |
-| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,205 | ajeetdsouza (Ajeet D'Souza), Einzelmaintainer · intelligenterer cd-Befehl |
-| [fiber](https://github.com/gofiber/fiber) | 41,158 | gofiber-Projekt offiziell · Go-Webframework |
-| [laya](https://github.com/NandhaKishorM/laya) | 36,471 | NandhaKishorM, Einzelmaintainer |
-| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,456 | walkinglabs-Community-Organisation · Tutorial-Website zu Harness-Engineering |
-| [cli](https://github.com/urfave/cli) | 24,341 | urfave-Organisation · von der Community gepflegtes Go-CLI-Framework |
+| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,557 | ohmyzsh-Organisation · community-getriebenes Framework zur Verwaltung der Zsh-Konfiguration |
+| [dify](https://github.com/langgenius/dify) | 163,652 | LangGenius offiziell · Open-Source-Plattform zur Entwicklung von LLM-Anwendungen |
+| [axios](https://github.com/axios/axios) | 109,546 | Axios-Organisation · Promise-basierter HTTP-Client für Browser und Node.js |
+| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,547 | punkpeye (Frank Fiegel), Einzelmaintainer · kuratierte Liste von MCP-Servern |
+| [deer-flow](https://github.com/bytedance/deer-flow) | 86,756 | ByteDance offiziell |
+| [ruflo](https://github.com/ruvnet/ruflo) | 85,104 | ruvnet (rUv / Reuven Cohen), Einzelmaintainer |
+| [caddy](https://github.com/caddyserver/caddy) | 80,432 | caddyserver-Organisation · unabhängiger Open-Source-Webserver |
+| [milvus](https://github.com/milvus-io/milvus) | 46,949 | LF AI & Data Foundation · milvus-io-Vektordatenbank |
+| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,876 | reactive-resume-Organisation · unabhängiges Open-Source-Projekt |
+| [black](https://github.com/psf/black) | 42,351 | Python Software Foundation offiziell · Black-Code-Formatter |
+| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,247 | ajeetdsouza (Ajeet D'Souza), Einzelmaintainer · intelligenterer cd-Befehl |
+| [fiber](https://github.com/gofiber/fiber) | 41,189 | gofiber-Projekt offiziell · Go-Webframework |
+| [laya](https://github.com/NandhaKishorM/laya) | 36,504 | NandhaKishorM, Einzelmaintainer |
+| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,508 | walkinglabs-Community-Organisation · Tutorial-Website zu Harness-Engineering |
+| [cli](https://github.com/urfave/cli) | 24,342 | urfave-Organisation · von der Community gepflegtes Go-CLI-Framework |
 | [go-redis](https://github.com/redis/go-redis) | 22,306 | Redis offiziell · Go-Client für Redis |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 20,228 | Microsoft offiziell |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,787 | Tencent offiziell · Key-Value-Speicher hinter WeChat |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 20,272 | Microsoft offiziell |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,784 | Tencent offiziell · Key-Value-Speicher hinter WeChat |
 | [ioredis](https://github.com/redis/ioredis) | 15,377 | Redis offiziell · Redis-Client für Node.js |
-| [pgx](https://github.com/jackc/pgx) | 14,572 | jackc (Jack Christensen), Einzelmaintainer · PostgreSQL-Treiber und -Toolkit für Go |
-| [nakama](https://github.com/heroiclabs/nakama) | 13,925 | Heroic Labs offiziell · Open-Source-Game-Backend |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,382 | DeepSeek offiziell |
+| [pgx](https://github.com/jackc/pgx) | 14,580 | jackc (Jack Christensen), Einzelmaintainer · PostgreSQL-Treiber und -Toolkit für Go |
+| [nakama](https://github.com/heroiclabs/nakama) | 13,939 | Heroic Labs offiziell · Open-Source-Game-Backend |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,384 | DeepSeek offiziell |
 | [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | webpack-Organisation · Plugin und CLI zur Bundle-Analyse |
-| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,185 | Tencent offiziell |
-| [mcp](https://github.com/awslabs/mcp) | 10,057 | Amazon Web Services (AWS) offiziell |
+| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,217 | Tencent offiziell |
+| [mcp](https://github.com/awslabs/mcp) | 10,062 | Amazon Web Services (AWS) offiziell |
 
 <details>
-<summary><b>29 externe Repositories mit 10,000★ oder weniger anzeigen</b></summary>
+<summary><b>31 externe Repositories mit 10,000★ oder weniger anzeigen</b></summary>
 
 | Repository | ★ | Eigentümer & Fokus |
 |---|---:|---|
-| [jc](https://github.com/kellyjonbrazil/jc) | 8,725 | kellyjonbrazil (Kelly Brazil), Einzelmaintainer |
-| [models.dev](https://github.com/anomalyco/models.dev) | 8,044 | anomalyco-Organisation · Modellkatalog-Website |
-| [openpencil](https://github.com/ZSeven-W/openpencil) | 7,840 | ZSeven-W-Organisation · unabhängiges Open-Source-Tool für Vektordesign |
-| [kraken](https://github.com/uber/kraken) | 6,792 | Uber offiziell · Kraken-P2P-Docker-Registry |
-| [ouroboros](https://github.com/Q00/ouroboros) | 6,452 | Q00 (@zep-us), Einzelmaintainer |
-| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,239 | sooperset, Einzelmaintainer · MCP-Server für Jira und Confluence |
-| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,096 | Tencent offiziell |
+| [jc](https://github.com/kellyjonbrazil/jc) | 8,726 | kellyjonbrazil (Kelly Brazil), Einzelmaintainer |
+| [models.dev](https://github.com/anomalyco/models.dev) | 8,089 | anomalyco-Organisation · Modellkatalog-Website |
+| [op-studio](https://github.com/ZSeven-W/op-studio) | 7,982 | ZSeven-W-Organisation · KI-nativer Editor für Vektordesign, Prototypen und editierbare 3D-Szenen |
+| [kraken](https://github.com/uber/kraken) | 6,791 | Uber offiziell · Kraken-P2P-Docker-Registry |
+| [ouroboros](https://github.com/Q00/ouroboros) | 6,454 | Q00 (@zep-us), Einzelmaintainer |
+| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,245 | sooperset, Einzelmaintainer · MCP-Server für Jira und Confluence |
+| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,102 | Tencent offiziell |
 | [client_golang](https://github.com/prometheus/client_golang) | 6,055 | Prometheus offiziell · Go-Instrumentierungsclient |
-| [skillhub](https://github.com/iflytek/skillhub) | 5,604 | iFLYTEK offiziell · selbstgehostete Registry für Agent-Skills |
-| [aibrix](https://github.com/vllm-project/aibrix) | 5,263 | vLLM-Projekt offiziell |
-| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,084 | Apple offiziell |
-| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,930 | agentclientprotocol-Organisation · gemeinsam verwaltet von Zed Industries und JetBrains |
-| [docker-agent](https://github.com/docker/docker-agent) | 4,761 | Docker, Inc. offiziell |
+| [certmagic](https://github.com/caddyserver/certmagic) | 5,636 | caddyserver-Organisation · automatische HTTPS- und ACME-Zertifikatsverwaltung für Go |
+| [skillhub](https://github.com/iflytek/skillhub) | 5,613 | iFLYTEK offiziell · selbstgehostete Registry für Agent-Skills |
+| [aibrix](https://github.com/vllm-project/aibrix) | 5,270 | vLLM-Projekt offiziell |
+| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,088 | Apple offiziell |
+| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,947 | agentclientprotocol-Organisation · gemeinsam verwaltet von Zed Industries und JetBrains |
+| [docker-agent](https://github.com/docker/docker-agent) | 4,764 | Docker, Inc. offiziell |
 | [client_python](https://github.com/prometheus/client_python) | 4,393 | Prometheus offiziell · Python-Instrumentierungsclient |
-| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,230 | anywhere-labs-Community-Organisation |
-| [evalscope](https://github.com/modelscope/evalscope) | 3,844 | modelscope-Organisation · ModelScope-Modellhub-Projekt |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,729 | 0xsline, Einzelmaintainer · Local-First, dialogbasierter KI-Videoeditor |
-| [content](https://github.com/nuxt/content) | 3,684 | Nuxt offiziell |
-| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,294 | punkpeye (Frank Fiegel), Einzelmaintainer |
-| [minio-go](https://github.com/minio/minio-go) | 3,026 | MinIO offiziell · Go-Client für MinIO und S3-kompatiblen Speicher |
-| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,880 | agentclientprotocol-Organisation · verwaltet von Zed und JetBrains |
-| [open5gs](https://github.com/open5gs/open5gs) | 2,857 | open5gs-Community · 5G-Core-Projekt |
-| [neural-compressor](https://github.com/intel/neural-compressor) | 2,742 | Intel offiziell · Toolkit zur Kompression neuronaler Netze |
+| [crossterm](https://github.com/crossterm-rs/crossterm) | 4,297 | crossterm-rs-Organisation · plattformübergreifende Bibliothek zur Terminalsteuerung |
+| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,272 | anywhere-labs-Community-Organisation |
+| [evalscope](https://github.com/modelscope/evalscope) | 3,855 | modelscope-Organisation · ModelScope-Modellhub-Projekt |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,760 | 0xsline, Einzelmaintainer · Local-First, dialogbasierter KI-Videoeditor |
+| [content](https://github.com/nuxt/content) | 3,686 | Nuxt offiziell |
+| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,295 | punkpeye (Frank Fiegel), Einzelmaintainer |
+| [minio-go](https://github.com/minio/minio-go) | 3,027 | MinIO offiziell · Go-Client für MinIO und S3-kompatiblen Speicher |
+| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,886 | agentclientprotocol-Organisation · verwaltet von Zed und JetBrains |
+| [open5gs](https://github.com/open5gs/open5gs) | 2,858 | open5gs-Community · 5G-Core-Projekt |
+| [neural-compressor](https://github.com/intel/neural-compressor) | 2,744 | Intel offiziell · Toolkit zur Kompression neuronaler Netze |
 | [NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | 2,725 | NVIDIA offiziell |
-| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,700 | yibie, Einzelmaintainer · Community-Katalog für Jev |
-| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,237 | AnotiaWang, Einzelmaintainer |
-| [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,842 | weibocom · Weibo-Open-Source-Organisation |
-| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,714 | punkpeye (Frank Fiegel), Einzelmaintainer |
+| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,703 | yibie, Einzelmaintainer · Community-Katalog für Jev |
+| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,238 | AnotiaWang, Einzelmaintainer |
+| [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,841 | weibocom · Weibo-Open-Source-Organisation |
+| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,716 | punkpeye (Frank Fiegel), Einzelmaintainer |
 | [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,079 | Anil Chandra Naidu Matcha, Einzelmaintainer · Seedance-2.6-API-Leitfaden |
 
 </details>

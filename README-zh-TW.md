@@ -53,66 +53,71 @@
 
 ## 🔧 上游貢獻
 
-以下 51 個外部倉庫皆可在 GitHub Contributors 列表中看到我（不以 PR 是否合併為準）；★ 為 2026-12-22 快照：主表為 22 個 >10,000★ 倉庫，摺疊區為 29 個 10,000★ 以下倉庫。
+以下 56 個外部倉庫皆有我的已合併 PR（effective credited；不含 DSH 生態/榜單、禁區倉庫及歷史迴避清單）；★ 為 2026-12-24 快照：主表為 25 個 >10,000★ 倉庫，摺疊區為 31 個 10,000★ 以下倉庫。
 
 | 倉庫 | ★ | 專案歸屬方 |
 |---|---:|---|
-| [axios](https://github.com/axios/axios) | 109,533 | Axios 組織 · 瀏覽器與 Node.js 的 Promise HTTP 用戶端 |
-| [deer-flow](https://github.com/bytedance/deer-flow) | 86,697 | 字節跳動官方 |
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,924 | ruvnet（rUv / Reuven Cohen）個人維護 |
-| [caddy](https://github.com/caddyserver/caddy) | 80,359 | caddyserver 組織 · 獨立開源 Web 伺服器 |
-| [milvus](https://github.com/milvus-io/milvus) | 46,930 | LF AI & Data 基金會 · milvus-io 向量資料庫 |
-| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,793 | reactive-resume 組織 · 獨立開源專案 |
-| [black](https://github.com/psf/black) | 42,342 | Python 軟體基金會官方 · Black 程式碼格式化工具 |
-| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,205 | ajeetdsouza（Ajeet D'Souza）個人維護 · 更聰明的 cd 指令 |
-| [fiber](https://github.com/gofiber/fiber) | 41,158 | gofiber 專案官方 · Go Web 框架 |
-| [laya](https://github.com/NandhaKishorM/laya) | 36,471 | NandhaKishorM 個人維護 |
-| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,456 | walkinglabs 社群組織 · Harness 工程教學網站 |
-| [cli](https://github.com/urfave/cli) | 24,341 | urfave 組織 · 社群維護的 Go CLI 框架 |
+| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,557 | ohmyzsh 組織 · 社群驅動的 Zsh 設定管理框架 |
+| [dify](https://github.com/langgenius/dify) | 163,652 | LangGenius 官方 · 開源 LLM 應用開發平台 |
+| [axios](https://github.com/axios/axios) | 109,546 | Axios 組織 · 瀏覽器與 Node.js 的 Promise HTTP 用戶端 |
+| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,547 | punkpeye（Frank Fiegel）個人維護 · 精選 MCP 伺服器列表 |
+| [deer-flow](https://github.com/bytedance/deer-flow) | 86,756 | 字節跳動官方 |
+| [ruflo](https://github.com/ruvnet/ruflo) | 85,104 | ruvnet（rUv / Reuven Cohen）個人維護 |
+| [caddy](https://github.com/caddyserver/caddy) | 80,432 | caddyserver 組織 · 獨立開源 Web 伺服器 |
+| [milvus](https://github.com/milvus-io/milvus) | 46,949 | LF AI & Data 基金會 · milvus-io 向量資料庫 |
+| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,876 | reactive-resume 組織 · 獨立開源專案 |
+| [black](https://github.com/psf/black) | 42,351 | Python 軟體基金會官方 · Black 程式碼格式化工具 |
+| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,247 | ajeetdsouza（Ajeet D'Souza）個人維護 · 更聰明的 cd 指令 |
+| [fiber](https://github.com/gofiber/fiber) | 41,189 | gofiber 專案官方 · Go Web 框架 |
+| [laya](https://github.com/NandhaKishorM/laya) | 36,504 | NandhaKishorM 個人維護 |
+| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,508 | walkinglabs 社群組織 · Harness 工程教學網站 |
+| [cli](https://github.com/urfave/cli) | 24,342 | urfave 組織 · 社群維護的 Go CLI 框架 |
 | [go-redis](https://github.com/redis/go-redis) | 22,306 | Redis 官方 · Redis 的 Go 用戶端 |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 20,228 | 微軟官方 |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,787 | 騰訊官方 · WeChat 使用的鍵值儲存 |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 20,272 | 微軟官方 |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,784 | 騰訊官方 · WeChat 使用的鍵值儲存 |
 | [ioredis](https://github.com/redis/ioredis) | 15,377 | Redis 官方 · Node.js Redis 用戶端 |
-| [pgx](https://github.com/jackc/pgx) | 14,572 | jackc（Jack Christensen）個人維護 · Go 的 PostgreSQL 驅動程式與工具集 |
-| [nakama](https://github.com/heroiclabs/nakama) | 13,925 | Heroic Labs 官方 · 開源遊戲後端 |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,382 | DeepSeek 官方 |
+| [pgx](https://github.com/jackc/pgx) | 14,580 | jackc（Jack Christensen）個人維護 · Go 的 PostgreSQL 驅動程式與工具集 |
+| [nakama](https://github.com/heroiclabs/nakama) | 13,939 | Heroic Labs 官方 · 開源遊戲後端 |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,384 | DeepSeek 官方 |
 | [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | webpack 組織 · 打包分析外掛與 CLI |
-| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,185 | 騰訊官方 |
-| [mcp](https://github.com/awslabs/mcp) | 10,057 | Amazon Web Services（AWS）官方 |
+| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,217 | 騰訊官方 |
+| [mcp](https://github.com/awslabs/mcp) | 10,062 | Amazon Web Services（AWS）官方 |
 
 <details>
-<summary><b>展開 29 個 10,000★ 以下外部倉庫</b></summary>
+<summary><b>展開 31 個 10,000★ 以下外部倉庫</b></summary>
 
 | 倉庫 | ★ | 專案歸屬方 |
 |---|---:|---|
-| [jc](https://github.com/kellyjonbrazil/jc) | 8,725 | kellyjonbrazil（Kelly Brazil）個人維護 |
-| [models.dev](https://github.com/anomalyco/models.dev) | 8,044 | anomalyco 組織 · 模型目錄網站 |
-| [openpencil](https://github.com/ZSeven-W/openpencil) | 7,840 | ZSeven-W 組織 · 獨立開源向量設計工具 |
-| [kraken](https://github.com/uber/kraken) | 6,792 | Uber 官方 · Kraken P2P Docker Registry |
-| [ouroboros](https://github.com/Q00/ouroboros) | 6,452 | Q00（@zep-us）個人維護 |
-| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,239 | sooperset 個人維護 · Jira 與 Confluence 的 MCP 伺服器 |
-| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,096 | 騰訊官方 |
+| [jc](https://github.com/kellyjonbrazil/jc) | 8,726 | kellyjonbrazil（Kelly Brazil）個人維護 |
+| [models.dev](https://github.com/anomalyco/models.dev) | 8,089 | anomalyco 組織 · 模型目錄網站 |
+| [op-studio](https://github.com/ZSeven-W/op-studio) | 7,982 | ZSeven-W 組織 · AI 原生編輯器：向量設計、原型與可編輯 3D 場景 |
+| [kraken](https://github.com/uber/kraken) | 6,791 | Uber 官方 · Kraken P2P Docker Registry |
+| [ouroboros](https://github.com/Q00/ouroboros) | 6,454 | Q00（@zep-us）個人維護 |
+| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,245 | sooperset 個人維護 · Jira 與 Confluence 的 MCP 伺服器 |
+| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,102 | 騰訊官方 |
 | [client_golang](https://github.com/prometheus/client_golang) | 6,055 | Prometheus 官方 · Go 檢測用戶端 |
-| [skillhub](https://github.com/iflytek/skillhub) | 5,604 | 科大訊飛（iFLYTEK）官方 · 智慧代理技能自架註冊中心 |
-| [aibrix](https://github.com/vllm-project/aibrix) | 5,263 | vLLM 專案官方 |
-| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,084 | 蘋果官方 |
-| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,930 | agentclientprotocol 組織 · 由 Zed Industries 與 JetBrains 共同治理 |
-| [docker-agent](https://github.com/docker/docker-agent) | 4,761 | Docker, Inc. 官方 |
+| [certmagic](https://github.com/caddyserver/certmagic) | 5,636 | caddyserver 組織 · 面向 Go 的自動 HTTPS 與 ACME 憑證管理 |
+| [skillhub](https://github.com/iflytek/skillhub) | 5,613 | 科大訊飛（iFLYTEK）官方 · 智慧代理技能自架註冊中心 |
+| [aibrix](https://github.com/vllm-project/aibrix) | 5,270 | vLLM 專案官方 |
+| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,088 | 蘋果官方 |
+| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,947 | agentclientprotocol 組織 · 由 Zed Industries 與 JetBrains 共同治理 |
+| [docker-agent](https://github.com/docker/docker-agent) | 4,764 | Docker, Inc. 官方 |
 | [client_python](https://github.com/prometheus/client_python) | 4,393 | Prometheus 官方 · Python 檢測用戶端 |
-| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,230 | anywhere-labs 社群組織 |
-| [evalscope](https://github.com/modelscope/evalscope) | 3,844 | modelscope 組織 · ModelScope 模型中心專案 |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,729 | 0xsline 個人維護 · 本機優先的對話式 AI 影片編輯器 |
-| [content](https://github.com/nuxt/content) | 3,684 | Nuxt 官方 |
-| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,294 | punkpeye（Frank Fiegel）個人維護 |
-| [minio-go](https://github.com/minio/minio-go) | 3,026 | MinIO 官方 · MinIO 與 S3 相容儲存的 Go 用戶端 |
-| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,880 | agentclientprotocol 組織 · 由 Zed 與 JetBrains 治理 |
-| [open5gs](https://github.com/open5gs/open5gs) | 2,857 | open5gs 社群 · 5G 核心網路專案 |
-| [neural-compressor](https://github.com/intel/neural-compressor) | 2,742 | Intel 官方 · 神經網路壓縮工具包 |
+| [crossterm](https://github.com/crossterm-rs/crossterm) | 4,297 | crossterm-rs 組織 · 跨平台終端操作程式庫 |
+| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,272 | anywhere-labs 社群組織 |
+| [evalscope](https://github.com/modelscope/evalscope) | 3,855 | modelscope 組織 · ModelScope 模型中心專案 |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,760 | 0xsline 個人維護 · 本機優先的對話式 AI 影片編輯器 |
+| [content](https://github.com/nuxt/content) | 3,686 | Nuxt 官方 |
+| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,295 | punkpeye（Frank Fiegel）個人維護 |
+| [minio-go](https://github.com/minio/minio-go) | 3,027 | MinIO 官方 · MinIO 與 S3 相容儲存的 Go 用戶端 |
+| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,886 | agentclientprotocol 組織 · 由 Zed 與 JetBrains 治理 |
+| [open5gs](https://github.com/open5gs/open5gs) | 2,858 | open5gs 社群 · 5G 核心網路專案 |
+| [neural-compressor](https://github.com/intel/neural-compressor) | 2,744 | Intel 官方 · 神經網路壓縮工具包 |
 | [NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | 2,725 | NVIDIA 官方 |
-| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,700 | yibie 個人維護 · Jev 社群目錄 |
-| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,237 | AnotiaWang 個人維護 |
-| [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,842 | weibocom · 微博開源組織 |
-| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,714 | punkpeye（Frank Fiegel）個人維護 |
+| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,703 | yibie 個人維護 · Jev 社群目錄 |
+| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,238 | AnotiaWang 個人維護 |
+| [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,841 | weibocom · 微博開源組織 |
+| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,716 | punkpeye（Frank Fiegel）個人維護 |
 | [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,079 | Anil Chandra Naidu Matcha 個人維護 · Seedance 2.6 API 指南 |
 
 </details>

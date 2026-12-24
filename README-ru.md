@@ -53,66 +53,71 @@
 
 ## 🔧 Вклад в upstream-проекты
 
-Все 51 внешних репозиториев ниже показывают мой аккаунт в списке GitHub Contributors (критерий — не объединение PR; ★ по срезу на 2026-12-22): в основной таблице 22 репозиториев с более чем 10,000★, в свёрнутом блоке — 29 репозиториев с 10,000★ и менее.
+У всех 56 внешних репозиториев ниже есть мой объединённый PR (effective credited; без экосистемы и списков DSH, запретных репозиториев и исторического списка избегаемых; ★ по срезу на 2026-12-24): в основной таблице 25 репозиториев с более чем 10,000★, в свёрнутом блоке — 31 репозиторий с 10,000★ и менее.
 
 | Репозиторий | ★ | Владелец и направление |
 |---|---:|---|
-| [axios](https://github.com/axios/axios) | 109,533 | организация Axios · HTTP-клиент на основе промисов для браузеров и Node.js |
-| [deer-flow](https://github.com/bytedance/deer-flow) | 86,697 | официально от ByteDance |
-| [ruflo](https://github.com/ruvnet/ruflo) | 84,924 | ruvnet (rUv / Reuven Cohen), независимый мейнтейнер |
-| [caddy](https://github.com/caddyserver/caddy) | 80,359 | организация caddyserver · независимый открытый веб-сервер |
-| [milvus](https://github.com/milvus-io/milvus) | 46,930 | LF AI & Data Foundation · векторная база данных milvus-io |
-| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,793 | организация reactive-resume · независимый открытый проект |
-| [black](https://github.com/psf/black) | 42,342 | официально от Python Software Foundation · форматтер кода Black |
-| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,205 | ajeetdsouza (Ajeet D'Souza), независимый мейнтейнер · более умная команда cd |
-| [fiber](https://github.com/gofiber/fiber) | 41,158 | официально от проекта gofiber · веб-фреймворк для Go |
-| [laya](https://github.com/NandhaKishorM/laya) | 36,471 | NandhaKishorM, независимый мейнтейнер |
-| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,456 | организация-сообщество walkinglabs · обучающий сайт по harness-инжинирингу |
-| [cli](https://github.com/urfave/cli) | 24,341 | организация urfave · Go CLI-фреймворк, поддерживаемый сообществом |
+| [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191,557 | организация ohmyzsh · поддерживаемый сообществом фреймворк для управления конфигурацией Zsh |
+| [dify](https://github.com/langgenius/dify) | 163,652 | официально от LangGenius · открытая платформа для разработки LLM-приложений |
+| [axios](https://github.com/axios/axios) | 109,546 | организация Axios · HTTP-клиент на основе промисов для браузеров и Node.js |
+| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 99,547 | punkpeye (Frank Fiegel), независимый мейнтейнер · кураторский список MCP-серверов |
+| [deer-flow](https://github.com/bytedance/deer-flow) | 86,756 | официально от ByteDance |
+| [ruflo](https://github.com/ruvnet/ruflo) | 85,104 | ruvnet (rUv / Reuven Cohen), независимый мейнтейнер |
+| [caddy](https://github.com/caddyserver/caddy) | 80,432 | организация caddyserver · независимый открытый веб-сервер |
+| [milvus](https://github.com/milvus-io/milvus) | 46,949 | LF AI & Data Foundation · векторная база данных milvus-io |
+| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | 46,876 | организация reactive-resume · независимый открытый проект |
+| [black](https://github.com/psf/black) | 42,351 | официально от Python Software Foundation · форматтер кода Black |
+| [zoxide](https://github.com/ajeetdsouza/zoxide) | 41,247 | ajeetdsouza (Ajeet D'Souza), независимый мейнтейнер · более умная команда cd |
+| [fiber](https://github.com/gofiber/fiber) | 41,189 | официально от проекта gofiber · веб-фреймворк для Go |
+| [laya](https://github.com/NandhaKishorM/laya) | 36,504 | NandhaKishorM, независимый мейнтейнер |
+| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | 27,508 | организация-сообщество walkinglabs · обучающий сайт по harness-инжинирингу |
+| [cli](https://github.com/urfave/cli) | 24,342 | организация urfave · Go CLI-фреймворк, поддерживаемый сообществом |
 | [go-redis](https://github.com/redis/go-redis) | 22,306 | официально от Redis · Go-клиент для Redis |
-| [SkillOpt](https://github.com/microsoft/SkillOpt) | 20,228 | официально от Microsoft |
-| [MMKV](https://github.com/Tencent/MMKV) | 18,787 | официально от Tencent · хранилище ключ-значение, лежащее в основе WeChat |
+| [SkillOpt](https://github.com/microsoft/SkillOpt) | 20,272 | официально от Microsoft |
+| [MMKV](https://github.com/Tencent/MMKV) | 18,784 | официально от Tencent · хранилище ключ-значение, лежащее в основе WeChat |
 | [ioredis](https://github.com/redis/ioredis) | 15,377 | официально от Redis · Redis-клиент для Node.js |
-| [pgx](https://github.com/jackc/pgx) | 14,572 | jackc (Jack Christensen), независимый мейнтейнер · драйвер и набор инструментов PostgreSQL для Go |
-| [nakama](https://github.com/heroiclabs/nakama) | 13,925 | официально от Heroic Labs · открытый игровой бэкенд |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,382 | официально от DeepSeek |
+| [pgx](https://github.com/jackc/pgx) | 14,580 | jackc (Jack Christensen), независимый мейнтейнер · драйвер и набор инструментов PostgreSQL для Go |
+| [nakama](https://github.com/heroiclabs/nakama) | 13,939 | официально от Heroic Labs · открытый игровой бэкенд |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | 13,384 | официально от DeepSeek |
 | [webpack-bundle-analyzer](https://github.com/webpack/webpack-bundle-analyzer) | 12,655 | организация webpack · плагин и CLI для анализа бандлов |
-| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,185 | официально от Tencent |
-| [mcp](https://github.com/awslabs/mcp) | 10,057 | официально от Amazon Web Services (AWS) |
+| [BrowserSkill](https://github.com/Tencent/BrowserSkill) | 11,217 | официально от Tencent |
+| [mcp](https://github.com/awslabs/mcp) | 10,062 | официально от Amazon Web Services (AWS) |
 
 <details>
-<summary><b>Показать 29 внешних репозиториев с 10,000★ и менее</b></summary>
+<summary><b>Показать 31 внешний репозиторий с 10,000★ и менее</b></summary>
 
 | Репозиторий | ★ | Владелец и направление |
 |---|---:|---|
-| [jc](https://github.com/kellyjonbrazil/jc) | 8,725 | kellyjonbrazil (Kelly Brazil), независимый мейнтейнер |
-| [models.dev](https://github.com/anomalyco/models.dev) | 8,044 | организация anomalyco · сайт-каталог моделей |
-| [openpencil](https://github.com/ZSeven-W/openpencil) | 7,840 | организация ZSeven-W · независимый открытый инструмент векторного дизайна |
-| [kraken](https://github.com/uber/kraken) | 6,792 | официально от Uber · P2P Docker-реестр Kraken |
-| [ouroboros](https://github.com/Q00/ouroboros) | 6,452 | Q00 (@zep-us), независимый мейнтейнер |
-| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,239 | sooperset, независимый мейнтейнер · MCP-сервер для Jira и Confluence |
-| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,096 | официально от Tencent |
+| [jc](https://github.com/kellyjonbrazil/jc) | 8,726 | kellyjonbrazil (Kelly Brazil), независимый мейнтейнер |
+| [models.dev](https://github.com/anomalyco/models.dev) | 8,089 | организация anomalyco · сайт-каталог моделей |
+| [op-studio](https://github.com/ZSeven-W/op-studio) | 7,982 | организация ZSeven-W · ИИ-нативный редактор для векторного дизайна, прототипов и редактируемых 3D-сцен |
+| [kraken](https://github.com/uber/kraken) | 6,791 | официально от Uber · P2P Docker-реестр Kraken |
+| [ouroboros](https://github.com/Q00/ouroboros) | 6,454 | Q00 (@zep-us), независимый мейнтейнер |
+| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | 6,245 | sooperset, независимый мейнтейнер · MCP-сервер для Jira и Confluence |
+| [teamai-cli](https://github.com/Tencent/teamai-cli) | 6,102 | официально от Tencent |
 | [client_golang](https://github.com/prometheus/client_golang) | 6,055 | официально от Prometheus · клиент инструментирования для Go |
-| [skillhub](https://github.com/iflytek/skillhub) | 5,604 | официально от iFLYTEK · самостоятельно размещаемый реестр навыков агентов |
-| [aibrix](https://github.com/vllm-project/aibrix) | 5,263 | официально от проекта vLLM |
-| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,084 | официально от Apple |
-| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,930 | организация agentclientprotocol · под совместным управлением Zed Industries и JetBrains |
-| [docker-agent](https://github.com/docker/docker-agent) | 4,761 | официально от Docker, Inc. |
+| [certmagic](https://github.com/caddyserver/certmagic) | 5,636 | организация caddyserver · автоматическое управление HTTPS и ACME-сертификатами для Go |
+| [skillhub](https://github.com/iflytek/skillhub) | 5,613 | официально от iFLYTEK · самостоятельно размещаемый реестр навыков агентов |
+| [aibrix](https://github.com/vllm-project/aibrix) | 5,270 | официально от проекта vLLM |
+| [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,088 | официально от Apple |
+| [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,947 | организация agentclientprotocol · под совместным управлением Zed Industries и JetBrains |
+| [docker-agent](https://github.com/docker/docker-agent) | 4,764 | официально от Docker, Inc. |
 | [client_python](https://github.com/prometheus/client_python) | 4,393 | официально от Prometheus · клиент инструментирования для Python |
-| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,230 | организация-сообщество anywhere-labs |
-| [evalscope](https://github.com/modelscope/evalscope) | 3,844 | организация modelscope · проект хаба моделей ModelScope |
-| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,729 | 0xsline, независимый мейнтейнер · диалоговый ИИ-видеоредактор с приоритетом локальной работы |
-| [content](https://github.com/nuxt/content) | 3,684 | официально от Nuxt |
-| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,294 | punkpeye (Frank Fiegel), независимый мейнтейнер |
-| [minio-go](https://github.com/minio/minio-go) | 3,026 | официально от MinIO · Go-клиент для MinIO и S3-совместимых хранилищ |
-| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,880 | организация agentclientprotocol · под управлением Zed и JetBrains |
-| [open5gs](https://github.com/open5gs/open5gs) | 2,857 | сообщество open5gs · проект ядра 5G |
-| [neural-compressor](https://github.com/intel/neural-compressor) | 2,742 | официально от Intel · инструментарий сжатия нейронных сетей |
+| [crossterm](https://github.com/crossterm-rs/crossterm) | 4,297 | организация crossterm-rs · кроссплатформенная библиотека для работы с терминалом |
+| [Agents-Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) | 4,272 | организация-сообщество anywhere-labs |
+| [evalscope](https://github.com/modelscope/evalscope) | 3,855 | организация modelscope · проект хаба моделей ModelScope |
+| [OpenChatCut](https://github.com/0xsline/OpenChatCut) | 3,760 | 0xsline, независимый мейнтейнер · диалоговый ИИ-видеоредактор с приоритетом локальной работы |
+| [content](https://github.com/nuxt/content) | 3,686 | официально от Nuxt |
+| [fastmcp](https://github.com/punkpeye/fastmcp) | 3,295 | punkpeye (Frank Fiegel), независимый мейнтейнер |
+| [minio-go](https://github.com/minio/minio-go) | 3,027 | официально от MinIO · Go-клиент для MinIO и S3-совместимых хранилищ |
+| [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp) | 2,886 | организация agentclientprotocol · под управлением Zed и JetBrains |
+| [open5gs](https://github.com/open5gs/open5gs) | 2,858 | сообщество open5gs · проект ядра 5G |
+| [neural-compressor](https://github.com/intel/neural-compressor) | 2,744 | официально от Intel · инструментарий сжатия нейронных сетей |
 | [NeMo-Agent-Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | 2,725 | официально от NVIDIA |
-| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,700 | yibie, независимый мейнтейнер · каталог сообщества Jev |
-| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,237 | AnotiaWang, независимый мейнтейнер |
-| [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,842 | weibocom · open-source-организация Weibo |
-| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,714 | punkpeye (Frank Fiegel), независимый мейнтейнер |
+| [awesome-jev](https://github.com/yibie/awesome-jev) | 2,703 | yibie, независимый мейнтейнер · каталог сообщества Jev |
+| [deepfolio](https://github.com/AnotiaWang/deepfolio) | 2,238 | AnotiaWang, независимый мейнтейнер |
+| [nginx-upsync-module](https://github.com/weibocom/nginx-upsync-module) | 1,841 | weibocom · open-source-организация Weibo |
+| [mcp-remote](https://github.com/punkpeye/mcp-remote) | 1,716 | punkpeye (Frank Fiegel), независимый мейнтейнер |
 | [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) | 1,079 | Anil Chandra Naidu Matcha, независимый мейнтейнер · руководство по API Seedance 2.6 |
 
 </details>
