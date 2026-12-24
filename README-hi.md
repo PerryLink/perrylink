@@ -125,7 +125,7 @@
 
 ## 🌍 वितरण चैनल और मिरर
 
-- **GitHub / Gitee / GitCode** — सोर्स, CI और रिलीज़ GitHub पर हैं; [Gitee](https://gitee.com/perrylink) सक्रिय परिवार की मिरर बनाता है (डिफ़ॉल्ट ब्रांच और टैग, आख़िरी सफल सिंक 2026-12-14), ताकि मुख्यभूमि चीन के पाठक बिना प्रॉक्सी के ब्राउज़ या clone कर सकें; [GitCode](https://gitcode.com/PerryLink) दूसरा मिरर है।
+- **GitHub / Gitee / GitCode** — सोर्स, CI और रिलीज़ GitHub पर हैं; [Gitee](https://gitee.com/perrylink) सक्रिय परिवार की मिरर बनाता है (डिफ़ॉल्ट ब्रांच और टैग, आख़िरी सफल सिंक 2026-12-25), ताकि मुख्यभूमि चीन के पाठक बिना प्रॉक्सी के ब्राउज़ या clone कर सकें; [GitCode](https://gitcode.com/PerryLink) दूसरा मिरर है।
 - **[npm](https://www.npmjs.com/search?q=perrylink) और SLSA provenance** — `perrylink` खाते के पास **262 नाम और 3,780 वर्ज़न** हैं, जिनमें से **209** में कम से कम एक वर्ज़न पर SLSA provenance प्रमाण है; npm पर हाल के 30 दिनों (2026-11-18 से 2026-12-17) में **526,229** डाउनलोड रहे।
 - **DSH Desktop Market** — Market → Sources में `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json` जोड़ें और ऐप के भीतर परिवार ब्राउज़ करें (**174 पैकेज: 173 परिवार पैकेज + 1 तृतीय-पक्ष पैकेज, कैटलॉग 2026-12-18 को बना**)।
 - **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink) और GitHub Actions** — चार MCP सर्वर GitHub OIDC के ज़रिए अपने रिलीज़ वर्कफ़्लो से प्रकाशित होते हैं: `dsh-cert-mcp` (फ़्रोज़न, केवल संदर्भ), `dsh-customs-mcp`, `jevcore-mcp` और `laya-mcp`; [dsh-github](https://github.com/PerryLink/dsh-github) और [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) composite actions भी देते हैं (`uses: PerryLink/dsh-test-drive@vX`).

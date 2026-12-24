@@ -141,7 +141,7 @@
 
 ## 🌍 分发渠道与镜像
 
-- **GitHub / Gitee / GitCode** — 源码、CI 与发布都在 GitHub；[Gitee](https://gitee.com/perrylink) 镜像活跃家族（默认分支与 tag，最近成功同步 2026-12-14），便于中国大陆读者免代理浏览或克隆；[GitCode](https://gitcode.com/PerryLink) 是另一个镜像。
+- **GitHub / Gitee / GitCode** — 源码、CI 与发布都在 GitHub；[Gitee](https://gitee.com/perrylink) 镜像活跃家族（默认分支与 tag，最近成功同步 2026-12-25），便于中国大陆读者免代理浏览或克隆；[GitCode](https://gitcode.com/PerryLink) 是另一个镜像。
 - **[npm](https://www.npmjs.com/search?q=perrylink) 与 SLSA provenance** — `perrylink` 账号持有 **262 个包名和 3,780 个版本**，其中 **209** 个至少有一个版本带 SLSA provenance 证明；npm 最近 30 天（2026-11-18 至 2026-12-17）下载 **526,229 次**。
 - **DSH Desktop Market** — 在 Market → Sources 添加 `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json`，即可在应用内浏览家族（**174 个包：173 个家族包 + 1 个第三方包，目录生成于 2026-12-18**）。
 - **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink) 与 GitHub Actions** — 四个 MCP server 均通过 GitHub OIDC 从发布工作流发布：`dsh-cert-mcp`（已冻结，仅参考）、`dsh-customs-mcp`、`jevcore-mcp` 与 `laya-mcp`；[dsh-github](https://github.com/PerryLink/dsh-github) 与 [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) 还提供 composite action（`uses: PerryLink/dsh-test-drive@vX`）。

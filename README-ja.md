@@ -125,7 +125,7 @@
 
 ## 🌍 配布チャネルとミラー
 
-- **GitHub / Gitee / GitCode** — ソース、CI、リリースは GitHub にあります。[Gitee](https://gitee.com/perrylink) はアクティブなファミリーをミラー（デフォルトブランチとタグ、最終成功同期 2026-12-14）しており、中国本土の読者はプロキシなしで閲覧・clone できます。[GitCode](https://gitcode.com/PerryLink) はもうひとつのミラーです。
+- **GitHub / Gitee / GitCode** — ソース、CI、リリースは GitHub にあります。[Gitee](https://gitee.com/perrylink) はアクティブなファミリーをミラー（デフォルトブランチとタグ、最終成功同期 2026-12-25）しており、中国本土の読者はプロキシなしで閲覧・clone できます。[GitCode](https://gitcode.com/PerryLink) はもうひとつのミラーです。
 - **[npm](https://www.npmjs.com/search?q=perrylink) と SLSA provenance** — `perrylink` アカウントは **262 のパッケージ名と 3,780 のバージョン**を持ち、そのうち **209** 件が少なくとも 1 バージョンで SLSA provenance 証明を持ちます。npm の直近 30 日間（2026-11-18〜2026-12-17）のダウンロードは **526,229 回**です。
 - **DSH Desktop Market** — Market → Sources に `https://cdn.jsdelivr.net/gh/PerryLink/dsh-family-catalog@main/deploy/artifacts/v1/plugins.json` を追加すると、アプリ内でファミリーを閲覧できます（**174 パッケージ：ファミリー 173 件 + サードパーティ 1 件、カタログ生成 2026-12-18**）。
 - **[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=perrylink) と GitHub Actions** — 4 つの MCP サーバーはすべて GitHub OIDC を使ったリリースワークフローから公開されています：`dsh-cert-mcp`（凍結、参照用のみ）、`dsh-customs-mcp`、`jevcore-mcp`、`laya-mcp`。[dsh-github](https://github.com/PerryLink/dsh-github) と [dsh-test-drive](https://github.com/PerryLink/dsh-test-drive) は composite action も提供しています（`uses: PerryLink/dsh-test-drive@vX`）。
