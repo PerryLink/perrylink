@@ -291,6 +291,15 @@ jobs:
           )
           sync_chunk
 
+          # chunk 7/7  (25 repos; non-DSH active public repos added 2026-12-25)
+          repos=(
+            PerryLink.github.io advisers agplnc bync dengyu dshdev euplnc famling gpl2nc gplnc \
+            harness-audit-evidence harness-reliability-bench harness-safety-bench lgplnc liuyu-pet liuyuyuan \
+            liuyuyuan-pet mplnc nc-licenses perrylink-devto-covers plugin-advisory-db plugin-evidence-exchange \
+            testatum tinglan wanbandao
+          )
+          sync_chunk
+
           # -------------------------------------------------------------------
 
           echo "-----------------------------"

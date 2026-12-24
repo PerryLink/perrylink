@@ -91,7 +91,21 @@ jobs:
             dsh-spc-gbt-adapter dsh-sr-ledger dsh-standards dsh-statcheck dsh-store-replenish \
             dsh-table-ingest dsh-talk dsh-tender-extract dsh-tender-matrix dsh-tender-requirements \
             dsh-test-drive dsh-translate dsh-travel-recon dsh-warranty-calc \
-            pan17/dsh-wechat jevcore
+            pan17/dsh-wechat jevcore \
+            AI-Carbon-Footprint-Calculator AI-Generated-Image-EXIF-Detector API-Data-Leak-Scanner Bias-Radar \
+            China-Geo-Compliance Citation-Validator-Lite Context-Relevance-Scorer Contract-Entity-Extractor \
+            Data-Export-Approver Few-Shot-Selector GPL-Radar GPT-Rosetta-Stone JSON-Schema-Enforcer-Proxy \
+            Jailbreak-Detector LLM-Cost-Estimator-CN LLM-Stress-Test-CLI LLM-detective Loop-Fuse \
+            Lost-in-Middle-Tester Mode-Latency-Benchmark PerryLink.github.io Pii-Stripper-Middleware \
+            Prompt-Attack-Dataset Prompt-Injection-Payloads Prompt-Regression-Diff Prompt-Token-Optimizer \
+            RAG-Chunk-Visualizer RAG-Purge-Verify RAG-Reference-Checker Retrieval-Diversity-Check \
+            Secret-Key-Leaker-Detect Sensitive-Word-Filter-CN Sino-Scrub Sus-PY Text-Humanizer \
+            Toxicity-Score-CLI advisers agplnc bync dengyu dshdev euplnc famling gpl2nc gplnc \
+            harness-audit-evidence harness-reliability-bench harness-safety-bench laya-mcp laya-mcp-npm \
+            lgplnc liuyu-pet liuyuyuan liuyuyuan-pet llm-jev-laya-bench loop-aider loop-antigravity \
+            loop-claudecode loop-codex loop-copilot loop-cursor loop-deepseek loop-everything loop-hermes \
+            loop-ollama loop-openclaw loop-opencode mplnc nc-licenses perrylink perrylink-devto-covers \
+            plugin-advisory-db plugin-evidence-exchange testatum tinglan wanbandao
           )
           sync_repo() {
             local entry="$1"
