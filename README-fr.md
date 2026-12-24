@@ -11,7 +11,7 @@
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
 <a href="https://github.com/PerryLink?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/PerryLink?label=followers&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-282-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-283-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads total" src="https://img.shields.io/badge/npm%20downloads%20total-1.78M-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
@@ -53,7 +53,7 @@ La famille se compose de **trois couches et d'une ligne séparée de modèles de
 
 ## 🔧 Contributions en amont
 
-Les 56 dépôts externes ci-dessous comptent tous une pull request de moi fusionnée (effective credited ; hors écosystème et listes DSH, dépôts interdits et liste historique des dépôts évités ; ★ à l'instantané du 2026-12-24) : le tableau principal réunit 25 dépôts au-dessus de 10,000★ et le repli regroupe 31 dépôts de 10,000★ ou moins.
+Les 57 dépôts externes ci-dessous comptent tous une pull request de moi fusionnée (effective credited ; hors écosystème et listes DSH, dépôts interdits et liste historique des dépôts évités ; ★ à l'instantané du 2026-12-24) : le tableau principal réunit 25 dépôts au-dessus de 10,000★ et le repli regroupe 32 dépôts de 10,000★ ou moins.
 
 | Dépôt | ★ | Propriétaire et positionnement |
 |---|---:|---|
@@ -84,7 +84,7 @@ Les 56 dépôts externes ci-dessous comptent tous une pull request de moi fusion
 | [mcp](https://github.com/awslabs/mcp) | 10,062 | Amazon Web Services (AWS) officiel |
 
 <details>
-<summary><b>Afficher 31 dépôts externes de 10,000★ ou moins</b></summary>
+<summary><b>Afficher 32 dépôts externes de 10,000★ ou moins</b></summary>
 
 | Dépôt | ★ | Propriétaire et positionnement |
 |---|---:|---|
@@ -98,6 +98,7 @@ Les 56 dépôts externes ci-dessous comptent tous une pull request de moi fusion
 | [client_golang](https://github.com/prometheus/client_golang) | 6,055 | Prometheus officiel · client d'instrumentation Go |
 | [certmagic](https://github.com/caddyserver/certmagic) | 5,636 | l'organisation caddyserver · gestion automatique du HTTPS et des certificats ACME pour Go |
 | [skillhub](https://github.com/iflytek/skillhub) | 5,613 | iFLYTEK officiel · registre auto-hébergé de compétences d'agents |
+| [raygui](https://github.com/raysan5/raygui) | 5,348 | raysan5, mainteneur individuel · bibliothèque GUI en mode immédiat simple et facile à utiliser |
 | [aibrix](https://github.com/vllm-project/aibrix) | 5,270 | le projet vLLM officiel |
 | [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,088 | Apple officiel |
 | [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,947 | l'organisation agentclientprotocol · gouverné conjointement par Zed Industries et JetBrains |

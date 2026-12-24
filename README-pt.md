@@ -11,7 +11,7 @@
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
 <a href="https://github.com/PerryLink?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/PerryLink?label=followers&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-282-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-283-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads total" src="https://img.shields.io/badge/npm%20downloads%20total-1.78M-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
@@ -53,7 +53,7 @@ A família são **três camadas mais uma linha separada de modelos de decisão**
 
 ## 🔧 Contribuições upstream
 
-Os 56 repositórios externos abaixo contam com um PR meu mesclado (effective credited; exclui o ecossistema e as listas DSH, repositórios proibidos e a lista histórica de evitados; ★ com corte em 2026-12-24): a tabela principal reúne 25 repositórios acima de 10,000★ e o recolhido agrupa 31 de 10,000★ ou menos.
+Os 57 repositórios externos abaixo contam com um PR meu mesclado (effective credited; exclui o ecossistema e as listas DSH, repositórios proibidos e a lista histórica de evitados; ★ com corte em 2026-12-24): a tabela principal reúne 25 repositórios acima de 10,000★ e o recolhido agrupa 32 de 10,000★ ou menos.
 
 | Repositório | ★ | Titular e foco |
 |---|---:|---|
@@ -84,7 +84,7 @@ Os 56 repositórios externos abaixo contam com um PR meu mesclado (effective cre
 | [mcp](https://github.com/awslabs/mcp) | 10,062 | Amazon Web Services (AWS) oficial |
 
 <details>
-<summary><b>Mostrar 31 repositórios externos de 10,000★ ou menos</b></summary>
+<summary><b>Mostrar 32 repositórios externos de 10,000★ ou menos</b></summary>
 
 | Repositório | ★ | Titular e foco |
 |---|---:|---|
@@ -98,6 +98,7 @@ Os 56 repositórios externos abaixo contam com um PR meu mesclado (effective cre
 | [client_golang](https://github.com/prometheus/client_golang) | 6,055 | Prometheus oficial · cliente de instrumentação Go |
 | [certmagic](https://github.com/caddyserver/certmagic) | 5,636 | a organização caddyserver · gerenciamento automático de HTTPS e certificados ACME para Go |
 | [skillhub](https://github.com/iflytek/skillhub) | 5,613 | iFLYTEK oficial · registro auto-hospedado de habilidades de agentes |
+| [raygui](https://github.com/raysan5/raygui) | 5,348 | raysan5, mantenedor individual · biblioteca GUI de modo imediato simples e fácil de usar |
 | [aibrix](https://github.com/vllm-project/aibrix) | 5,270 | o projeto vLLM oficial |
 | [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,088 | Apple oficial |
 | [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,947 | a organização agentclientprotocol · governado conjuntamente pela Zed Industries e JetBrains |

@@ -11,7 +11,7 @@
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
 <a href="https://github.com/PerryLink?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/PerryLink?label=followers&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-282-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-283-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads total" src="https://img.shields.io/badge/npm%20downloads%20total-1.78M-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
@@ -53,7 +53,7 @@
 
 ## 🔧 上游貢獻
 
-以下 56 個外部倉庫皆有我的已合併 PR（effective credited；不含 DSH 生態/榜單、禁區倉庫及歷史迴避清單）；★ 為 2026-12-24 快照：主表為 25 個 >10,000★ 倉庫，摺疊區為 31 個 10,000★ 以下倉庫。
+以下 57 個外部倉庫皆有我的已合併 PR（effective credited；不含 DSH 生態/榜單、禁區倉庫及歷史迴避清單）；★ 為 2026-12-24 快照：主表為 25 個 >10,000★ 倉庫，摺疊區為 32 個 10,000★ 以下倉庫。
 
 | 倉庫 | ★ | 專案歸屬方 |
 |---|---:|---|
@@ -84,7 +84,7 @@
 | [mcp](https://github.com/awslabs/mcp) | 10,062 | Amazon Web Services（AWS）官方 |
 
 <details>
-<summary><b>展開 31 個 10,000★ 以下外部倉庫</b></summary>
+<summary><b>展開 32 個 10,000★ 以下外部倉庫</b></summary>
 
 | 倉庫 | ★ | 專案歸屬方 |
 |---|---:|---|
@@ -98,6 +98,7 @@
 | [client_golang](https://github.com/prometheus/client_golang) | 6,055 | Prometheus 官方 · Go 檢測用戶端 |
 | [certmagic](https://github.com/caddyserver/certmagic) | 5,636 | caddyserver 組織 · 面向 Go 的自動 HTTPS 與 ACME 憑證管理 |
 | [skillhub](https://github.com/iflytek/skillhub) | 5,613 | 科大訊飛（iFLYTEK）官方 · 智慧代理技能自架註冊中心 |
+| [raygui](https://github.com/raysan5/raygui) | 5,348 | raysan5 個人維護 · 簡單易用的即時模式 GUI 函式庫 |
 | [aibrix](https://github.com/vllm-project/aibrix) | 5,270 | vLLM 專案官方 |
 | [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,088 | 蘋果官方 |
 | [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,947 | agentclientprotocol 組織 · 由 Zed Industries 與 JetBrains 共同治理 |

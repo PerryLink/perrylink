@@ -11,7 +11,7 @@
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
 <a href="https://github.com/PerryLink?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/PerryLink?label=followers&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-282-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-283-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads total" src="https://img.shields.io/badge/npm%20downloads%20total-1.78M-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
@@ -53,7 +53,7 @@
 
 ## 🔧 Upstream योगदान
 
-नीचे दी गई सभी 56 बाहरी रिपॉज़िटरी में मेरा एक मर्ज किया गया PR है (effective credited; DSH इकोसिस्टम/सूचियाँ, निषिद्ध रिपॉज़िटरी और पुरानी बचाव-सूची शामिल नहीं; ★ 2026-12-24 स्नैपशॉट): मुख्य तालिका में 10,000★ से ऊपर की 25 और मोड़ में 10,000★ या उससे नीचे की 31 रिपॉज़िटरी हैं।
+नीचे दी गई सभी 57 बाहरी रिपॉज़िटरी में मेरा एक मर्ज किया गया PR है (effective credited; DSH इकोसिस्टम/सूचियाँ, निषिद्ध रिपॉज़िटरी और पुरानी बचाव-सूची शामिल नहीं; ★ 2026-12-24 स्नैपशॉट): मुख्य तालिका में 10,000★ से ऊपर की 25 और मोड़ में 10,000★ या उससे नीचे की 32 रिपॉज़िटरी हैं।
 
 | रिपॉज़िटरी | ★ | स्वामी व परिचय |
 |---|---:|---|
@@ -84,7 +84,7 @@
 | [mcp](https://github.com/awslabs/mcp) | 10,062 | Amazon Web Services (AWS) आधिकारिक |
 
 <details>
-<summary><b>10,000★ या उससे नीचे की 31 बाहरी रिपॉज़िटरी दिखाएँ</b></summary>
+<summary><b>10,000★ या उससे नीचे की 32 बाहरी रिपॉज़िटरी दिखाएँ</b></summary>
 
 | रिपॉज़िटरी | ★ | स्वामी व परिचय |
 |---|---:|---|
@@ -98,6 +98,7 @@
 | [client_golang](https://github.com/prometheus/client_golang) | 6,055 | Prometheus आधिकारिक · Go इंस्ट्रुमेंटेशन क्लाइंट |
 | [certmagic](https://github.com/caddyserver/certmagic) | 5,636 | caddyserver संगठन · Go के लिए स्वचालित HTTPS और ACME प्रमाणपत्र प्रबंधन |
 | [skillhub](https://github.com/iflytek/skillhub) | 5,613 | iFLYTEK आधिकारिक · एजेंट स्किल्स के लिए सेल्फ़-होस्टेड रजिस्ट्री |
+| [raygui](https://github.com/raysan5/raygui) | 5,348 | raysan5, व्यक्तिगत मेंटेनर · सरल और उपयोग में आसान इमीडिएट-मोड GUI लाइब्रेरी |
 | [aibrix](https://github.com/vllm-project/aibrix) | 5,270 | vLLM प्रोजेक्ट आधिकारिक |
 | [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,088 | Apple आधिकारिक |
 | [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,947 | agentclientprotocol संगठन · Zed Industries और JetBrains द्वारा संयुक्त रूप से प्रशासित |

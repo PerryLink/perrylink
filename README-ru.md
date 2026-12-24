@@ -11,7 +11,7 @@
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
 <a href="https://github.com/PerryLink?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/PerryLink?label=followers&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-282-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-283-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads total" src="https://img.shields.io/badge/npm%20downloads%20total-1.78M-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
@@ -53,7 +53,7 @@
 
 ## 🔧 Вклад в upstream-проекты
 
-У всех 56 внешних репозиториев ниже есть мой объединённый PR (effective credited; без экосистемы и списков DSH, запретных репозиториев и исторического списка избегаемых; ★ по срезу на 2026-12-24): в основной таблице 25 репозиториев с более чем 10,000★, в свёрнутом блоке — 31 репозиторий с 10,000★ и менее.
+У всех 57 внешних репозиториев ниже есть мой объединённый PR (effective credited; без экосистемы и списков DSH, запретных репозиториев и исторического списка избегаемых; ★ по срезу на 2026-12-24): в основной таблице 25 репозиториев с более чем 10,000★, в свёрнутом блоке — 32 репозиторий с 10,000★ и менее.
 
 | Репозиторий | ★ | Владелец и направление |
 |---|---:|---|
@@ -84,7 +84,7 @@
 | [mcp](https://github.com/awslabs/mcp) | 10,062 | официально от Amazon Web Services (AWS) |
 
 <details>
-<summary><b>Показать 31 внешний репозиторий с 10,000★ и менее</b></summary>
+<summary><b>Показать 32 внешний репозиторий с 10,000★ и менее</b></summary>
 
 | Репозиторий | ★ | Владелец и направление |
 |---|---:|---|
@@ -98,6 +98,7 @@
 | [client_golang](https://github.com/prometheus/client_golang) | 6,055 | официально от Prometheus · клиент инструментирования для Go |
 | [certmagic](https://github.com/caddyserver/certmagic) | 5,636 | организация caddyserver · автоматическое управление HTTPS и ACME-сертификатами для Go |
 | [skillhub](https://github.com/iflytek/skillhub) | 5,613 | официально от iFLYTEK · самостоятельно размещаемый реестр навыков агентов |
+| [raygui](https://github.com/raysan5/raygui) | 5,348 | raysan5, независимый мейнтейнер · простая и удобная библиотека GUI в режиме немедленного отображения |
 | [aibrix](https://github.com/vllm-project/aibrix) | 5,270 | официально от проекта vLLM |
 | [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,088 | официально от Apple |
 | [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,947 | организация agentclientprotocol · под совместным управлением Zed Industries и JetBrains |

@@ -11,7 +11,7 @@
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
 <a href="https://github.com/PerryLink?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/PerryLink?label=followers&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-282-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-283-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads total" src="https://img.shields.io/badge/npm%20downloads%20total-1.78M-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
@@ -53,7 +53,7 @@
 
 ## 🔧 上游贡献
 
-以下 56 个外部仓库均有我的已合并 PR（effective credited；不含 DSH 生态/榜单、禁区仓库及历史回避清单）；★ 为 2026-12-24 快照：主表为 25 个 >10,000★ 仓库，折叠区为 31 个 10,000★ 以下仓库。
+以下 57 个外部仓库均有我的已合并 PR（effective credited；不含 DSH 生态/榜单、禁区仓库及历史回避清单）；★ 为 2026-12-24 快照：主表为 25 个 >10,000★ 仓库，折叠区为 32 个 10,000★ 以下仓库。
 
 | 仓库 | ★ | 项目归属方 |
 |---|---:|---|
@@ -84,7 +84,7 @@
 | [mcp](https://github.com/awslabs/mcp) | 10,062 | 亚马逊云科技（AWS）官方 |
 
 <details>
-<summary><b>展开 31 个 10,000★ 以下外部仓库</b></summary>
+<summary><b>展开 32 个 10,000★ 以下外部仓库</b></summary>
 
 | 仓库 | ★ | 项目归属方 |
 |---|---:|---|
@@ -98,6 +98,7 @@
 | [client_golang](https://github.com/prometheus/client_golang) | 6,055 | Prometheus 官方 · Go 插桩客户端 |
 | [certmagic](https://github.com/caddyserver/certmagic) | 5,636 | caddyserver 组织 · 面向 Go 的自动 HTTPS 与 ACME 证书管理 |
 | [skillhub](https://github.com/iflytek/skillhub) | 5,613 | 科大讯飞（iFLYTEK）官方 · 智能体技能自托管注册中心 |
+| [raygui](https://github.com/raysan5/raygui) | 5,348 | raysan5 个人维护 · 简单易用的即时模式 GUI 库 |
 | [aibrix](https://github.com/vllm-project/aibrix) | 5,270 | vLLM 项目官方 |
 | [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,088 | 苹果官方 |
 | [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,947 | agentclientprotocol 组织 · 由 Zed Industries 与 JetBrains 共同治理 |

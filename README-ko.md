@@ -11,7 +11,7 @@
 <p align="center">
 <a href="https://github.com/PerryLink?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PerryLink?label=stars&affiliations=OWNER&color=24292f"></a>
 <a href="https://github.com/PerryLink?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/PerryLink?label=followers&color=24292f"></a>
-<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-282-6e7781"></a>
+<a href="https://github.com/PerryLink/perrylink"><img alt="merged upstream" src="https://img.shields.io/badge/upstream%20merges-283-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads total" src="https://img.shields.io/badge/npm%20downloads%20total-1.78M-6e7781"></a>
 <a href="https://www.npmjs.com/search?q=perrylink"><img alt="npm downloads 30d" src="https://img.shields.io/badge/npm%20downloads%2030d-526.2k-6e7781"></a>
 <a href="https://api.securityscorecards.dev/projects/github.com/PerryLink/dsh-auto-review"><img alt="OpenSSF Scorecard — dsh-auto-review" src="https://img.shields.io/ossf-scorecard/github.com/PerryLink/dsh-auto-review?label=openssf%20scorecard"></a>
@@ -53,7 +53,7 @@
 
 ## 🔧 업스트림 기여
 
-아래 56개 외부 저장소는 모두 제가 병합된 PR을 가진 저장소입니다(effective credited; DSH 생태계/목록, 금지 저장소, 과거 회피 목록 제외; ★는 2026-12-24 스냅샷). 본표에는 10,000★ 초과 25개, 접힌 영역에는 10,000★ 이하 31개를 담았습니다.
+아래 57개 외부 저장소는 모두 제가 병합된 PR을 가진 저장소입니다(effective credited; DSH 생태계/목록, 금지 저장소, 과거 회피 목록 제외; ★는 2026-12-24 스냅샷). 본표에는 10,000★ 초과 25개, 접힌 영역에는 10,000★ 이하 32개를 담았습니다.
 
 | 저장소 | ★ | 소유자·한 줄 소개 |
 |---|---:|---|
@@ -84,7 +84,7 @@
 | [mcp](https://github.com/awslabs/mcp) | 10,062 | Amazon Web Services(AWS) 공식 |
 
 <details>
-<summary><b>10,000★ 이하 외부 저장소 31개 펼치기</b></summary>
+<summary><b>10,000★ 이하 외부 저장소 32개 펼치기</b></summary>
 
 | 저장소 | ★ | 소유자·한 줄 소개 |
 |---|---:|---|
@@ -98,6 +98,7 @@
 | [client_golang](https://github.com/prometheus/client_golang) | 6,055 | Prometheus 공식 · Go 계측 클라이언트 |
 | [certmagic](https://github.com/caddyserver/certmagic) | 5,636 | caddyserver 조직 · Go용 자동 HTTPS 및 ACME 인증서 관리 |
 | [skillhub](https://github.com/iflytek/skillhub) | 5,613 | iFLYTEK 공식 · 에이전트 스킬용 셀프 호스팅 레지스트리 |
+| [raygui](https://github.com/raysan5/raygui) | 5,348 | raysan5 개인 유지보수 · 간단하고 사용하기 쉬운 즉시 모드 GUI 라이브러리 |
 | [aibrix](https://github.com/vllm-project/aibrix) | 5,270 | vLLM 프로젝트 공식 |
 | [embedding-atlas](https://github.com/apple/embedding-atlas) | 5,088 | Apple 공식 |
 | [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) | 4,947 | agentclientprotocol 조직 · Zed Industries와 JetBrains가 공동 관리 |
