@@ -49,19 +49,7 @@
 | 🦭 Phocinae — типизированные решения: сервер, guard, MCP, CLI, rulepack, DSH-плагины | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [все 12](./FAMILY.md#7-phocinae) |
 | 📦 Каталоги и установка — perrylink-dsh-kit, catalog, portal, сайт семейства | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [все 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> Примечание: по состоянию на 2026-12-29 у PerryLink на GitHub **279 собственных репозиториев dsh-* (без форков)**: 261 активный и 18 архивных. [FAMILY.md](./FAMILY.md) теперь является полным индексом **316 актуальных публичных пакетов**; в реестре [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) **137 записей** (126 активных / 8 замороженных / 3 выведенных из эксплуатации), это подмножество для установки. Таблица выше сгруппирована по назначению, как в FAMILY.md; один репозиторий может входить в несколько групп, поэтому числа по группам нельзя складывать. Непересекающаяся сводка по официальному источнику отправки — ниже.
-
-Полная сводка публичных пакетов по официальному источнику отправки (без пересечений; всего 316):
-
-| Источник | Пакеты | Индекс |
-|---|---:|---|
-| Каталог семейства — другие плагины | 109 | [FAMILY §4–§6](./FAMILY.md#4-runtime-plugins) |
-| Каталог семейства — проверки комплаенса | 53 | [FAMILY §5](./FAMILY.md#5-compliance-checkers) |
-| perrylink-dsh-suite | 56 | [FAMILY §11](./FAMILY.md#11-perrylink-dsh-suite-56) |
-| dsh-os + dsh-os-suite | 25 | [FAMILY §12](./FAMILY.md#12-dsh-os-25) |
-| Новые плагины 2026-12 | 71 | [FAMILY §13](./FAMILY.md#13-2026-12-new-plugins-71) |
-| Плагины внешних репозиториев | 2 | [FAMILY §14](./FAMILY.md#14-family-directory-additions-and-external-repositories-6) |
-| **Итого** | **316** | [FAMILY.md](./FAMILY.md) |
+> Примечание: по состоянию на 2026-12-29 у PerryLink на GitHub **279 собственных репозиториев dsh-* (без форков)**: 261 активный и 18 архивных. [FAMILY.md](./FAMILY.md) теперь является полным индексом **316 актуальных публичных пакетов**; в реестре [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) **137 записей** (126 активных / 8 замороженных / 3 выведенных из эксплуатации), это подмножество для установки. Таблица выше сгруппирована по назначению, как в FAMILY.md; один репозиторий может входить в несколько групп, поэтому числа по группам нельзя складывать.
 
 ## 🔧 Вклад в upstream-проекты
 

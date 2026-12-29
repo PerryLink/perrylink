@@ -49,19 +49,7 @@
 | 🦭 Phocinae — 类型化决策：服务器、guard、MCP、CLI、rulepack、DSH 插件 | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [全部 12 个](./FAMILY.md#7-phocinae) |
 | 📦 目录与安装 — perrylink-dsh-kit、catalog、portal、家族站点 | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [全部 5 个](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> 注：截至 2026-12-29，GitHub 上 PerryLink 名下非 fork 的 dsh-* 仓库共 **279 个**（261 活跃 / 18 归档）。[FAMILY.md](./FAMILY.md) 现为 **316 个当前公开包**的完整索引；[family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) 名册为 **137 项**（126 活跃 / 8 冻结 / 3 退役），是安装名册子集。上表按 FAMILY.md 用途分组，仓库可跨组重复，分组数不可直接相加；按官方提交来源的互斥统计见下表。
-
-按官方提交来源的完整公开包统计（互斥，合计 316）：
-
-| 来源 | 包数 | 索引 |
-|---|---:|---|
-| 家族目录 — 其他插件 | 109 | [FAMILY §4–§6](./FAMILY.md#4-runtime-plugins) |
-| 家族目录 — 合规核查器 | 53 | [FAMILY §5](./FAMILY.md#5-compliance-checkers) |
-| perrylink-dsh-suite | 56 | [FAMILY §11](./FAMILY.md#11-perrylink-dsh-suite-56) |
-| dsh-os + dsh-os-suite | 25 | [FAMILY §12](./FAMILY.md#12-dsh-os-25) |
-| 2026-12 新增插件 | 71 | [FAMILY §13](./FAMILY.md#13-2026-12-new-plugins-71) |
-| 外部仓库插件 | 2 | [FAMILY §14](./FAMILY.md#14-family-directory-additions-and-external-repositories-6) |
-| **合计** | **316** | [FAMILY.md](./FAMILY.md) |
+> 注：截至 2026-12-29，GitHub 上 PerryLink 名下非 fork 的 dsh-* 仓库共 **279 个**（261 活跃 / 18 归档）。[FAMILY.md](./FAMILY.md) 现为 **316 个当前公开包**的完整索引；[family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) 名册为 **137 项**（126 活跃 / 8 冻结 / 3 退役），是安装名册子集。上表按 FAMILY.md 用途分组，仓库可跨组重复，分组数不可直接相加。
 
 ## 🔧 上游贡献
 

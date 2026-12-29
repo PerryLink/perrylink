@@ -49,19 +49,7 @@
 | 🦭 Phocinae — typed निर्णय: सर्वर, guard, MCP, CLI, rulepack, DSH प्लगइन | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [सभी 12](./FAMILY.md#7-phocinae) |
 | 📦 कैटलॉग और इंस्टॉल — perrylink-dsh-kit, catalog, portal, परिवार साइट | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [सभी 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> नोट: 2026-12-29 तक GitHub पर PerryLink के पास **279 गैर-फ़ोर्क dsh-* रिपॉज़िटरी** हैं (261 सक्रिय / 18 संग्रहीत)। [FAMILY.md](./FAMILY.md) अब **316 वर्तमान सार्वजनिक पैकेजों** की पूरी सूची है; [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) में **137 प्रविष्टियाँ** (126 सक्रिय / 8 फ़्रोज़न / 3 रिटायर्ड) हैं और वह इंस्टॉल उपसमूह है। ऊपर की तालिका FAMILY.md के उपयोग-आधारित समूह है; एक ही रिपॉज़िटरी कई समूहों में आ सकती है, इसलिए समूहों की संख्या सीधे नहीं जोड़ी जा सकती। आधिकारिक सबमिशन स्रोत के अनुसार बिना दोहराव वाली गिनती नीचे दी गई है।
-
-आधिकारिक सबमिशन स्रोत के अनुसार सार्वजनिक पैकेजों की पूरी गिनती (बिना दोहराव; कुल 316):
-
-| स्रोत | पैकेज | सूची |
-|---|---:|---|
-| फ़ैमिली डायरेक्टरी — अन्य प्लगइन | 109 | [FAMILY §4–§6](./FAMILY.md#4-runtime-plugins) |
-| फ़ैमिली डायरेक्टरी — Compliance जाँचक | 53 | [FAMILY §5](./FAMILY.md#5-compliance-checkers) |
-| perrylink-dsh-suite | 56 | [FAMILY §11](./FAMILY.md#11-perrylink-dsh-suite-56) |
-| dsh-os + dsh-os-suite | 25 | [FAMILY §12](./FAMILY.md#12-dsh-os-25) |
-| 2026-12 के नए प्लगइन | 71 | [FAMILY §13](./FAMILY.md#13-2026-12-new-plugins-71) |
-| बाहरी रिपॉज़िटरी प्लगइन | 2 | [FAMILY §14](./FAMILY.md#14-family-directory-additions-and-external-repositories-6) |
-| **कुल** | **316** | [FAMILY.md](./FAMILY.md) |
+> नोट: 2026-12-29 तक GitHub पर PerryLink के पास **279 गैर-फ़ोर्क dsh-* रिपॉज़िटरी** हैं (261 सक्रिय / 18 संग्रहीत)। [FAMILY.md](./FAMILY.md) अब **316 वर्तमान सार्वजनिक पैकेजों** की पूरी सूची है; [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) में **137 प्रविष्टियाँ** (126 सक्रिय / 8 फ़्रोज़न / 3 रिटायर्ड) हैं और वह इंस्टॉल उपसमूह है। ऊपर की तालिका FAMILY.md के उपयोग-आधारित समूह है; एक ही रिपॉज़िटरी कई समूहों में आ सकती है, इसलिए समूहों की संख्या सीधे नहीं जोड़ी जा सकती।
 
 ## 🔧 Upstream योगदान
 

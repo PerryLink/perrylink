@@ -49,19 +49,7 @@ A família são **três camadas mais uma linha separada de modelos de decisão**
 | 🦭 Phocinae — decisões tipadas: servidor, guard, MCP, CLI, rulepack, plugins DSH | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [todos os 12](./FAMILY.md#7-phocinae) |
 | 📦 Catálogos e instalação — perrylink-dsh-kit, catalog, portal, site da família | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [todos os 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> Nota: em 2026-12-29, PerryLink tem **279 repositórios dsh-* não fork** no GitHub (261 ativos / 18 arquivados). O [FAMILY.md](./FAMILY.md) é agora o índice completo dos **316 pacotes públicos atuais**; a lista do [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) tem **137 entradas** (126 ativas / 8 congeladas / 3 aposentadas) e é o subconjunto de instalação. A tabela acima agrupa por finalidade conforme o FAMILY.md; um repositório pode aparecer em mais de um grupo, então os números por grupo não são somáveis. A contagem sem sobreposição por origem de envio oficial está abaixo.
-
-Contagem completa de pacotes públicos por origem de envio oficial (sem sobreposição; 316 no total):
-
-| Origem | Pacotes | Índice |
-|---|---:|---|
-| Diretório da família — outros plugins | 109 | [FAMILY §4–§6](./FAMILY.md#4-runtime-plugins) |
-| Diretório da família — verificadores de conformidade | 53 | [FAMILY §5](./FAMILY.md#5-compliance-checkers) |
-| perrylink-dsh-suite | 56 | [FAMILY §11](./FAMILY.md#11-perrylink-dsh-suite-56) |
-| dsh-os + dsh-os-suite | 25 | [FAMILY §12](./FAMILY.md#12-dsh-os-25) |
-| Novos plugins de 2026-12 | 71 | [FAMILY §13](./FAMILY.md#13-2026-12-new-plugins-71) |
-| Plugins de repositórios externos | 2 | [FAMILY §14](./FAMILY.md#14-family-directory-additions-and-external-repositories-6) |
-| **Total** | **316** | [FAMILY.md](./FAMILY.md) |
+> Nota: em 2026-12-29, PerryLink tem **279 repositórios dsh-* não fork** no GitHub (261 ativos / 18 arquivados). O [FAMILY.md](./FAMILY.md) é agora o índice completo dos **316 pacotes públicos atuais**; a lista do [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) tem **137 entradas** (126 ativas / 8 congeladas / 3 aposentadas) e é o subconjunto de instalação. A tabela acima agrupa por finalidade conforme o FAMILY.md; um repositório pode aparecer em mais de um grupo, então os números por grupo não são somáveis.
 
 ## 🔧 Contribuições upstream
 
