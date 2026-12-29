@@ -29,7 +29,7 @@
 | Что | Где |
 |---|---|
 | **Установить и использовать** — установите основную линию одним шагом или откройте онлайн-маркет плагинов | [perrylink-dsh-kit](https://github.com/PerryLink/dsh-kit) · [онлайн-каталог плагинов](https://perrylink.github.io/) · [маркет задач](https://perrylink.github.io/dsh-plugins/market.html) |
-| **Изучить всю экосистему** — по состоянию на 2026-12-19, 228 собственных репозиториев dsh-* на GitHub (215 активных + 13 архивных) | [FAMILY.md](./FAMILY.md) · [обзор экосистемы](https://perrylink.github.io/dsh-plugins/family.html) · [список репозиториев на GitHub](https://github.com/PerryLink?tab=repositories&q=dsh-) |
+| **Изучить всю экосистему** — по состоянию на 2026-12-29, 279 собственных репозиториев dsh-* на GitHub (261 активных + 18 архивных); FAMILY.md индексирует 316 актуальных публичных пакетов | [FAMILY.md](./FAMILY.md) · [обзор экосистемы](https://perrylink.github.io/dsh-plugins/family.html) · [список репозиториев на GitHub](https://github.com/PerryLink?tab=repositories&q=dsh-) |
 | **Разрабатывать DSH-плагины** — стандарты ENTRY/FLOW/BOOST, руководства и инструментарий | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
 | **Независимые специализированные инструменты** — локальные типизированные решения и временные доказательства из публичных источников | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) |
 
@@ -49,7 +49,19 @@
 | 🦭 Phocinae — типизированные решения: сервер, guard, MCP, CLI, rulepack, DSH-плагины | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [все 12](./FAMILY.md#7-phocinae) |
 | 📦 Каталоги и установка — perrylink-dsh-kit, catalog, portal, сайт семейства | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [все 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> Примечание: по состоянию на 2026-12-19 у PerryLink на GitHub **228 собственных репозиториев dsh-* (без форков)**: 215 активных и 13 архивных. [FAMILY.md](./FAMILY.md) — снимок индекса от 2026-12-14, а не полный набор; в реестре [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) **137 записей** (126 активных / 8 замороженных / 3 выведенных из эксплуатации): 43 основной линии, 62 проверки комплаенса, 29 отраслевых операций и 3 инфраструктуры. Таблица выше сгруппирована по назначению, как в FAMILY.md; один репозиторий может входить в несколько групп, поэтому числа по группам нельзя складывать. 12 репозиториев Phocinae не входят в реестр; подробнее о группах — в [FAMILY.md](./FAMILY.md), об области установки — в [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md).
+> Примечание: по состоянию на 2026-12-29 у PerryLink на GitHub **279 собственных репозиториев dsh-* (без форков)**: 261 активный и 18 архивных. [FAMILY.md](./FAMILY.md) теперь является полным индексом **316 актуальных публичных пакетов**; в реестре [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) **137 записей** (126 активных / 8 замороженных / 3 выведенных из эксплуатации), это подмножество для установки. Таблица выше сгруппирована по назначению, как в FAMILY.md; один репозиторий может входить в несколько групп, поэтому числа по группам нельзя складывать. Непересекающаяся сводка по официальному источнику отправки — ниже.
+
+Полная сводка публичных пакетов по официальному источнику отправки (без пересечений; всего 316):
+
+| Источник | Пакеты | Индекс |
+|---|---:|---|
+| Каталог семейства — другие плагины | 109 | [FAMILY §4–§6](./FAMILY.md#4-runtime-plugins) |
+| Каталог семейства — проверки комплаенса | 53 | [FAMILY §5](./FAMILY.md#5-compliance-checkers) |
+| perrylink-dsh-suite | 56 | [FAMILY §11](./FAMILY.md#11-perrylink-dsh-suite-56) |
+| dsh-os + dsh-os-suite | 25 | [FAMILY §12](./FAMILY.md#12-dsh-os-25) |
+| Новые плагины 2026-12 | 71 | [FAMILY §13](./FAMILY.md#13-2026-12-new-plugins-71) |
+| Плагины внешних репозиториев | 2 | [FAMILY §14](./FAMILY.md#14-family-directory-additions-and-external-repositories-6) |
+| **Итого** | **316** | [FAMILY.md](./FAMILY.md) |
 
 ## 🔧 Вклад в upstream-проекты
 

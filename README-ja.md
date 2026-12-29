@@ -29,7 +29,7 @@
 | 内容 | 場所 |
 |---|---|
 | **すぐにインストールして使う** — メインラインを一括インストール、またはオンラインのプラグインマーケットを見る | [perrylink-dsh-kit](https://github.com/PerryLink/dsh-kit) · [オンラインカタログ](https://perrylink.github.io/) · [タスクマーケット](https://perrylink.github.io/dsh-plugins/market.html) |
-| **エコシステム全体を見る** — 2026-12-19 時点で GitHub 上の PerryLink 名義 dsh-* リポジトリは 228 件（アクティブ 215 + アーカイブ 13） | [FAMILY.md](./FAMILY.md) · [エコシステム概要](https://perrylink.github.io/dsh-plugins/family.html) · [GitHub リポジトリ一覧](https://github.com/PerryLink?tab=repositories&q=dsh-) |
+| **エコシステム全体を見る** — 2026-12-29 時点で GitHub 上の PerryLink 名義 dsh-* リポジトリは 279 件（アクティブ 261 + アーカイブ 18）、FAMILY.md が 316 件の現行公開パッケージを個別に索引 | [FAMILY.md](./FAMILY.md) · [エコシステム概要](https://perrylink.github.io/dsh-plugins/family.html) · [GitHub リポジトリ一覧](https://github.com/PerryLink?tab=repositories&q=dsh-) |
 | **DSH プラグインを開発する** — ENTRY/FLOW/BOOST の標準、開発ガイド、ツールチェーン | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
 | **独立した専門ツール** — ローカルで動く型付き意思決定と公開情報源の時間的証拠 | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) |
 
@@ -49,7 +49,19 @@
 | 🦭 Phocinae — 型付き意思決定：サーバー、guard、MCP、CLI、rulepack、DSH プラグイン | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [全 12 件](./FAMILY.md#7-phocinae) |
 | 📦 カタログとインストール — perrylink-dsh-kit、catalog、portal、ファミリーサイト | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [全 5 件](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> 注：2026-12-19 時点で、GitHub 上の PerryLink 名義の非 fork dsh-* リポジトリは **228 件**（アクティブ 215 / アーカイブ 13）あります。[FAMILY.md](./FAMILY.md) は 2026-12-14 時点の索引スナップショット（全件ではありません）。[family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) の名簿は **137 件**（アクティブ 126 / 凍結 8 / 退役 3）で、内訳はメインライン 43、コンプライアンスチェッカー 62、ドメイン業務 29、インフラ 3 です。上の表は FAMILY.md の用途別グループで、リポジトリは複数のグループにまたがるため、グループ件数は合計できません。Phocinae の 12 リポジトリは名簿外です。グループ詳細は [FAMILY.md](./FAMILY.md)、インストール範囲は [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) を参照してください。
+> 注：2026-12-29 時点で、GitHub 上の PerryLink 名義の非 fork dsh-* リポジトリは **279 件**（アクティブ 261 / アーカイブ 18）あります。[FAMILY.md](./FAMILY.md) は現在の公開パッケージ **316 件**の完全な索引です。[family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) の名簿は **137 件**（アクティブ 126 / 凍結 8 / 退役 3）で、インストール名簿の部分集合です。上の表は FAMILY.md の用途別グループで、リポジトリは複数のグループにまたがるため合計できません。公式提出元ごとの重複なし集計は下表のとおりです。
+
+公式提出元ごとの公開パッケージ完全集計（重複なし、合計 316）：
+
+| 提出元 | パッケージ数 | 索引 |
+|---|---:|---|
+| ファミリーディレクトリ — その他のプラグイン | 109 | [FAMILY §4–§6](./FAMILY.md#4-runtime-plugins) |
+| ファミリーディレクトリ — コンプライアンスチェッカー | 53 | [FAMILY §5](./FAMILY.md#5-compliance-checkers) |
+| perrylink-dsh-suite | 56 | [FAMILY §11](./FAMILY.md#11-perrylink-dsh-suite-56) |
+| dsh-os + dsh-os-suite | 25 | [FAMILY §12](./FAMILY.md#12-dsh-os-25) |
+| 2026-12 の新規プラグイン | 71 | [FAMILY §13](./FAMILY.md#13-2026-12-new-plugins-71) |
+| 外部リポジトリのプラグイン | 2 | [FAMILY §14](./FAMILY.md#14-family-directory-additions-and-external-repositories-6) |
+| **合計** | **316** | [FAMILY.md](./FAMILY.md) |
 
 ## 🔧 上流への貢献
 

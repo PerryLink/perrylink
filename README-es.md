@@ -29,7 +29,7 @@ Soy PerryLink, desarrollador open source independiente en Pekín y no formo part
 | Qué | Dónde |
 |---|---|
 | **Instalar y usar** — instala la línea principal en un paso o explora el mercado online de plugins | [perrylink-dsh-kit](https://github.com/PerryLink/dsh-kit) · [catálogo online de plugins](https://perrylink.github.io/) · [mercado de tareas](https://perrylink.github.io/dsh-plugins/market.html) |
-| **Explorar todo el ecosistema** — al 2026-12-19, 228 repositorios dsh-* propios en GitHub (215 activos + 13 archivados) | [FAMILY.md](./FAMILY.md) · [vista general del ecosistema](https://perrylink.github.io/dsh-plugins/family.html) · [lista de repositorios en GitHub](https://github.com/PerryLink?tab=repositories&q=dsh-) |
+| **Explorar todo el ecosistema** — al 2026-12-29, 279 repositorios dsh-* propios en GitHub (261 activos + 18 archivados); FAMILY.md indexa 316 paquetes públicos actuales | [FAMILY.md](./FAMILY.md) · [vista general del ecosistema](https://perrylink.github.io/dsh-plugins/family.html) · [lista de repositorios en GitHub](https://github.com/PerryLink?tab=repositories&q=dsh-) |
 | **Desarrollar plugins DSH** — estándares ENTRY/FLOW/BOOST, guías y cadena de herramientas | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
 | **Herramientas especializadas independientes** — decisiones tipadas locales y evidencia temporal de fuentes públicas | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) |
 
@@ -49,7 +49,19 @@ La familia son **tres capas más una línea separada de modelos de decisión**; 
 | 🦭 Phocinae — decisiones tipadas: servidor, guard, MCP, CLI, rulepack, plugins de DSH | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [los 12](./FAMILY.md#7-phocinae) |
 | 📦 Catálogos e instalación — perrylink-dsh-kit, catalog, portal, sitio de la familia | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [los 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> Nota: al 2026-12-19, PerryLink tiene **228 repositorios dsh-* no fork** en GitHub (215 activos / 13 archivados). [FAMILY.md](./FAMILY.md) es una instantánea de índice del 2026-12-14, no el conjunto completo; la lista de [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) tiene **137 entradas** (126 activas / 8 congeladas / 3 retiradas): 43 de línea principal, 62 verificadores de cumplimiento, 29 de operaciones de dominio y 3 de infraestructura. La tabla superior agrupa por uso según FAMILY.md; un repositorio puede aparecer en varios grupos, así que las cifras por grupo no son sumables. Los 12 repositorios de Phocinae quedan fuera de la lista; consulta [FAMILY.md](./FAMILY.md) para el detalle por grupos y [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md) para el alcance de instalación.
+> Nota: al 2026-12-29, PerryLink tiene **279 repositorios dsh-* no fork** en GitHub (261 activos / 18 archivados). [FAMILY.md](./FAMILY.md) es ahora el índice completo de los **316 paquetes públicos actuales**; la lista de [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) tiene **137 entradas** (126 activas / 8 congeladas / 3 retiradas) y es el subconjunto de instalación. La tabla superior agrupa por uso según FAMILY.md; un repositorio puede aparecer en varios grupos, así que las cifras por grupo no son sumables. El recuento sin solapamientos por origen de envío oficial está abajo.
+
+Recuento completo de paquetes públicos por origen de envío oficial (sin solapamientos; 316 en total):
+
+| Origen | Paquetes | Índice |
+|---|---:|---|
+| Directorio de la familia — otros plugins | 109 | [FAMILY §4–§6](./FAMILY.md#4-runtime-plugins) |
+| Directorio de la familia — verificadores de cumplimiento | 53 | [FAMILY §5](./FAMILY.md#5-compliance-checkers) |
+| perrylink-dsh-suite | 56 | [FAMILY §11](./FAMILY.md#11-perrylink-dsh-suite-56) |
+| dsh-os + dsh-os-suite | 25 | [FAMILY §12](./FAMILY.md#12-dsh-os-25) |
+| Nuevos plugins de 2026-12 | 71 | [FAMILY §13](./FAMILY.md#13-2026-12-new-plugins-71) |
+| Plugins de repositorios externos | 2 | [FAMILY §14](./FAMILY.md#14-family-directory-additions-and-external-repositories-6) |
+| **Total** | **316** | [FAMILY.md](./FAMILY.md) |
 
 ## 🔧 Contribuciones upstream
 

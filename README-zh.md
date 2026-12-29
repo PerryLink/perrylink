@@ -29,7 +29,7 @@
 | 内容 | 位置 |
 |---|---|
 | **直接安装使用** — 一键安装主线或浏览在线插件市场 | [perrylink-dsh-kit](https://github.com/PerryLink/dsh-kit) · [在线插件目录](https://perrylink.github.io/) · [任务市场](https://perrylink.github.io/dsh-plugins/market.html) |
-| **浏览全量生态** — 截至 2026-12-19，GitHub 上自有 dsh-* 仓库 228 个（215 活跃 + 13 归档） | [FAMILY.md](./FAMILY.md) · [生态总览页](https://perrylink.github.io/dsh-plugins/family.html) · [GitHub 仓库列表](https://github.com/PerryLink?tab=repositories&q=dsh-) |
+| **浏览全量生态** — 截至 2026-12-29，GitHub 上自有 dsh-* 仓库 279 个（261 活跃 + 18 归档）；FAMILY.md 逐条索引 316 个当前公开包 | [FAMILY.md](./FAMILY.md) · [生态总览页](https://perrylink.github.io/dsh-plugins/family.html) · [GitHub 仓库列表](https://github.com/PerryLink?tab=repositories&q=dsh-) |
 | **开发 DSH 插件** — ENTRY/FLOW/BOOST 规范、开发指南与工具链 | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
 | **独立专业工具** — 本地类型化决策与公开信源时序证据 | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) |
 
@@ -49,7 +49,19 @@
 | 🦭 Phocinae — 类型化决策：服务器、guard、MCP、CLI、rulepack、DSH 插件 | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [全部 12 个](./FAMILY.md#7-phocinae) |
 | 📦 目录与安装 — perrylink-dsh-kit、catalog、portal、家族站点 | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [全部 5 个](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> 注：截至 2026-12-19，GitHub 上 PerryLink 名下非 fork 的 dsh-* 仓库共 **228 个**（215 活跃 / 13 归档）；[FAMILY.md](./FAMILY.md) 是 2026-12-14 索引快照（非全量），[family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) 名册为 **137 项**（126 活跃 / 8 冻结 / 3 退役），由主线 43、合规核查 62、领域运营 29、基础设施 3 组成；上表按 FAMILY.md 用途分组，仓库可跨组重复，分组数不可直接相加。Phocinae 12 仓不在名册内；分组明细见 [FAMILY.md](./FAMILY.md)，安装范围见 [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md)。
+> 注：截至 2026-12-29，GitHub 上 PerryLink 名下非 fork 的 dsh-* 仓库共 **279 个**（261 活跃 / 18 归档）。[FAMILY.md](./FAMILY.md) 现为 **316 个当前公开包**的完整索引；[family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) 名册为 **137 项**（126 活跃 / 8 冻结 / 3 退役），是安装名册子集。上表按 FAMILY.md 用途分组，仓库可跨组重复，分组数不可直接相加；按官方提交来源的互斥统计见下表。
+
+按官方提交来源的完整公开包统计（互斥，合计 316）：
+
+| 来源 | 包数 | 索引 |
+|---|---:|---|
+| 家族目录 — 其他插件 | 109 | [FAMILY §4–§6](./FAMILY.md#4-runtime-plugins) |
+| 家族目录 — 合规核查器 | 53 | [FAMILY §5](./FAMILY.md#5-compliance-checkers) |
+| perrylink-dsh-suite | 56 | [FAMILY §11](./FAMILY.md#11-perrylink-dsh-suite-56) |
+| dsh-os + dsh-os-suite | 25 | [FAMILY §12](./FAMILY.md#12-dsh-os-25) |
+| 2026-12 新增插件 | 71 | [FAMILY §13](./FAMILY.md#13-2026-12-new-plugins-71) |
+| 外部仓库插件 | 2 | [FAMILY §14](./FAMILY.md#14-family-directory-additions-and-external-repositories-6) |
+| **合计** | **316** | [FAMILY.md](./FAMILY.md) |
 
 ## 🔧 上游贡献
 

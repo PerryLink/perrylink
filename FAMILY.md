@@ -1,17 +1,10 @@
 # PerryLink DSH 插件家族 — 全索引
 
-> 2026-11-08 逐仓对照 README 重写描述；行数与状态于 2026-12-14 按 `dsh-plugins/family.json` 复核
-> （137 行：126 active / 8 frozen / 3 retired），其余行来自 `perrylink-dsh-kit` 与 PerryLink/Phocinae 仓库。
-> **2026-11-08 改名：** `dsh-translate` 自 0.3.0 起是整页翻译插件；原「厂商参数映射 + 确定性 JSON 修复」改名
-> `dsh-param-repair`（1.0.1），`/translate` 命令、`fix_json` 工具与全部配置键不变。
-> 覆盖（2026-12-14 快照）：本表列出 173 个活跃 + 13 个归档的自有 DSH 仓库，均在下方有链接
-> （187 个 `PerryLink` 链接去重后为 186 个仓库，其中 `dsh-catalog` 是 `dsh-family-catalog` 的旧入口；137 行家族名册 +
-> 24 个 catalog-only 科研插件，见 §10；另有 catalog-only 的整页翻译插件）。**本表不是全部 `dsh-*` 仓库的穷举**：
-> GitHub 上的 `dsh-*` 仓库持续增加，未入表的活跃仓库不在本索引覆盖范围内；请以 GitHub 上的仓库列表 / `dsh-plugins`
-> 的当前清单为准。
+> 2026-12-29 全量更新：按 `official-market-submission/submissions.json` 逐条核对 **316 个当前公开包**（53 个合规核查器 + 263 个其他插件/套件），保留 §1–§8 此前的逐仓描述，并在 §11–§14 补齐 156 个此前未入表的公开包。
+> 覆盖：316 个公开包（按 npm 名可在本文件检索到）；另有标准、指南、工具链、目录基础设施、冻结/退役、3 个未提交的科研 npm 包，以及工作区内 27 个未提交为公开包的其他 dsh-* 仓库（§15）。GitHub 上非 fork 的 dsh-* 仓库 279 个（261 活跃 / 18 归档，2026-12-29）；并非每个仓库都是公开包，一个 monorepo 也可以包含多个包。
+> **2026-11-08 改名：** `dsh-translate` 自 0.3.0 起是整页翻译插件；原「厂商参数映射 + 确定性 JSON 修复」改名 `dsh-param-repair`（1.0.1），`/translate` 命令、`fix_json` 工具与全部配置键不变。
 > 分组按用途重叠——一个支持仓同时是 bundle 时会出现两次；这是索引，不是互斥分区。
-
-家族分三层：**规范与指南**（怎么建）、**开发者工具链**（怎么发）、**运行时/领域插件**（用户装什么）；Phocinae 是独立的决策模型线。
+> 家族分三层：**规范与指南**（怎么建）、**开发者工具链**（怎么发）、**运行时/领域插件**（用户装什么）；Phocinae 是独立的决策模型线。
 
 **怎么读**：每条一句话——前半句说它读什么、产出什么，后半句说它与同类不同在哪（确定性、离线、版本化规则包、不改原件、默认拒绝之类）。事实描述以对应仓库的 README 为准；🧊 表示冻结：兼容更新停止，已装的继续用。
 
@@ -93,9 +86,9 @@
 | [dsh-security-pack](https://github.com/PerryLink/dsh-security-pack) | 把八套安全审计方法论做成 SKILL.md 技能，附零依赖的 plugin_vet 装前扫描器查许可证、SBOM 与 commit 锁定；不取代人工审计 | security |
 | [dsh-dida](https://github.com/PerryLink/dsh-dida) | 把滴答清单的清单、任务与截止日期接到会话头部面板，另给 11 个 agent 工具；全部走官方滴答 MCP 端点，令牌每次请求重读 | integrations |
 
-**`family.json` 之外的运行时条目：** [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox)（微信桥接入站附件）与 [dsh-translate](https://github.com/PerryLink/dsh-translate)（0.3.2 起的整页翻译，catalog-only；与 §10 科研套件同类，不计入 137 行）。
+**`family.json` 之外的运行时条目：** [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox)（微信桥接入站附件；在 316 个公开包内）与 [dsh-translate](https://github.com/PerryLink/dsh-translate)（0.3.2 起的整页翻译；在 316 个公开包内，不在 `dsh-plugins` 的 137 行安装名册内）。
 
-**时序证据工作台（catalog-only，不计入 137 行）：** [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) —— 把公开来源整理成可复核的本地时序案卷：五轴时间（event/publication/first-seen/observed/modified）、TEG、T-S-C-E、日期冲突、缺口与覆盖、watch/diff/verify/review、查询台账和自包含 HTML 报告；可选用 DSH 搜索、RSS、GDELT 与 Wayback CDX，但**不建站、不查人、不裁决真假**。0.5.0（2026-11-09）把来源适配器、50 URL 采集、脱敏 profile、跨案卷索引和 53 项测试收进同一包；旧的 `sherlock_check` / `sherlock_sites` 仅作为 legacy 兼容保留。
+**时序证据工作台（已列入 316 个公开包，不在 `dsh-plugins` 的 137 行安装名册内）：** [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) —— 把公开来源整理成可复核的本地时序案卷：五轴时间（event/publication/first-seen/observed/modified）、TEG、T-S-C-E、日期冲突、缺口与覆盖、watch/diff/verify/review、查询台账和自包含 HTML 报告；可选用 DSH 搜索、RSS、GDELT 与 Wayback CDX，但**不建站、不查人、不裁决真假**。0.5.0（2026-11-09）把来源适配器、50 URL 采集、脱敏 profile、跨案卷索引和 53 项测试收进同一包；旧的 `sherlock_check` / `sherlock_sites` 仅作为 legacy 兼容保留。
 
 ## 5. Compliance checkers
 
@@ -277,7 +270,7 @@ Phocinae（斑海豹）是独立的一条决策线：百 M 级非生成式模型
 
 ## 10. Research suite (catalog-only, 24)
 
-> 2026-11-08 发布的科研插件套件，2026-11-10 新增五个包（文献收割、Zotero 桥、REP MCP 服务、科研 SOP 技能、科研套件）：已进 DSH Desktop Market catalog 与 `data/discovery.json`，但**未进** `perrylink-dsh-kit/plugins.txt` 安装名册。它们不计入上文的 137 行；npm 名为 `@perrylink/dsh-claim-check` / `@perrylink/dsh-research-core` / `@perrylink/dsh-research-suite` 的三个包使用 scope，其余为同名。
+> 2026-11-08 发布的科研插件套件，2026-11-10 新增五个包（文献收割、Zotero 桥、REP MCP 服务、科研 SOP 技能、科研套件）：已进 DSH Desktop Market catalog 与 `data/discovery.json`，但**未进** `perrylink-dsh-kit/plugins.txt` 安装名册。24 个包中 21 个在 316 个公开包内，@perrylink/dsh-claim-check、dsh-rep-mcp、@perrylink/dsh-research-suite 3 个不在 submissions.json；它们都不计入 dsh-plugins 的 137 行安装名册；npm 名为 `@perrylink/dsh-claim-check` / `@perrylink/dsh-research-core` / `@perrylink/dsh-research-suite` 的三个包使用 scope，其余为同名。
 
 | 仓库 | 它做什么 · 关键差异 |
 |---|---|
@@ -306,4 +299,231 @@ Phocinae（斑海豹）是独立的一条决策线：百 M 级非生成式模型
 | [dsh-research-skills](https://github.com/PerryLink/dsh-research-skills) | 七个科研 SOP 技能（文献综述、引文审计、断言/证据审计、投稿前检查、审稿回复、可复现性审计、数据管理计划），每个都以记录或明确结论收尾。 |
 | [@perrylink/dsh-research-suite](https://github.com/PerryLink/dsh-research-suite) | 一条命令装齐 12 个科研插件，并挂载只读的 `research_doctor`：检查 REP 根目录、已挂载服务、日志与最新封印记录。 |
 
-运行时/领域行的权威来源：[ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md)。
+## 11. perrylink-dsh-suite (56)
+
+`perrylink-dsh-suite` 是一个 monorepo，56 个子包分别以 npm 包发布并列入 316 个公开包；下表按 npm 名列出。
+
+| 包 | 它做什么 |
+|---|---|
+| [dsh-8d](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-8d) | 检查 8D/CAPA 报告的八个步骤是否齐全，并核对每步的关键要素。 |
+| [dsh-agent-passport](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-agent-passport) | 为每个 Agent 登记作用域、工具白名单与有效期，并审计每次授权检查。 |
+| [dsh-approval-rules](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-approval-rules) | 声明式 allow / ask / deny 审批规则，deny 优先。 |
+| [dsh-audit-stream](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-audit-stream) | 带哈希链校验、尾部读取与 CEF 导出的 JSONL 审计流水。 |
+| [dsh-audit-workpaper](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-audit-workpaper) | 记录科目、样本与证据，检查完整性和交叉索引，并导出 Markdown/CSV。 |
+| [dsh-certify](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-certify) | 按清单、README、许可证、测试、图标、语言资源与补丁对插件包做静态评分。 |
+| [dsh-check-engine](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-check-engine) | 用声明式规则包核查文本或 JSON，输出差异清单与 SARIF。 |
+| [dsh-citation-graph](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-citation-graph) | 构建引用网络，找出缺失引用、孤立文献与年份断层。 |
+| [dsh-claim-review](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-claim-review) | 核查医疗或保险理赔单的必备材料、金额、日期逻辑与诊断匹配。 |
+| [dsh-clinical-pathway](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-clinical-pathway) | 核查临床路径的完成度、步骤顺序与天数偏差，并为变异原因留占位。 |
+| [dsh-clinical-trial](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-clinical-trial) | 检查 GCP/CTMS 试验文档齐备性、知情同意、日期逻辑与不良事件日志，供人工复核前预检。 |
+| [dsh-compliance-evidence](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-compliance-evidence) | 把审计记录映射到 SOC 2、ISO 27001 与等保控制项，生成带哈希的证据包。 |
+| [dsh-context-atlas](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-context-atlas) | 按角色与章节统计 token、重复段落与压缩事件的上下文构成图。 |
+| [dsh-contract-obligation](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-contract-obligation) | 从合同中抽取义务与期限，并登记到本地台账跟踪到期。 |
+| [dsh-cost-router](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-cost-router) | 按质量要求与剩余预算选择模型，并记录预估成本。 |
+| [dsh-data-contract](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-data-contract) | 按字段契约校验 JSON 数据，并比较两个契约版本的差异。 |
+| [dsh-data-guard](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-data-guard) | 检测并脱敏手机号、邮箱、身份证号、银行卡号和 API key。 |
+| [dsh-data-repro](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-data-repro) | 为数据与代码文件生成带哈希清单，并核验文件缺失、变更与新增。 |
+| [dsh-egress](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-egress) | 按域名与 HTTP 方法控制 Agent 出站，并记录可核验的 JSONL 审计。 |
+| [dsh-entity](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-entity) | 对重复记录聚类，并把每个簇合并为带别名的规范实体。 |
+| [dsh-etl](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-etl) | 为依赖感知的抽取-转换-加载流水线做计划、运行台账与血缘追踪。 |
+| [dsh-forget](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-forget) | 按类型与保留天数规划删除、脱敏或保留记录，并可安全预览或应用。 |
+| [dsh-fraud](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-fraud) | 扫描交易中的重复发票、整数金额、周末/节假日、拆单、供应商与员工同名及超阈值。 |
+| [dsh-grading](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-grading) | 校验加权评分量表，把提交内容转为待评分表，并汇总人工给出的分数。 |
+| [dsh-grant-check](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-grant-check) | 按清单核查基金申请书：章节完整性、必备表述与预算分项合计。 |
+| [dsh-hybrid-retrieval](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-hybrid-retrieval) | 为文档建立关键词索引，按 BM25 风格打分并支持标签过滤。 |
+| [dsh-incident](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-incident) | 记录事故时间线与处置动作，并生成含 MTTR 的 Markdown 报告。 |
+| [dsh-injection-lab](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-injection-lab) | 内置提示注入测试用例，离线给出命中、未命中与风险评分。 |
+| [dsh-ip-portfolio](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-ip-portfolio) | 管理专利、商标与著作权，检查字段完整性、续费窗口，并输出 Markdown 或 CSV 报告。 |
+| [dsh-lab-notebook](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-lab-notebook) | 追加式实验记录，支持标签/全文/日期检索，并可导出 Markdown。 |
+| [dsh-legal-hold](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-legal-hold) | 登记法务保留事项、保管人、数据来源与解除记录，并在本地检查完整性。 |
+| [dsh-litigation-timeline](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-litigation-timeline) | 从案件文本中抽取带日期的事件，排序、检查阶段缺口，并导出 Markdown 或 CSV。 |
+| [dsh-llm-jury](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-llm-jury) | 收集带权重与置信度的模型回答，统计共识并呈现分歧。 |
+| [dsh-mcp-broker](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-mcp-broker) | 本地 MCP 凭据租约台账，支持过期与 scope 校验。 |
+| [dsh-mcp-gateway](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-mcp-gateway) | 本地 MCP 服务器注册表，按工具做允许/拒绝策略判断并写入 JSONL 审计。 |
+| [dsh-mcp-tool-policy](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-mcp-tool-policy) | 按 MCP 服务器与工具配置 allow/ask/deny 规则。 |
+| [dsh-mes-connector](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-mes-connector) | 用声明式字段映射离线转换并校验 MES/ERP JSON 记录。 |
+| [dsh-permission-migrate](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-permission-migrate) | 将 Claude Code 的 allow/deny/ask 权限规则转换为 DSH 风格规则，并检查空值与冲突。 |
+| [dsh-permit-to-work](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-permit-to-work) | 检查作业许可证的必填项、高风险作业控制、审批齐全性、有效期与过期状态，并可记录审批。 |
+| [dsh-pia-review](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-pia-review) | 按 PIPL/GDPR 控制项筛查个人信息处理方案，输出风险发现、缺失控制与八项清单。 |
+| [dsh-plugin-sbom](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-plugin-sbom) | 为插件目录生成可复现的文件级 SBOM 并校验哈希。 |
+| [dsh-predictive-maintenance](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-predictive-maintenance) | 依据运行时长、循环次数、温度、振动与服务间隔等资产摘要，计算维护风险分并生成维护计划。 |
+| [dsh-profile-migrate](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-profile-migrate) | 在导入前导出、校验并对比 profile 插件集合。 |
+| [dsh-race](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-race) | 规划多模型运行、按加权评分标准打分，并汇总优胜模型。 |
+| [dsh-run-alert](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-run-alert) | 按失败率、成本、耗时与 Token 阈值检查运行指标并说明未触发原因。 |
+| [dsh-run-diff](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-run-diff) | 对比两次 Agent 运行 trace：步数、Token、耗时、工具调用与失败差异。 |
+| [dsh-run-replay](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-run-replay) | 从 trace 提取可重放的工具步骤，并用结果哈希比对实际运行。 |
+| [dsh-run-trace](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-run-trace) | 汇总 Agent 运行轨迹，并按原因归类失败。 |
+| [dsh-sandbox-attest](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-sandbox-attest) | 生成规范化沙箱快照与 sha256 摘要，并检测配置漂移。 |
+| [dsh-scheduler-plus](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-scheduler-plus) | 在官方 schedule 之上叠加间隔任务、依赖、重试与派发记录。 |
+| [dsh-task-handoff](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-task-handoff) | 在 Agent 之间传递结构化任务，跟踪接收状态并生成 Markdown 摘要。 |
+| [dsh-tax-reconcile](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-tax-reconcile) | 按发票号对发票、纳税申报与总账做三方对账，并支持导出 CSV。 |
+| [dsh-tenant](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-tenant) | 把 Agent 绑定到租户，检查工作区隔离，并汇总每个租户的用量。 |
+| [dsh-vuln-scan](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-vuln-scan) | 使用本地漏洞库离线扫描项目依赖，不访问外部网络。 |
+| [dsh-workflow-pack](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-workflow-pack) | 可复用的工作流模板，支持依赖校验、环检测与拓扑分层计划。 |
+| [dsh-workspace-index](https://github.com/PerryLink/perrylink-dsh-suite/tree/main/packages/dsh-workspace-index) | 为工作区文件建立可检索的文本索引，并支持按文本、标签或扩展名查询。 |
+
+## 12. DSH OS (25)
+
+`dsh-os` monorepo 的 19 个 OS 原语模块 + `dsh-os-suite` 的 6 个治理层插件，全部以独立 npm 包发布。
+
+| 包 | 它做什么 |
+|---|---|
+| [dsh-act](https://github.com/PerryLink/dsh-os/tree/main/packages/act) | 需要把文件改动包装成可预览、可撤销的动作再交给 Agent 时，本插件提供带类型的动作注册表与执行总线，文件系统动作需一次性授权（Grant）才能执行。适用于构建带撤销与授权门控的动作层。 |
+| [dsh-allow](https://github.com/PerryLink/dsh-os/tree/main/packages/allow) | 需要在当前轮次之外授权动作时缺少可追溯凭据：本插件提供请求、等待、审批与检查工具，Grant 默认一次即消耗，可选 JSON 状态持久化。适用于实现可撤销的能力授权与审计；需注意它是控制面而非沙箱。 |
+| [dsh-buzz](https://github.com/PerryLink/dsh-os/tree/main/packages/notify) | 多类通知渠道缺少统一注册与投递记录时，本插件维护渠道注册表与本地投递台账，按规则路由 send 并记录每次尝试；当前未实现真实渠道，数据不出进程。适用于后续接入 IM、桌面或语音通知的扩展预留。 |
+| [dsh-canary](https://github.com/PerryLink/dsh-os/tree/main/packages/check) | 升级或换模型后难判断行为是否回归时，本插件对比两次配对运行的结果、轨迹、成本与审批记录，仅在出现真实回归时让 CI 失败。适用于插件升级、换模型前后的回归校验。 |
+| [dsh-help](https://github.com/PerryLink/dsh-os/tree/main/packages/help) | 首次接入 dsh-os 模块家族时不清楚缺哪些模块、安装命令如何排序：本模块读取当前宿主上下文，给出只读健康诊断、分步首次运行指引与有序安装命令建议，只返回建议而不执行安装或写文件。适用于开发者与架构师自查环境。 |
+| [dsh-nest](https://github.com/PerryLink/dsh-os/tree/main/packages/nest) | 解决不同项目的工作区上下文、权限与环境变量反复手工配置的问题：用版本化工作区配置档统一保存上下文、权限、环境变量与默认值。适用于需要在多个项目间切换并复用配置的开发场景。 |
+| [dsh-os-catalog](https://github.com/PerryLink/dsh-os-suite/tree/main/packages/dsh-os-catalog) | 解决插件与工具越装越多、无法按意图找到合适能力的问题：按意图检索、预检和登记工具、插件与 MCP 能力。适用于能力数量较多、需要快速定位并准入调用的开发场景。 |
+| [dsh-os-eval](https://github.com/PerryLink/dsh-os-suite/tree/main/packages/dsh-os-eval) | 解决 agent 提示词与工具变更后缺少回归门禁的问题：定义用例、对比基线并产出 CI 判定，支持会话回放与成本回归提示。适用于在持续集成中守护 agent 质量的开发与架构团队。 |
+| [dsh-os-kernel](https://github.com/PerryLink/dsh-os/tree/main/packages/kernel) | 解决插件能力分散、权限与数据流缺少统一约束的问题：作为薄能力内核提供描述符协议、注册表、旧工具桥、六个 os 动词、Allow 授权桥、内容哈希污点门与可选幂等日志。适用于构建规范化工具能力层的开发者。 |
+| [dsh-os-kit](https://github.com/PerryLink/dsh-os/tree/main/packages/kit) | 解决 dsh-os 各模块逐个安装和挂载繁琐的问题：一次安装并挂载 Act、Allow、Snip、Check、Kernel、Shell 六个核心模块。适用于希望快速启用 dsh-os 能力套件的开发场景。 |
+| [dsh-os-lease](https://github.com/PerryLink/dsh-os-suite/tree/main/packages/dsh-os-lease) | 解决多文件改动缺乏事务保障与并发写冲突的问题：提供租约意图、可插拔锁、事务计划与回滚。适用于需要协调多人或多 agent 修改同一工作区的场景。 |
+| [dsh-os-quota](https://github.com/PerryLink/dsh-os-suite/tree/main/packages/dsh-os-quota) | 解决 Token、任务与磁盘用量失控的问题：设置预算、判断准入、扣减用量，并可选择执行前强制。适用于需要控制 agent 资源消耗与成本上限的团队。 |
+| [dsh-os-registry](https://github.com/PerryLink/dsh-os-suite/tree/main/packages/dsh-os-registry) | 解决 agent 启动的开发服务器端口冲突与进程遗忘的问题：登记服务与端口、列出并停止服务，并带租约到期回收。适用于同时运行多个开发服务器的本地开发场景。 |
+| [dsh-os-shell](https://github.com/PerryLink/dsh-os/tree/main/packages/shell) | 解决 dsh-os 能力缺少可视化界面与前端桥接的问题：提供视图贡献注册、仅所有者可用的 JSON 桥，以及审批、活动、Act、Snip、Check 的极简 React 客户端。适用于需要为 dsh-os 模块挂载前端界面的开发者。 |
+| [dsh-os-trace](https://github.com/PerryLink/dsh-os-suite/tree/main/packages/dsh-os-trace) | 解决 Agent 运行结果难追溯、导出的证据难自证未被篡改的问题：把工具、子代理与后台任务事件连成父子因果链并记录 SHA-256 哈希链，支持导出、脱敏与校验。适用于审计留痕、责任追溯与对外交付证据包。 |
+| [dsh-price](https://github.com/PerryLink/dsh-os/tree/main/packages/cost) | 解决长任务跑起来才发现超出预算的问题：作为成本适配器接通 dsh-cost-meter，读取费用摘要并维护本地美元预算账本，在工具执行前做预算门禁，本身不数 token、不算价格。适用于需要按预算约束控制模型调用的场景。 |
+| [dsh-record](https://github.com/PerryLink/dsh-os/tree/main/packages/trace) | 解决长期记忆中来源不清、过期信息与冲突条目难以治理的问题：管理来源、过期、冲突与遗忘，可选校验 dsh:// 引用，并提供只读的 dsh-memento 桥。适用于需要审计与清理长期记忆内容的场景。 |
+| [dsh-ring](https://github.com/PerryLink/dsh-os/tree/main/packages/ring) | 解决审批请求超时无人升级、处理过程缺乏回执的问题：提供审批 SLA、确认、升级与审计，并可选通过 webhook 或 ntfy 推送。适用于需要跟踪审批时限并把超时事项及时升级的团队。 |
+| [dsh-runtime-env](https://github.com/PerryLink/dsh-os/tree/main/packages/root) | 解决工作区环境配置散乱、难以解释与回滚的问题：以可解释、可快照化的方式管理命名环境配置档。适用于需要在多个工作区之间切换并留存环境配置快照的场景。 |
+| [dsh-scene](https://github.com/PerryLink/dsh-os/tree/main/packages/context) | 解决 Agent 获取当前应用、窗口、选区与剪贴板上下文困难的问题：以只读方式暴露应用、窗口、选区、剪贴板元数据与文件，并提供隔离的 provider 快照。适用于需要在对话中引用当前桌面上下文的场景。 |
+| [dsh-seek](https://github.com/PerryLink/dsh-os/tree/main/packages/seek) | 解决跨来源检索结果证据不透明、引用难以核验的问题：提供引用可验证并标记可解析与污染状态的检索能力，支持定位、记忆与追踪 provider。适用于需要为结论附上可核验来源的研究与资料整理场景。 |
+| [dsh-snip](https://github.com/PerryLink/dsh-os/tree/main/packages/snip) | 需要让 Agent 复用刚复制的文本，又担心密钥被带走。本插件只在显式调用时读取系统剪贴板，默认排除密钥，本地保存可搜索的剪贴板台账，并以 clipboard:// 句柄交给 Agent 检索取用；适用于提示词、报错与片段整理的场景。 |
+| [dsh-stage](https://github.com/PerryLink/dsh-os/tree/main/packages/stage) | Agent 要操作桌面时，得先知道显示器和窗口的布局。本插件提供显示器、窗口与桌面拓扑协议，用相对显示区域的布局描述，并可通过可选的原生适配器观察桌面、移动或调整指定窗口，布局可还原；适用于需要按布局整理窗口的桌面自动化场景。 |
+| [dsh-timecapsule](https://github.com/PerryLink/dsh-os/tree/main/packages/backup) | 做备份前得先弄清哪些文件要保留、哪些要排除。本插件生成只读的文件系统快照清单与恢复计划，按白名单收集元数据、排除敏感路径并设硬上限，不复制也不删除文件；适用于变更前的备份范围梳理与恢复推演。 |
+| [dsh-trigger](https://github.com/PerryLink/dsh-os/tree/main/packages/trigger) | 需要在一类事件出现且条件满足时自动触发动作。本插件提供事件到动作的触发器，支持 Agent、文件系统与 Webhook 事件源，用条件 DSL 过滤、按触发器冷却并保留运行台账；适用于自动化编排中的规则触发，运行状态保存在内存中，重启后不保留。 |
+
+## 13. 2026-12 new plugins (71)
+
+2026-12 新增并进入 submissions.json 的全部 71 个插件（其中 dsh-batch-triage、dsh-context-verdict 亦见 §7 Phocinae；dsh-preclaim 是 `Phocinae/dsh-evidence` 仓库的 npm 包名）。
+
+| 包 | 它做什么 |
+|---|---|
+| [dsh-ab-stat](https://github.com/PerryLink/dsh-ab-stat) | 依赖大模型口算 p 值容易出现统计错误：本插件用精确数学实现卡方 SRM 分流检查、样本量/MDE 测算、Welch t 与两样本比例 z 检验、多重校正与提前偷看告警。适用于 A/B 实验上线前测算与结果复核。 |
+| [dsh-academic-workbench](https://github.com/PerryLink/dsh-academic-workbench) | 论文投稿、课题伦理与系统综述之间的科研流程缺少统一编排入口：本插件以 skill-only 方式提供 /science 命令、Academic research 预设与三项科研工作流技能，实际核验仍由已安装的科研插件完成，不新增工具也不联网。适用于科研人员按流程组织检查。 |
+| [dsh-action-ledger](https://github.com/PerryLink/dsh-action-ledger) | 会议行动项散落在各次纪要里，上周未闭环的常被漏掉：本插件从纪要中抽取负责人与截止日、跨期对比未闭环项、按逾期天数排序并导出周会进度摘要。适用于项目周会前的行动项跟进。 |
+| [dsh-ad-lint](https://github.com/PerryLink/dsh-ad-lint) | 广告文案在投放前容易踩到违禁词与平台限流风险：本插件按绝对违法词、需附资质证明、平台限流词三级定级扫描文案与长图 OCR 文本，并给出语境豁免与替换建议。适用于投放前的合规预检。 |
+| [dsh-api-lab](https://github.com/PerryLink/dsh-api-lab) | 接入大型 OpenAPI 3.1 或 GraphQL 项目时端点太多容易撑爆工具列表：本插件按需懒索引检索端点，支持凭据注入与 SSRF 阻断，所有变更型调用走失败关闭审批。适用于接口联调与受控的 API 变更操作。 |
+| [dsh-artifact-bus](https://github.com/PerryLink/dsh-artifact-bus) | 万行表格或长文档直接塞进对话会撑爆上下文窗口：本插件用 SHA-256 生成 artifactId 并以流式切片在插件间传递大载荷，替代对话内联。适用于插件之间交换大文件与大段结果的场景。 |
+| [dsh-audit-log](https://github.com/PerryLink/dsh-audit-log) | DeepSeek Harness 本地哈希链审计日志：防篡改追加、校验、查看尾部、保留策略、CUA 操作/审批证据与 SIEM 友好导出。 |
+| [dsh-avbrief](https://github.com/PerryLink/dsh-avbrief) | 音视频整理需要把转写文字定位回原话时间点：本插件桥接本机 ffmpeg 与 whisper.cpp、FunASR 或 sherpa-onnx，在本地转写并把引文锚定到时间轴，导出 SRT 与引文片段。适用于访谈、会议录音的整理与引用核对。 |
+| [dsh-batch-triage](https://github.com/Phocinae/dsh-batch-triage) | 批量工单分类如果把不确定项悄悄归为常规会埋下隐患：本插件用规则预筛分类，规则无法判定的统一标记为需人工复核，不调用模型、不联网。适用于客服与运维的批量工单初筛。 |
+| [dsh-bi-canvas](https://github.com/PerryLink/dsh-bi-canvas) | 多张业务表要汇总成看板时，常依赖外部 BI 或联网服务：本插件在本地完成多表关联汇总，生成可离线筛选、排序、下钻的单文件 HTML 看板并内嵌数据口径溯源，发给同事双击浏览器即可查看。适用于临时经营分析与跨部门数据分享。 |
+| [dsh-bill-audit](https://github.com/PerryLink/dsh-bill-audit) | 个人与家庭账目分散在微信、支付宝和银行多个导出文件里：本插件离线读取这些账单并自动识别编码，冲销内部互转避免重复记账，找出连续包月订阅与异常大额支出。适用于家庭月度开销复盘。 |
+| [dsh-biz-intel](https://github.com/PerryLink/dsh-biz-intel) | 企业尽调时反复查询工商、风险与股权信息容易产生积分消耗失控：本插件提供工商、风险与股权穿透查询，内置本地 TTL 缓存、日预算硬熔断与凭据句柄隔离。适用于投研、法务与招投标环节的尽职调查。 |
+| [dsh-browserbox](https://github.com/PerryLink/dsh-browserbox) | 需要让 Agent 操作真实浏览器又担心越权与数据外泄：本插件通过 CDP 驱动受控系统浏览器，使用隔离临时 Profile、压缩 ARIA 快照，阻断 SSRF 并对写操作执行失败关闭审批。适用于网页取证与需要人工把关的浏览器自动化。 |
+| [dsh-cal](https://github.com/PerryLink/dsh-cal) | 跨时区安排会议时日历读写与参会人时区容易出错：本插件作为 CalDAV 与 ICS 日历桥，内置 Windows 到时区映射、忙闲查询，并对涉及外部参会人的操作提供四重防误删保护。适用于日程协调与忙闲查询。 |
+| [dsh-chartforge](https://github.com/PerryLink/dsh-chartforge) | 无头浏览器零依赖的 Mermaid/统计图确定性 SVG 渲染与排版规范校验，内置中文字体回退与 XSS 清理。 |
+| [dsh-context-verdict](https://github.com/Phocinae/dsh-context-verdict) | 解决上下文压缩前难以判断关键状态是否会丢失的问题：在压缩前给出会话级裁决，判断尚未落盘的关键状态是否会被丢弃，不做逐块筛选；适用于长会话压缩前的风险确认。 |
+| [dsh-cronkit](https://github.com/PerryLink/dsh-cronkit) | 支持 Cron、防抖 fs.watch 与本地回环 HMAC-SHA256 Webhook，强制预算熔断与死循环防重入锁。 |
+| [dsh-cua-industry-sop](https://github.com/PerryLink/dsh-cua-industry-sop) | 面向 DSH 自动电脑操作的银行、发票与旧 ERP 只读 SOP，包含人工审批门、证据清单、脱敏与校验器。需要在 Standard 会话、受支持的 macOS/Windows 真机上完成现场验证；不连接任何真实系统，也不替代人工审批。 |
+| [dsh-cut-edl](https://github.com/PerryLink/dsh-cut-edl) | 解决口播粗剪依赖易随版本失效的 Windows 剪映 UIA 模拟点击、时间线格式不统一的问题：本机离线完成自适应底噪静音检测、三档剪辑节奏预设与中英文口癖标删，按 24/25/30/60fps 生成不修改原始素材的帧精确单调时间线并导出 EDL/FCPXML/SRT；适用于口播、访谈与播客的初剪。 |
+| [dsh-cv-screen](https://github.com/PerryLink/dsh-cv-screen) | 解决多渠道简历重复、初筛耗时且评分缺乏依据的问题：纯本地离线去重合并投递，按 JD 结构化评分表打分并锚定原文证据，另有一键盲审脱敏开关与候选人定制面试题；适用于批量简历初筛与面试准备。 |
+| [dsh-decision-record](https://github.com/PerryLink/dsh-decision-record) | 解决讨论过程散落在会话里、事后难以还原架构决策依据的问题：确定性地从 DSH 会话提炼 ADR 初稿，提取决策句、上下文约束、备选方案、后果与原始证据消息，全程零模型调用；适用于架构评审与项目留档。 |
+| [dsh-deliverables](https://github.com/PerryLink/dsh-deliverables) | 解决已有底稿与研究报告格式零散、交付前整理排版耗时的问题：以纯技能插件注册 fin-deliver 与 research-deliver 技能及 /deliver 命令，将底稿整理为可编辑、可追溯的 XLSX、Word、PDF、HTML 与 PPT；适用于财务与研究报告交付。 |
+| [dsh-desk-migrate](https://github.com/PerryLink/dsh-desk-migrate) | 解决桌面 Agent 配置搬家时规则丢失、密钥泄露与冲突难回退的问题：导入 Cursor 的规则与 mcp.json、WorkBuddy 配置技能和 OpenClaw 会话，自动剥离明文 API Key，先评估冲突并做时间戳快照备份，可完整回滚；适用于更换工具前的迁移与交接。 |
+| [dsh-ecom-recon](https://github.com/PerryLink/dsh-ecom-recon) | 解决电商多平台订单、资金、推广费与成本表分散，难以算清单品真实净毛利的问题：直接读取淘宝、抖店、拼多多、微信小店导出的表格，本地用定点数精确核算并标出隐形亏损款，不依赖平台 API；适用于月度经营复盘的选品取舍与投放调整。 |
+| [dsh-epub-desk](https://github.com/PerryLink/dsh-ebook-desk) | 解决无 DRM 电子书整理时依赖 Calibre、编码乱码和摘录不便的问题：纯 JS 实现 EPUB 目录检索、按章精读、GB18030、Big5、Shift-JIS 乱码与竖排标点修复、书摘提取及 EPUB 3 干净重打包，无需 Calibre；适用于个人书库整理与读书笔记。 |
+| [dsh-esign-track](https://github.com/PerryLink/dsh-esign-track) | 解决多平台电子签进度分散、超时未签难发现与存证难校验的问题：归一化 e签宝、法大大与腾讯电子签的状态，列出超过 48 小时未签的催办清单并生成 SHA-256 证据包供校验，保持只读不代签；适用于合同签署跟进与法务存证复核。 |
+| [dsh-expense-pack](https://github.com/PerryLink/dsh-expense-pack) | 解决差旅报销前发票与水单分散、重复票据难发现和拼版填表繁琐的问题：本地离线扫描数电票 PDF、OFD 与微信、支付宝、银行水单，按发票号去重并核对水单，生成 A4 二合一或四合一拼版并填充报销明细表；适用于出差结束后的报销整理与提交前自查。 |
+| [dsh-fin-sources](https://github.com/PerryLink/dsh-fin-sources) | 解决财务分析时银行、ERP、发票与 Zotero 文献数据来源分散、边界不清的问题：注册 finance-sources 技能，统一只读访问这些来源，并约束屏幕自动化的操作边界，优先读取既有导出数据；适用于财务数据整理前的取数与口径对齐。 |
+| [dsh-fin-statement](https://github.com/PerryLink/dsh-fin-statement) | 对资产负债表、利润表与现金流量表做确定性算术勾稽并生成工作底稿：表内合计、利润逐级计算、期末现金衔接、多期现金连续性与可选留存收益滚动。仅算术勾稽，不出具审计或税务结论。 |
+| [dsh-finclose-workbench](https://github.com/PerryLink/dsh-finclose-workbench) | 解决月末结账要串联三表勾稽、银行对账、应付三单匹配与发票核查、切换工具繁琐的问题：提供 finance-close 技能、/fin-close 命令与 Finance close 预设，把多项结账核对串成一条工作流；适用于财务团队月结期间的批量核对与复核分工。 |
+| [dsh-forge-azure](https://github.com/PerryLink/dsh-forge-azure) | 通过 Azure DevOps REST API 为 forge 注册表读取 Azure Repos Pull Request：状态、检查、差异、文件与描述，并支持标记就绪与合并。 |
+| [dsh-forge-bitbucket](https://github.com/PerryLink/dsh-forge-bitbucket) | 通过 Bitbucket REST API 2.0 为 forge 注册表读取 Bitbucket Cloud 拉取请求：状态、提交状态检查、差异、文件与描述。 |
+| [dsh-forge-git](https://github.com/PerryLink/dsh-gitforge) | 需要同时查看 GitLab 与 Gitee 仓库时，在各平台间切换很费事；该连接器以只读方式提供统一代码托管访问，支持企业自建实例的自定义 CA 证书与受控 Diff 截断，并通过 dsh-keyseam 认证，带三层只读防护。适用于多平台代码评审与仓库巡检。 |
+| [dsh-forge-gitee](https://github.com/PerryLink/dsh-forge-gitee) | 通过 Gitee API v5 为 forge 注册表读取 Gitee Pull Request：状态、检查、差异、文件与描述。 |
+| [dsh-health-vault](https://github.com/PerryLink/dsh-health-vault) | 家人历年体检报告分散在不同医院，指标名称与单位各不相同，难看出变化趋势；该插件在本地为多成员独立建档，做指标同义词与单位归一化、追踪历年变化，并可导出就医前一页摘要。适用于家庭健康档案整理与就诊前准备。 |
+| [dsh-hitl-form](https://github.com/PerryLink/dsh-hitl-form) | 自动化写入前缺少人工确认，容易静默覆盖或误删文件；该插件提供声明式表单与高危写入前的 Diff 审批，让非技术用户通过结构化表单和可视化变更摘要完成签核。适用于办公文档批改与需要人工确认的批量变更。 |
+| [dsh-home-docs](https://github.com/PerryLink/dsh-home-docs) | 家庭证件、保单、质保与租房合同散落各处，到期提醒常被漏掉；该插件离线归档这类资料，提供多成员视图、号段自动脱敏、附件去重与分级到期日历提醒。适用于家庭证件年检、保单续保与合同续签前的整理。 |
+| [dsh-iac](https://github.com/PerryLink/dsh-iac) | 基础设施变更在应用前难以判断风险与成本影响；该插件以只读方式解析 Terraform/OpenTofu 的 plan.json，评估资源风险、月度成本变化与漂移，并导出发布前评审材料。适用于运维与平台团队在变更上线前做评审。 |
+| [dsh-ingest](https://github.com/PerryLink/dsh-ingest) | 文档进入模型前需先提取文字，本机 OCR 工具与云端服务混用又难以管控数据出境；该底座统一探测 PDF 与图片、桥接本机 OCR CLI 并缓存全文，对云端 OCR 与视觉模型数据出境强制走审批，未获批准即拒绝。适用于文档入库与受控 OCR 场景。 |
+| [dsh-install-audit](https://github.com/PerryLink/dsh-install-audit) | 安装第三方插件前看不清它要什么权限、会改哪些文件；该工具在安装前检查权限声明、安装脚本、patch 行与宿主覆盖项。适用于对插件供应链谨慎的团队与个人在安装前的安全审查。 |
+| [dsh-install-ledger](https://github.com/PerryLink/dsh-install-ledger) | 插件升级后环境变了却说不清改了什么；该插件记录 profile 快照、差异与哈希链，支持 CSV 与 JSON 导出，便于回溯安装与升级过程。适用于需要留存插件变更记录、进行问题排查的团队。 |
+| [dsh-insurance-claim](https://github.com/PerryLink/dsh-insurance-claim) | 医保结算单据的明细、合计与 DRG/DIP 参数计算结果对不上时，人工核对很耗时；该插件核查明细金额、合计、政策模板与 DRG 参数计算，输出结构化问题清单与 Markdown 工作底稿。适用于医保办与病案人员在结算前复核。 |
+| [dsh-intelligence-workbench](https://github.com/PerryLink/dsh-intelligence-workbench) | 产业与投资研究要跨多个工具收集证据、产出结论，流程零散；该工作台注册 intelligence-industry 与 intelligence-investment 技能，编排现有的行业与基金研究工具和证据产出。适用于研究团队做产业专题或投资尽调时统一流程。 |
+| [dsh-issues](https://github.com/PerryLink/dsh-issues) | 多个项目管理系统并存时状态口径不一、凭据暴露风险高；该插件桥接 Jira、Linear、禅道与 Plane，统一状态口径并关联 MR/PR，通过 keyseam 注入凭据并施加三层写入保护。适用于跨系统跟踪需求的研发与项目管理。 |
+| [dsh-keyseam](https://github.com/PerryLink/dsh-keyseam) | 插件调用外部服务需要凭据，明文配置又容易泄露；该底座在宿主内存中解析凭据句柄，实现插件与目标主机的双向绑定，并在 Windows 凭据管理器中自动分片存储。适用于需要向插件安全注入密钥的宿主集成场景。 |
+| [dsh-mailgate](https://github.com/PerryLink/dsh-mailgate) | 解决 agent 收发邮件与保留证据链困难的问题：支持多协议 IMAP/SMTP/JMAP 接入、163/126/QQ IMAP ID 握手与 .eml 证据归档，并配有凭证注入、出站扫描与 Fail-Closed 发送审批。适用于团队邮件自动化与合规归档场景。 |
+| [dsh-mcp-extras](https://github.com/PerryLink/dsh-mcp-extras) | 通过独立的 MCP 客户端连接，为 DSH 增加 MCP prompt 模板与通知驱动的资源订阅。请在本插件的 `servers` 配置中声明 MCP 服务器；它不共享 DSH 内置 MCP 客户端的连接与配置。注册 7 个工具：mcp_prompt_list、mcp_prompt_get、mcp_resource_list、mcp_resource_read、mcp_resource_subscribe、mcp_resource_unsubscribe、mcp_extras_servers。订阅会保持连接打开，并在收到 notifications/resources/updated 时刷新缓存读取结果。服务器须声明 prompts 或 resources.subscribe；仅使用 2025 年代 MCP 握手；连接意外断开时订阅会失效且不会自动重连。未配置服务器（servers 为空）时，插件不注册工具，也不添加提示文本。 |
+| [dsh-officegen](https://github.com/PerryLink/dsh-officegen) | 零 Office COM 依赖的 PPTX/DOCX/XLSX/PDF 交付件生成，内置 CJK 字符宽度估算与版面溢出预检。 |
+| [dsh-ops-pilot](https://github.com/PerryLink/dsh-ops-pilot) | 解决运维排查要跨 Docker、Compose、Kubernetes 与 SSH 反复操作、误触写操作风险高的问题：提供只读优先的诊断能力，支持 Windows Named Pipe、命名空间白名单、脱敏日志上限与三层命令防绕过。适用于需要安全诊断服务的运维场景。 |
+| [dsh-pan-bridge](https://github.com/PerryLink/dsh-pan-bridge) | 解决多网盘切换麻烦、整盘挂载扫描卡顿和大文件拖垮工作区的问题：统一检索百度、夸克与 123 云盘，按需拉取单文件并拒绝超过 50 MB 的文件，凭据由 dsh-keyseam 托管，上传默认预演且需显式审批。适用于会话中取用网盘资料与受控归档。 |
+| [dsh-patent-fto](https://github.com/PerryLink/dsh-patent-fto) | 离线优先 BYOD 专利与 FTO 初步技术特征比对助手：内置《专利法》第19条保密审查门禁、三类专利分流、字面/等同风险清单与审查员 X/Y 引文滚雪球。 |
+| [dsh-pkm](https://github.com/PerryLink/dsh-pkm) | 解决多笔记库被整文件覆盖、外部同时编辑导致内容丢失的问题：统一接入 Obsidian、SiYuan、Logseq 与 Notion，写入前先预览差异并用哈希与修改时间校验，并发冲突时写入冲突分支保护原内容。适用于 Agent 回写个人知识库的场景。 |
+| [dsh-pod-brief](https://github.com/PerryLink/dsh-pod-brief) | 解决长播客转写容易超时、章节时间轴整理繁琐的问题：本地解析标准 RSS、Apple Podcasts 与小宇宙节目信息，校验音频大小并按哈希去重，生成静音点切分计划与带时间戳的章节速览卡。适用于播客精读与选题研究，可衔接 dsh-avbrief 做分段转写。 |
+| [dsh-policylens](https://github.com/PerryLink/dsh-policylens) | 解决企业终端上工具权限缺乏统一管控、策略难以落地的问题：只读读取 Windows 注册表、macOS MDM 与 Linux 托管策略，单调收紧执行并在工具调用前拦截越权，另可离线生成内网插件镜像索引。适用于企业托管环境的策略管控与内网分发。 |
+| [dsh-prd-proto](https://github.com/PerryLink/dsh-prd-proto) | 解决 PRD 描述抽象、上线后才发现按钮漏埋点或埋点名对不上的问题：从 Markdown PRD 生成支持四态切换与埋点检视的单文件 HTML 线框原型，并交叉核对控件与埋点表，列出漏埋控件与孤儿事件。适用于产品与数据团队的需求评审。 |
+| [dsh-preclaim](https://github.com/Phocinae/dsh-evidence) | 解决提交或文档中声称已验证、却与本次会话实际执行记录不符的问题：对照 git 提交、推送或 README 中的表述与会话执行记录做确定性核验，不调用模型、不联网；适用于代码交付、提交信息与验收说明前的事实核对。 |
+| [dsh-quiz-forge](https://github.com/PerryLink/dsh-quiz-forge) | 解决模型直接出卷总分算不对、难度失衡或重复考近期已考题的问题：离线反解析 Markdown 题库，按精确总分与难度配比组卷并排除指定历史题，支持客观题批量阅卷与薄弱知识点诊断。适用于教师与内训师的组卷、阅卷与学情分析。 |
+| [dsh-read-inbox](https://github.com/PerryLink/dsh-read-inbox) | 解决微信读书、flomo 与 RSS/OPML 多源阅读内容分散、重复且难以整理的问题：在本地统一收集，按内容指纹去重、折叠标签同义词并导出每日待消化清单。适用于需要集中消化阅读与收藏内容的知识管理者。 |
+| [dsh-read-vocab](https://github.com/PerryLink/dsh-read-vocab) | 解决多语种原著精读时生词提取与复习脱节的问题：从英/日/德/法内容中提词，做词形还原与难度分级，强制记录书名、章节与原句，支持 SM-2 复习调度并导出到 Anki/欧路词典。适用于外语学习者的原著阅读与词汇复习。 |
+| [dsh-realty-calc](https://github.com/PerryLink/dsh-realty-calc) | 解决买房时房贷组合、提前还款与税费测算容易算错的问题：精确推演商贷与公积金组合贷、等额本息/本金、缩期与减月供对比及城市税费和租售比，避免口算与浮点误差。适用于购房者与经纪人在决策前做确定性测算。 |
+| [dsh-review-inbox](https://github.com/PerryLink/dsh-review-inbox) | auto-review 回退与 permission-rules ask 的本地人工例外队列：添加、列出、查看与解决条目，不保存工具参数原文。 |
+| [dsh-review-lenses](https://github.com/PerryLink/dsh-review-lenses) | 面向 DeepSeek Harness 会话审查视图的 Host 端 ForgeLens 过滤器：高亮高危 SQL 迁移、疑似泄露密钥、基础设施风险与破坏性 API 删除；纯内存零外联。 |
+| [dsh-review-miner](https://github.com/PerryLink/dsh-review-miner) | 解决万级商品评价人工阅读费力、差评原因难归纳的问题：自动识别主流电商平台评价表，去除刷单与默认好评，基于 Node 原生 Intl.Segmenter 做本地确定性聚类统计与两期对比。适用于电商运营与产品团队做评价分析和两期复盘。 |
+| [dsh-sanctions](https://github.com/PerryLink/dsh-sanctions) | 面向 DeepSeek Harness 的离线制裁/受限清单名称预检插件：对用户提供清单做确定性归一化与别名匹配并给误报复核提示；不联网、不构成合规结论。 |
+| [dsh-sbom](https://github.com/PerryLink/dsh-sbom) | 解决软件供应链成分不清、漏洞与许可证风险难以及时发现的问题：从 pnpm/npm/Cargo/Poetry/Go 锁文件生成 CycloneDX 1.6 SBOM，提供带 SSRF 防护的 OSV 漏洞扫描、Copyleft 许可证策略检查与锁文件完整性校验。适用于发布前与供应链安全审计。 |
+| [dsh-sku-prep](https://github.com/PerryLink/dsh-sku-prep) | 电商上架前素材与表格反复返工，费时易错。本插件纯 JS 校验 PNG/JPEG/WebP 图片尺寸与体积、批量检查标题违禁词，并把商品映射到淘宝、抖店、拼多多、微信小店标准上架表，支持目录 Diff；适用于店铺运营与助理的上架前预检。 |
+| [dsh-solo-crm](https://github.com/PerryLink/dsh-solo-crm) | 自由职业者与独立顾问的客户信息常散在表格和聊天记录里。本插件用单文件全本地台账管理联系人、互动时间线与报价回款节点，并提醒到期跟进，数据不上传、不锁死；适用于 SOHO、咨询与接单型个人的客户跟进。 |
+| [dsh-sqlbox](https://github.com/PerryLink/dsh-sqlbox) | 只读优先多库 SQL 探查与受控 CSV 导出，内置三层防绕过 SQL 预检、dsh-keyseam 凭证注入与 Node 24 内置 SQLite 支持。 |
+| [dsh-std-diff](https://github.com/PerryLink/dsh-std-diff) | 纯离线 BYOD 国标（GB/GB-T）与团标（T/）条款对照引擎：支持 GB/T 1.1 归一化、情态动词跃迁、量纲换算、SEP 披露提取与强标底线提醒。 |
+| [dsh-trip-kit](https://github.com/PerryLink/dsh-trip-kit) | 多式联运行程靠手工排，容易出现换乘缓冲不足或时间重叠。本插件校验航班、高铁、博物馆与酒店的物理可行性，拦截国内航班 90 分钟、国际航班 150 分钟与高铁 30–45 分钟缓冲不足及博物馆周一闭馆，支持离线行程缓存与 .ics 导出；适用于出差旅行前的行程编排。 |
+| [dsh-yuque-sync](https://github.com/PerryLink/dsh-yuque-sync) | 本地写文档又要和语雀保持一致，直接同步容易覆盖别人的修改。本插件本地优先镜像语雀知识库，保留目录树与 Lake 块元数据注释，用 base_sha256 乐观锁做三方冲突保护，并对请求限流；适用于在本地维护语雀笔记的场景。 |
+
+## 14. Family-directory additions and external repositories (6)
+
+4 个此前未列入本文件的家族目录插件，以及 2 个外部仓库插件。
+
+### Family-directory additions (4)
+
+| 包 | 它做什么 |
+|---|---|
+| [dsh-claim-verify](https://github.com/PerryLink/dsh-claim-verify) | 来源原文是否真的支持这条断言？逐字节、确定性、可复算：逐字片段、数字、带标签的数值、否定与限定。转述按 insufficient 处理，绝不报“支持”。 |
+| [dsh-famling](https://github.com/PerryLink/dsh-famling) | 在 DSH 左下角账号信息下方显示像素小桌宠（汀岚 / 布偶猫 / 金毛），默认不显示角色以外任何按钮；右键角色或按 Shift+F10 / ContextMenu 打开分级菜单（聊两句 / 互动 / 内容与角色 / 设置 / 更多）；角色就是主题，内容中心一级分类为角色、自定义、内容包、市场，一键切换角色会同时应用声音策略、对话模式与外观（气泡 / 面板 / 背景 / 字体）；统一设置弹窗集中所有可调项，并可开启「显示菜单按钮」（默认关闭）；内容包与远程市场接口已预留（v3 纯数据契约，强制研究用途声明），不联网、不执行脚本；聊天文本经 DSH Host 发给用户在 DSH 中配置的模型供应商（输入面板与设置明示，勿发密码/隐私/客户资料），聊天危机关键词在 Host 本地短路并返回 12356/110/120 与专业机构资源，设置内可关闭 AI 聊天并一键清除本机设置/同意（撤回）。 四层缩放（0.10.4）：常用「整体缩放」= 所有内容一并缩放，独立轴「UI + 文本 / 图像」可单独解耦并一键跟随整体，高级折叠「组件缩放」默认继承 UI + 文本；只作用于本插件 widget 的内联样式，不改 DSH 全局主题；持久化 dsh-famling/scale 并一次性迁移旧绝对倍率，气泡 ≤ 240px 不溢出、菜单/面板按缩放夹取、原生 range 键盘可达。 |
+| [dsh-locator](https://github.com/PerryLink/dsh-locator) | 给 DeepSeek Harness 的全盘文件搜索：自带索引，不装 Everything，不依赖 es.exe，Windows / macOS / Linux 用同一套工具和同一个面板。 |
+| [dsh-research-pack](https://github.com/PerryLink/dsh-research-pack) | 一条命令装齐 12 个科研插件，并挂载 research_doctor：只读检查 REP 根目录、已挂载服务、日志与最新封印记录。 |
+
+### External repositories (2)
+
+| 包 | 它做什么 |
+|---|---|
+| [dsh-advisers](https://github.com/PerryLink/advisers) | 顾问的交付物与往来台账分散在多处：本插件注册顾问运行时服务与六个工具，覆盖需求简报、DOCX/XLSX/PPTX/XMind/Mermaid/draw.io 交付物生成、今日与本周待办、往来账、证据查询与客户视图，全部基于本地台账。适用于独立顾问的日常工作与交付管理。 |
+| [jevcore-dsh](https://github.com/PerryLink/jevcore) | 需要把类型化判断接入 Agent 流程，又要控制数据外发。本插件把 noul、choice、score 三类判断作为 Cordis 服务与模型可见工具提供，默认离线，外发逐项披露且不会默认开启；适用于需要在流程中调用类型化判断的插件开发与决策场景。 |
+
+## 15. Other dsh-* repositories (27, not in the 316 public packages)
+
+这些仓库在当前工作区内有检出，但不在 `official-market-submission/submissions.json` 的 316 个公开包内：包括工具、基准、索引、归档、别名与占位仓库，不应作为可安装插件。
+
+| 仓库 | 它是什么 |
+|---|---|
+| [dsh-advisory-feed](https://github.com/PerryLink/dsh-advisory-feed) | DSH 插件级 CVE/公告/召回 feed：公开来源可核验条目、发布复核、刷新 diff 与查询 CLI；不是运行时插件。 |
+| [dsh-arb](https://github.com/PerryLink/dsh-arb) | DSH-ARB（Agent Reliability Bench）MVP：20 个真实 DSH 工作流任务、6 类可组合故障、确定性评分器与 dry-run/真 dsh-headless 运行器。 |
+| [dsh-attention-index](https://github.com/PerryLink/dsh-attention-index) | 面向 DSH 插件的公开证据与关注度评分索引（早期 v0.1）；只公开证据与规则，不是插件。 |
+| [dsh-check-action](https://github.com/PerryLink/dsh-check-action) | 只读 ENTRY 检查的 GitHub Action：围绕固定版本的 dsh-standards 检查器生成 markdown 报告与建议，不调模型。 |
+| [dsh-customs-mcp](https://github.com/PerryLink/dsh-customs-mcp) | 只读 MCP 服务：逐行核对中文报关单证台账的内部矛盾（十位编号、三位币制、毛重净重、单号、日期、占位符）。 |
+| [dsh-ecosystem-archive](https://github.com/PerryLink/dsh-ecosystem-archive) | DSH 插件生态的独立、可复现快照归档。 |
+| [dsh-ee-audit-evidence](https://github.com/PerryLink/dsh-ee-audit-evidence) | DSH/等保审计证据 MVP：从审计 API 导出并签名证据包，映射等保三级/ISO 27001/SOC 2 控制项。 |
+| [dsh-enterprise-reference](https://github.com/PerryLink/dsh-enterprise-reference) | 在企业内运行 DeepSeek Harness 的厂商中立参考架构文档。 |
+| [dsh-hcb](https://github.com/PerryLink/dsh-hcb) | 中立的 DSH 插件兼容性事实矩阵：声明/检查/实测证据阶梯、静态 feed 与 A2A 机械卡片；不做评分排名。 |
+| [dsh-hcb-runtime-matrix](https://github.com/PerryLink/dsh-hcb-runtime-matrix) | HCB 针对 DSH 0.3.0-rc.2/rc.3 的插件运行时实测矩阵（隔离安装 + dump-config + Web 启动）。 |
+| [dsh-ir](https://github.com/PerryLink/dsh-ir) | DSH 事件响应取证 MVP：只读采集会话、审批、审计日志与插件，输出哈希链 + Ed25519 签名的事件/审计包与 IR playbook。 |
+| [dsh-liuyuyuan](https://github.com/PerryLink/dsh-liuyuyuan) | Famling / 留屿园 的 DSH 插件名称占位仓库（包版本 0.0.1）。 |
+| [dsh-market](https://github.com/PerryLink/dsh-market) | PerryLink DSH 插件家族的 format 1 插件市场索引（DSH Discover 可添加的静态 JSON）。 |
+| [dsh-next-suite](https://github.com/PerryLink/dsh-next-suite) | 面向 DSH/Cordis/agent-plugin 生态的八个可组合小工具：插件信任、Cordis 开发体验与领域数据检查（七个 CLI + 一个库）。 |
+| [dsh-plugin-ci](https://github.com/PerryLink/dsh-plugin-ci) | DSH 插件的跨版本 CI 矩阵与 manifest 门禁。 |
+| [dsh-plugin-devtools-archive](https://github.com/PerryLink/dsh-plugin-devtools-archive) | 旧版 dsh-plugin-start/ready/tools/dev 命令家族的归档仓库。 |
+| [dsh-plugin-index](https://github.com/PerryLink/dsh-plugin-index) | 面向供应链套件的 DSH 插件索引：以 commit 固定的 git 源列出尚未上 npm 的插件。 |
+| [dsh-psb](https://github.com/PerryLink/dsh-psb) | DSH-PSB（权限与安全基准）MVP：20 个权限/安全探针、确定性评分、fixture 运行器与真实 DSH headless 适配器。 |
+| [dsh-readiness-kit](https://github.com/PerryLink/dsh-readiness-kit) | DSH 插件组合的只读就绪与发布审计工具包：组合审计、预检、npm 同步、manifest 修复与 OIDC 模板。 |
+| [dsh-research-bench](https://github.com/PerryLink/dsh-research-bench) | 科研插件家族的开放合成冻结基准数据集、评分细则与评分合约。 |
+| [dsh-research-hub](https://github.com/PerryLink/dsh-research-hub) | 科研套件 `dsh-research-pack` 的自动同步镜像仓（核心仓见 §14 的 dsh-research-pack）。 |
+| [dsh-rulepacks](https://github.com/PerryLink/dsh-rulepacks) | 声明式、可 Git 审查的合规规则包（rulepack-spec v0.1）。 |
+| [dsh-standard](https://github.com/PerryLink/dsh-standard) | 历史别名/备份仓；旧 npm 包 `@perrylink/dsh-standard` 与 `@perrylink/dsh-standards` 已废弃，规范以 dsh-standards 与 dsh-plugin-spec 为准。 |
+| [dsh-test-harness](https://github.com/PerryLink/dsh-test-harness) | DSH 插件的独立安装与冒烟测试夹具：一次性 DSH_HOME 跑目标、断言 bundle patch 与启动，输出冻结结果。 |
+| [dshdev](https://github.com/PerryLink/dshdev) | 零依赖 DSH 插件开发 CLI：当前提供 preflight 与旧工具链迁移映射，后续计划 init/clinic/score/codemod。 |
+| [laya-mcp](https://github.com/PerryLink/laya-mcp) | 把 Laya 非自回归 System 1 决策模型（noul/choice/score）包成可安装的 MCP 服务（pip 安装，开发中 0.2.4）。 |
+| [nc-licenses](https://github.com/PerryLink/nc-licenses) | No-Claude 许可证家族（GPLNC/AGPLNC/MPLNC 等）的统一索引与站点。 |
+
+运行时/领域行的权威来源：[ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md)。公开包清单（316）按 2026-12-29 的 `official-market-submission/submissions.json` 快照核对；`dsh-plugins/family.json` 的 137 行是安装名册子集，不是公开包全集。
