@@ -214,7 +214,7 @@ jobs:
             dsh-attention-index dsh-background-agents  dsh-browser dsh-budget dsh-catalog dsh-cert-mcp dsh-community-bench
             dsh-checkpoint-rewind dsh-claude-move dsh-click dsh-composer-completion dsh-composer-history
             dsh-data-quality  dsh-defend  dsh-doublecheck dsh-draw dsh-fast
-            dsh-fund-research dsh-github dsh-industry-research dsh-kit dsh-laya dsh-library dsh-local-ai
+            dsh-fund-research dsh-github dsh-industry-research perrylink-dsh-kit dsh-laya dsh-library dsh-local-ai
             dsh-lsp-actions dsh-mask
           )
           sync_chunk

@@ -28,7 +28,7 @@
 
 | 내용 | 위치 |
 |---|---|
-| **바로 설치해 사용** — 메인라인을 한 번에 설치하거나 온라인 플러그인 마켓 둘러보기 | [dsh-kit](https://github.com/PerryLink/dsh-kit) · [온라인 플러그인 카탈로그](https://perrylink.github.io/) · [작업 마켓](https://perrylink.github.io/dsh-plugins/market.html) |
+| **바로 설치해 사용** — 메인라인을 한 번에 설치하거나 온라인 플러그인 마켓 둘러보기 | [perrylink-dsh-kit](https://github.com/PerryLink/dsh-kit) · [온라인 플러그인 카탈로그](https://perrylink.github.io/) · [작업 마켓](https://perrylink.github.io/dsh-plugins/market.html) |
 | **전체 생태계 둘러보기** — 2026-12-19 기준 GitHub의 PerryLink 소유 dsh-* 저장소 228개(활성 215 + 보관 13) | [FAMILY.md](./FAMILY.md) · [생태계 개요](https://perrylink.github.io/dsh-plugins/family.html) · [GitHub 저장소 목록](https://github.com/PerryLink?tab=repositories&q=dsh-) |
 | **DSH 플러그인 개발** — ENTRY/FLOW/BOOST 표준, 개발 가이드, 툴체인 | [dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) · [dsh-standards](https://github.com/PerryLink/dsh-standards) · [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) · [dsh-plugin-spec](https://github.com/PerryLink/dsh-plugin-spec) |
 | **독립 전문 도구** — 로컬 타입 기반 의사결정과 공개 출처 시간 증거 | [Phocinae](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) |
@@ -47,7 +47,7 @@
 | ✅ 컴플라이언스 검사기 — 53개 검사기 스위트와 최신 검사/감사 도구 | 62 | [check-pack](https://github.com/PerryLink/dsh-check-pack) · [contract-stance](https://github.com/PerryLink/dsh-contract-stance) · [invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) · [excel-reconcile](https://github.com/PerryLink/dsh-excel-reconcile) · [전체 62개](./FAMILY.md#5-compliance-checkers) |
 | 🏢 도메인 운영 — 재무, 법무, 무역, 인사, 건설, ESG, 품질, 문서 | 29 | [finops-suite](https://github.com/PerryLink/dsh-finops-suite) · [contract-suite](https://github.com/PerryLink/dsh-contract-suite) · [einvoice](https://github.com/PerryLink/dsh-einvoice) · [legal-intake](https://github.com/PerryLink/dsh-legal-intake) · [전체 29개](./FAMILY.md#6-domain-operations) |
 | 🦭 Phocinae — 타입 기반 의사결정: 서버, guard, MCP, CLI, rulepack, DSH 플러그인 | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [전체 12개](./FAMILY.md#7-phocinae) |
-| 📦 카탈로그와 설치 — dsh-kit, catalog, portal, 패밀리 사이트 | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [전체 5개](./FAMILY.md#8-catalogs-and-install-surfaces) |
+| 📦 카탈로그와 설치 — perrylink-dsh-kit, catalog, portal, 패밀리 사이트 | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [전체 5개](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
 > 참고: 2026-12-19 기준 GitHub에서 PerryLink 소유의 비포크 dsh-* 저장소는 **228개**(활성 215 / 보관 13)입니다. [FAMILY.md](./FAMILY.md)는 2026-12-14 색인 스냅샷으로 전체 목록이 아니며, [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) 명단은 **137개 항목**(활성 126 / 동결 8 / 은퇴 3)으로 메인라인 43, 컴플라이언스 검사기 62, 도메인 운영 29, 인프라 3으로 구성됩니다. 위 표는 FAMILY.md의 용도별 그룹이라 저장소가 여러 그룹에 중복될 수 있으므로 그룹 수를 단순 합산할 수 없습니다. Phocinae 12개 저장소는 명단 밖에 있습니다. 그룹 상세는 [FAMILY.md](./FAMILY.md), 설치 범위는 [ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md)를 참고하세요.
 

@@ -70,7 +70,7 @@ jobs:
             dsh-gongwen-flow-check dsh-gongwen-word-check dsh-grant-cn dsh-guard-plan-qc \
             dsh-hazchem-check dsh-hazplan-check dsh-hidden-risk-map dsh-hs-candidate dsh-hs-classify \
             dsh-icd-rule-check dsh-ifc-qto dsh-image-integrity dsh-import-customs-check \
-            dsh-industry-research dsh-invoice-ledger dsh-irb dsh-kit dsh-labor-contract \
+            dsh-industry-research dsh-invoice-ledger dsh-irb perrylink-dsh-kit dsh-labor-contract \
             dsh-lawcite-adapter dsh-laya dsh-lc-doc-check dsh-learning-gap-check dsh-legal-clause \
             dsh-legal-intake dsh-library dsh-lit-watch dsh-local-ai dsh-lsp-actions \
             dsh-manuscript-check dsh-mask dsh-mcp-panel dsh-medrec-qc dsh-memento dsh-meta-analysis \

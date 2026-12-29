@@ -1,7 +1,7 @@
 # PerryLink DSH 插件家族 — 全索引
 
 > 2026-11-08 逐仓对照 README 重写描述；行数与状态于 2026-12-14 按 `dsh-plugins/family.json` 复核
-> （137 行：126 active / 8 frozen / 3 retired），其余行来自 `dsh-kit` 与 PerryLink/Phocinae 仓库。
+> （137 行：126 active / 8 frozen / 3 retired），其余行来自 `perrylink-dsh-kit` 与 PerryLink/Phocinae 仓库。
 > **2026-11-08 改名：** `dsh-translate` 自 0.3.0 起是整页翻译插件；原「厂商参数映射 + 确定性 JSON 修复」改名
 > `dsh-param-repair`（1.0.1），`/translate` 命令、`fix_json` 工具与全部配置键不变。
 > 覆盖（2026-12-14 快照）：本表列出 173 个活跃 + 13 个归档的自有 DSH 仓库，均在下方有链接
@@ -227,7 +227,7 @@ Phocinae（斑海豹）是独立的一条决策线：百 M 级非生成式模型
 
 | 仓库 | 它做什么 · 关键差异 |
 |---|---|
-| [dsh-kit](https://github.com/PerryLink/dsh-kit) | 一条命令装好仍在维护的家族插件，冻结件保持可装；同时是主线名册，装哪些、什么状态以仓里的清单一处为准 |
+| [perrylink-dsh-kit](https://github.com/PerryLink/dsh-kit) | 一条命令装好仍在维护的家族插件，冻结件保持可装；同时是主线名册，装哪些、什么状态以仓里的清单一处为准 |
 | [dsh-catalog](https://github.com/PerryLink/dsh-catalog) | 旧入口：GitHub 现在 301 重定向到 dsh-family-catalog（同一仓、同一份产物），仅保留旧链接可达 |
 | [dsh-family-catalog](https://github.com/PerryLink/dsh-family-catalog) | DSH Desktop Market 的标准目录源：从 npm registry 生成目录清单并逐条按公开 v1 契约校验，每条带中英名称与中文摘要 |
 | [dsh-plugin-portal](https://github.com/PerryLink/dsh-plugin-portal) | 把插件清单渲染成一页分组卡片，显示仓库名、一句话简介、星数与徽章；零依赖静态页、无构建步骤，数据取自 repos.json |
@@ -277,7 +277,7 @@ Phocinae（斑海豹）是独立的一条决策线：百 M 级非生成式模型
 
 ## 10. Research suite (catalog-only, 24)
 
-> 2026-11-08 发布的科研插件套件，2026-11-10 新增五个包（文献收割、Zotero 桥、REP MCP 服务、科研 SOP 技能、科研套件）：已进 DSH Desktop Market catalog 与 `data/discovery.json`，但**未进** `dsh-kit/plugins.txt` 安装名册。它们不计入上文的 137 行；npm 名为 `@perrylink/dsh-claim-check` / `@perrylink/dsh-research-core` / `@perrylink/dsh-research-suite` 的三个包使用 scope，其余为同名。
+> 2026-11-08 发布的科研插件套件，2026-11-10 新增五个包（文献收割、Zotero 桥、REP MCP 服务、科研 SOP 技能、科研套件）：已进 DSH Desktop Market catalog 与 `data/discovery.json`，但**未进** `perrylink-dsh-kit/plugins.txt` 安装名册。它们不计入上文的 137 行；npm 名为 `@perrylink/dsh-claim-check` / `@perrylink/dsh-research-core` / `@perrylink/dsh-research-suite` 的三个包使用 scope，其余为同名。
 
 | 仓库 | 它做什么 · 关键差异 |
 |---|---|
