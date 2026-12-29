@@ -49,7 +49,7 @@
 | 🦭 Phocinae — 타입 기반 의사결정: 서버, guard, MCP, CLI, rulepack, DSH 플러그인 | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [전체 12개](./FAMILY.md#7-phocinae) |
 | 📦 카탈로그와 설치 — perrylink-dsh-kit, catalog, portal, 패밀리 사이트 | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [전체 5개](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> 참고: 2026-12-29 기준 GitHub에서 PerryLink 소유의 비포크 dsh-* 저장소는 **279개**(활성 261 / 보관 18)입니다. [FAMILY.md](./FAMILY.md)는 현재 공개 패키지 **316개**의 전체 색인이며, [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) 명단은 **137개 항목**(활성 126 / 동결 8 / 은퇴 3)의 설치용 부분집합입니다. 위 표는 FAMILY.md의 용도별 그룹이라 저장소가 여러 그룹에 중복될 수 있으므로 그룹 수를 단순 합산할 수 없습니다.
+> 참고: 2026-12-29 기준 GitHub에서 PerryLink 소유의 비포크 dsh-* 저장소는 **279개**(활성 261 / 보관 18)입니다. [FAMILY.md](./FAMILY.md)는 현재 공개 패키지 **316개**의 전체 색인이며, [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) 명단은 **322개 항목**(활성 311 / 동결 8 / 은퇴 3)으로, **공개 패키지 316개 전부**와 은퇴 3개, 인프라 3개를 포함합니다. 위 표는 FAMILY.md의 용도별 그룹이라 저장소가 여러 그룹에 중복될 수 있으므로 그룹 수를 단순 합산할 수 없습니다.
 
 ## 🔧 업스트림 기여
 

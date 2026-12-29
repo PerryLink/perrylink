@@ -2,6 +2,7 @@
 
 > 2026-12-29 全量更新：按 `official-market-submission/submissions.json` 逐条核对 **316 个当前公开包**（53 个合规核查器 + 263 个其他插件/套件），保留 §1–§8 此前的逐仓描述，并在 §11–§14 补齐 156 个此前未入表的公开包。
 > 覆盖：316 个公开包（按 npm 名可在本文件检索到）；另有标准、指南、工具链、目录基础设施、冻结/退役、3 个未提交的科研 npm 包，以及工作区内 27 个未提交为公开包的其他 dsh-* 仓库（§15）。GitHub 上非 fork 的 dsh-* 仓库 279 个（261 活跃 / 18 归档，2026-12-29）；并非每个仓库都是公开包，一个 monorepo 也可以包含多个包。
+> `dsh-plugins/family.json` 现为 **322 行**（311 active / 8 frozen / 3 retired），覆盖全部 **316 个公开包**，另含 3 个退役与 3 个基础设施条目。
 > **2026-11-08 改名：** `dsh-translate` 自 0.3.0 起是整页翻译插件；原「厂商参数映射 + 确定性 JSON 修复」改名 `dsh-param-repair`（1.0.1），`/translate` 命令、`fix_json` 工具与全部配置键不变。
 > 分组按用途重叠——一个支持仓同时是 bundle 时会出现两次；这是索引，不是互斥分区。
 > 家族分三层：**规范与指南**（怎么建）、**开发者工具链**（怎么发）、**运行时/领域插件**（用户装什么）；Phocinae 是独立的决策模型线。
@@ -86,9 +87,9 @@
 | [dsh-security-pack](https://github.com/PerryLink/dsh-security-pack) | 把八套安全审计方法论做成 SKILL.md 技能，附零依赖的 plugin_vet 装前扫描器查许可证、SBOM 与 commit 锁定；不取代人工审计 | security |
 | [dsh-dida](https://github.com/PerryLink/dsh-dida) | 把滴答清单的清单、任务与截止日期接到会话头部面板，另给 11 个 agent 工具；全部走官方滴答 MCP 端点，令牌每次请求重读 | integrations |
 
-**`family.json` 之外的运行时条目：** [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox)（微信桥接入站附件；在 316 个公开包内）与 [dsh-translate](https://github.com/PerryLink/dsh-translate)（0.3.2 起的整页翻译；在 316 个公开包内，不在 `dsh-plugins` 的 137 行安装名册内）。
+**运行时补充条目：** [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox)（微信桥接入站附件；在 316 个公开包内）与 [dsh-translate](https://github.com/PerryLink/dsh-translate)（0.3.2 起的整页翻译；在 316 个公开包内，二者均已进入 322 行 `family.json` 名册）。
 
-**时序证据工作台（已列入 316 个公开包，不在 `dsh-plugins` 的 137 行安装名册内）：** [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) —— 把公开来源整理成可复核的本地时序案卷：五轴时间（event/publication/first-seen/observed/modified）、TEG、T-S-C-E、日期冲突、缺口与覆盖、watch/diff/verify/review、查询台账和自包含 HTML 报告；可选用 DSH 搜索、RSS、GDELT 与 Wayback CDX，但**不建站、不查人、不裁决真假**。0.5.0（2026-11-09）把来源适配器、50 URL 采集、脱敏 profile、跨案卷索引和 53 项测试收进同一包；旧的 `sherlock_check` / `sherlock_sites` 仅作为 legacy 兼容保留。
+**时序证据工作台（已列入 316 个公开包，并在 322 行 `family.json` 名册内）：** [dsh-sherlock](https://github.com/PerryLink/dsh-sherlock) —— 把公开来源整理成可复核的本地时序案卷：五轴时间（event/publication/first-seen/observed/modified）、TEG、T-S-C-E、日期冲突、缺口与覆盖、watch/diff/verify/review、查询台账和自包含 HTML 报告；可选用 DSH 搜索、RSS、GDELT 与 Wayback CDX，但**不建站、不查人、不裁决真假**。0.5.0（2026-11-09）把来源适配器、50 URL 采集、脱敏 profile、跨案卷索引和 53 项测试收进同一包；旧的 `sherlock_check` / `sherlock_sites` 仅作为 legacy 兼容保留。
 
 ## 5. Compliance checkers
 
@@ -270,7 +271,7 @@ Phocinae（斑海豹）是独立的一条决策线：百 M 级非生成式模型
 
 ## 10. Research suite (catalog-only, 24)
 
-> 2026-11-08 发布的科研插件套件，2026-11-10 新增五个包（文献收割、Zotero 桥、REP MCP 服务、科研 SOP 技能、科研套件）：已进 DSH Desktop Market catalog 与 `data/discovery.json`，但**未进** `perrylink-dsh-kit/plugins.txt` 安装名册。24 个包中 21 个在 316 个公开包内，@perrylink/dsh-claim-check、dsh-rep-mcp、@perrylink/dsh-research-suite 3 个不在 submissions.json；它们都不计入 dsh-plugins 的 137 行安装名册；npm 名为 `@perrylink/dsh-claim-check` / `@perrylink/dsh-research-core` / `@perrylink/dsh-research-suite` 的三个包使用 scope，其余为同名。
+> 2026-11-08 发布的科研插件套件，2026-11-10 新增五个包（文献收割、Zotero 桥、REP MCP 服务、科研 SOP 技能、科研套件）：已进 DSH Desktop Market catalog 与 `data/discovery.json`，但**未进** `perrylink-dsh-kit/plugins.txt` 安装名册。24 个包中 21 个在 316 个公开包内已进入 322 行 family.json 名册，@perrylink/dsh-claim-check、dsh-rep-mcp、@perrylink/dsh-research-suite 3 个不在 submissions.json、也不在该名册内；npm 名为 `@perrylink/dsh-claim-check` / `@perrylink/dsh-research-core` / `@perrylink/dsh-research-suite` 的三个包使用 scope，其余为同名。
 
 | 仓库 | 它做什么 · 关键差异 |
 |---|---|
@@ -526,4 +527,4 @@ Phocinae（斑海豹）是独立的一条决策线：百 M 级非生成式模型
 | [laya-mcp](https://github.com/PerryLink/laya-mcp) | 把 Laya 非自回归 System 1 决策模型（noul/choice/score）包成可安装的 MCP 服务（pip 安装，开发中 0.2.4）。 |
 | [nc-licenses](https://github.com/PerryLink/nc-licenses) | No-Claude 许可证家族（GPLNC/AGPLNC/MPLNC 等）的统一索引与站点。 |
 
-运行时/领域行的权威来源：[ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md)。公开包清单（316）按 2026-12-29 的 `official-market-submission/submissions.json` 快照核对；`dsh-plugins/family.json` 的 137 行是安装名册子集，不是公开包全集。
+运行时/领域行的权威来源：[ROSTER.md](https://github.com/PerryLink/dsh-plugins/blob/main/ROSTER.md)。公开包清单（316）按 2026-12-29 的 `official-market-submission/submissions.json` 快照核对；`dsh-plugins/family.json` 的 **322 行**覆盖全部 316 个公开包，另含 3 个退役与 3 个基础设施条目。

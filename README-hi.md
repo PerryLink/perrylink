@@ -49,7 +49,7 @@
 | 🦭 Phocinae — typed निर्णय: सर्वर, guard, MCP, CLI, rulepack, DSH प्लगइन | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [सभी 12](./FAMILY.md#7-phocinae) |
 | 📦 कैटलॉग और इंस्टॉल — perrylink-dsh-kit, catalog, portal, परिवार साइट | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [सभी 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> नोट: 2026-12-29 तक GitHub पर PerryLink के पास **279 गैर-फ़ोर्क dsh-* रिपॉज़िटरी** हैं (261 सक्रिय / 18 संग्रहीत)। [FAMILY.md](./FAMILY.md) अब **316 वर्तमान सार्वजनिक पैकेजों** की पूरी सूची है; [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) में **137 प्रविष्टियाँ** (126 सक्रिय / 8 फ़्रोज़न / 3 रिटायर्ड) हैं और वह इंस्टॉल उपसमूह है। ऊपर की तालिका FAMILY.md के उपयोग-आधारित समूह है; एक ही रिपॉज़िटरी कई समूहों में आ सकती है, इसलिए समूहों की संख्या सीधे नहीं जोड़ी जा सकती।
+> नोट: 2026-12-29 तक GitHub पर PerryLink के पास **279 गैर-फ़ोर्क dsh-* रिपॉज़िटरी** हैं (261 सक्रिय / 18 संग्रहीत)। [FAMILY.md](./FAMILY.md) अब **316 वर्तमान सार्वजनिक पैकेजों** की पूरी सूची है; [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) में **322 प्रविष्टियाँ** (311 सक्रिय / 8 फ़्रोज़न / 3 रिटायर्ड) हैं: सभी **316 सार्वजनिक पैकेज** तथा 3 रिटायर्ड और 3 इंफ़्रास्ट्रक्चर पंक्तियाँ। ऊपर की तालिका FAMILY.md के उपयोग-आधारित समूह है; एक ही रिपॉज़िटरी कई समूहों में आ सकती है, इसलिए समूहों की संख्या सीधे नहीं जोड़ी जा सकती।
 
 ## 🔧 Upstream योगदान
 

@@ -49,7 +49,7 @@ The family is **three layers plus a separate decision-model line**; grouped entr
 | 🦭 Phocinae — typed decisions: server, guard, MCP, CLI, rulepack, DSH plugins | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [all 12](./FAMILY.md#7-phocinae) |
 | 📦 Catalogs & install — perrylink-dsh-kit, catalog, portal, family site | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [all 5](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> Note: as of 2026-12-29, PerryLink owns **279 non-fork dsh-* repositories** on GitHub (261 active / 18 archived). [FAMILY.md](./FAMILY.md) is now the full index of **316 current public packages**; the [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) roster has **137 entries** (126 active / 8 frozen / 3 retired) and is the install subset. The purpose-based table above overlaps and is not additive.
+> Note: as of 2026-12-29, PerryLink owns **279 non-fork dsh-* repositories** on GitHub (261 active / 18 archived). [FAMILY.md](./FAMILY.md) is now the full index of **316 current public packages**; the [family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) roster has **322 entries** (311 active / 8 frozen / 3 retired): all **316 public packages** plus 3 retired rows and 3 infrastructure rows. The purpose-based table above overlaps and is not additive.
 
 ## 🔧 Upstream contributions
 

@@ -49,7 +49,7 @@
 | 🦭 Phocinae — 型付き意思決定：サーバー、guard、MCP、CLI、rulepack、DSH プラグイン | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [全 12 件](./FAMILY.md#7-phocinae) |
 | 📦 カタログとインストール — perrylink-dsh-kit、catalog、portal、ファミリーサイト | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [全 5 件](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> 注：2026-12-29 時点で、GitHub 上の PerryLink 名義の非 fork dsh-* リポジトリは **279 件**（アクティブ 261 / アーカイブ 18）あります。[FAMILY.md](./FAMILY.md) は現在の公開パッケージ **316 件**の完全な索引です。[family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) の名簿は **137 件**（アクティブ 126 / 凍結 8 / 退役 3）で、インストール名簿の部分集合です。上の表は FAMILY.md の用途別グループで、リポジトリは複数のグループにまたがるため合計できません。
+> 注：2026-12-29 時点で、GitHub 上の PerryLink 名義の非 fork dsh-* リポジトリは **279 件**（アクティブ 261 / アーカイブ 18）あります。[FAMILY.md](./FAMILY.md) は現在の公開パッケージ **316 件**の完全な索引です。[family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) の名簿は **322 件**（アクティブ 311 / 凍結 8 / 退役 3）で、**316 件の公開パッケージすべて**に加え、退役 3 行とインフラ 3 行を含みます。上の表は FAMILY.md の用途別グループで、リポジトリは複数のグループにまたがるため合計できません。
 
 ## 🔧 上流への貢献
 

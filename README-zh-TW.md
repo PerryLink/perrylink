@@ -49,7 +49,7 @@
 | 🦭 Phocinae — 型別化決策：伺服器、guard、MCP、CLI、rulepack、DSH 外掛 | 12 | [org](https://github.com/Phocinae) · [dsh-phocinae](https://github.com/PerryLink/dsh-phocinae) · [evidence](https://github.com/Phocinae/dsh-evidence) · [batch-triage](https://github.com/Phocinae/dsh-batch-triage) · [全部 12 個](./FAMILY.md#7-phocinae) |
 | 📦 目錄與安裝 — perrylink-dsh-kit、catalog、portal、家族網站 | 5 | [kit](https://github.com/PerryLink/dsh-kit) · [portal](https://github.com/PerryLink/dsh-plugin-portal) · [catalog](https://github.com/PerryLink/dsh-family-catalog) · [全部 5 個](./FAMILY.md#8-catalogs-and-install-surfaces) |
 
-> 註：截至 2026-12-29，GitHub 上 PerryLink 名下非 fork 的 dsh-* 倉庫共 **279 個**（261 活躍 / 18 封存）。[FAMILY.md](./FAMILY.md) 現為 **316 個目前公開套件**的完整索引；[family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) 名冊為 **137 項**（126 活躍 / 8 凍結 / 3 退役），是安裝名冊子集。上表依 FAMILY.md 用途分組，倉庫可跨組重複，分組數不可直接相加。
+> 註：截至 2026-12-29，GitHub 上 PerryLink 名下非 fork 的 dsh-* 倉庫共 **279 個**（261 活躍 / 18 封存）。[FAMILY.md](./FAMILY.md) 現為 **316 個目前公開套件**的完整索引；[family.json](https://github.com/PerryLink/dsh-plugins/blob/main/family.json) 名冊為 **322 項**（311 活躍 / 8 凍結 / 3 退役），覆蓋全部 **316 個公開套件**，另含 3 個退役與 3 個基礎設施條目。上表依 FAMILY.md 用途分組，倉庫可跨組重複，分組數不可直接相加。
 
 ## 🔧 上游貢獻
 
