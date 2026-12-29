@@ -22,7 +22,7 @@
 <a href="https://github.com/PerryLink/nc-licenses"><img alt="NC License Family" src="https://img.shields.io/badge/NC%20licenses-No%20Claude%20copyleft-blueviolet"></a>
 </p>
 
-我是 PerryLink，北京的独立开源开发者，非 DeepSeek 官方人员。目前主要精力放在维护 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 插件，给外部上游项目修问题，以及推进自己的本地类型化决策系列模型 [Phocinae](https://github.com/Phocinae) 上；同时我投给 [Cordis](https://github.com/cordiverse/cordis) 的 19 个 PR 已经被合并。
+我是 PerryLink，北京的独立开源开发者，非 DeepSeek 官方人员。目前主要精力放在维护 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 插件，给外部上游项目修问题，以及推进自己的本地类型化决策系列模型 [Phocinae](https://github.com/Phocinae) 上；同时我投给 [Cordis](https://github.com/cordiverse/cordis) 的 20 个 PR 已经被合并。
 
 ## ▶ 从这里开始
 
